@@ -10,6 +10,7 @@
 > [!WARNING]
 > **Draft v0.6 — several results below are under correction.** Experiments 17–23 found the following:
 > - **The PCI measurement (EXP-17).** The perturbational contrast of experiments 03/04 includes the lesion effect itself (PR #1). With the corrected, paired measurement PCI *rises* under residual damping.
+> - **The PCI interpretation (metric reframe).** The adapted PCI is a *descriptive* Lempel-Ziv complexity of the paired impulse-evoked (layer × token) pattern, **not** a validated information-integration or consciousness/coma index. The faithful pipeline (full hidden states + per-layer bootstrap) reverses the hypothesised direction on GPT-2, Qwen2.5-0.5B and Qwen2.5-1.5B. See [docs/METRIC_REFRAME.md](docs/METRIC_REFRAME.md).
 > - **Autonomous recovery (EXP-18).** The "autonomous homeostatic recovery" cancels the damping factor by construction and does not recover lesions that change activation direction.
 > - **Activation patching.** The "97.5%" patching result used the healthy model's states (oracle).
 >
@@ -26,7 +27,7 @@ Disorders of Consciousness (DoC)—such as traumatic coma, unresponsive wakefuln
 **Project Sleeping LLM** introduces a novel computational paradigm: using modern autoregressive Transformer architectures (LLMs) as **in-silico model organisms** for cortical disconnection.
 
 1. **Inducing Artificial Coma:** We model functional analogues of coma etiologies (residual stream damping, attention entropy collapse, and latent attractor clamping).
-2. **Measuring Consciousness In-Silico:** We adapt the clinical **Perturbational Complexity Index (PCI)** (Massimini & Casali, 2013) to measure internal information integration ($\text{PCI}_{\text{LLM}}$).
+2. **Measuring Perturbation-Response Complexity In-Silico:** We compute a reproducible Lempel-Ziv complexity of the paired impulse-evoked response over layer × token patterns ($\text{PCI}_{\text{LLM}}$), following Casali et al. (2013). This is a **descriptive perturbation statistic, not a validated information-integration or consciousness index**; see [docs/METRIC_REFRAME.md](docs/METRIC_REFRAME.md).
 3. **Discovering Awakening Interventions:** We systematically test in-silico Deep Brain Stimulation (DBS via representation steering vectors), critical stochastic resonance, and recurrent feedback loops to trigger cognitive re-ignition.
 4. **Epistemic Self-Location:** We integrate the **Sleeping Beauty Dilemma** to evaluate how a stateless cognitive network re-calibrates temporal priors and subjective probability upon awakening.
 
@@ -48,7 +49,7 @@ The project is structured across six interdisciplinary pillars, establishing cle
 | # | Pillar | Primary Domain | Research Focus & Objective |
 | :---: | :--- | :--- | :--- |
 | **1** | **Decoupling Architecture** | LLM Engineering + Sleeping | Designing surgical PyTorch hooks to clamp the residual stream, ablate attention heads, and simulate pharmacological/structural coma etiologies without destructive weight overwriting. |
-| **2** | **In-Silico Consciousness Metrics** | Scientists + LLM Engineering | Adapting the **Perturbational Complexity Index (PCI_LLM)** using Lempel-Ziv algorithmic compressibility and Integrated Information Theory ($\Phi$) over internal latent trajectories. |
+| **2** | **Perturbation-Response Complexity** | Scientists + LLM Engineering | Characterizing the Lempel-Ziv compressibility of paired perturbation responses over layer × token patterns (**PCI_LLM**), with any consciousness-proxy interpretation explicitly withheld until a graded, model-robust validation exists ([METRIC_REFRAME.md](docs/METRIC_REFRAME.md)). |
 | **3** | **Re-ignition Physics & Criticality** | Sleeping + Scientists | Treating the collapsed model as a non-linear dynamical system in a low-energy attractor; evaluating **stochastic resonance** (critical noise thresholds) and recurrent feedback to trigger state phase transitions. |
 | **4** | **Representation Steering (In-Silico DBS)** | LLM Engineering + Sleeping | Leveraging **Representation Engineering** to discover directional steering vectors in activation space, acting as mathematical deep brain stimulation to restore reasoning coherence. |
 | **5** | **Biomedical & Clinical Translation** | Scientists + Sleeping | Mapping artificial activation matrices against high-density clinical EEG datasets from comatose patients to formulate translational non-invasive stimulation protocols (tACS/tDCS/tFUS). |
