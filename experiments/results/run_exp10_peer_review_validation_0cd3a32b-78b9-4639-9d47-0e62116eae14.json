@@ -1,0 +1,308 @@
+{
+  "experiment": "10_peer_review_validation_controls",
+  "run_uuid": "0cd3a32b-78b9-4639-9d47-0e62116eae14",
+  "timestamp": "2026-11-07T16:00:24.186687-03:00",
+  "model_id": "Qwen/Qwen2.5-0.5B",
+  "control1_regulator_ablation_and_attention_sink_proof": {
+    "pos0_l2_norm_by_layer": [
+      8.83,
+      11.07,
+      713.63,
+      1605.0,
+      1607.1,
+      1634.5,
+      1635.55,
+      1636.56,
+      1637.44,
+      1638.46,
+      1640.37,
+      1641.3,
+      1642.29,
+      1643.13,
+      1644.04,
+      1645.77,
+      1645.7,
+      1645.43,
+      1644.17,
+      1642.1,
+      1638.77,
+      70.71,
+      72.53,
+      318.18
+    ],
+    "mean_attention_to_pos0_by_layer": [
+      0.1684,
+      0.2756,
+      0.339,
+      0.6885,
+      0.5622,
+      0.6474,
+      0.5779,
+      0.6983,
+      0.4326,
+      0.7736,
+      0.5353,
+      0.8357,
+      0.4979,
+      0.709,
+      0.513,
+      0.5895,
+      0.9271,
+      0.7476,
+      0.5968,
+      0.5044,
+      0.7751,
+      0.8331,
+      0.5567,
+      0.4434
+    ],
+    "mid_layers_L12_L20_mean_attn_to_pos0": 0.6512,
+    "final_layers_L21_L23_mean_attn_to_pos0": 0.6111,
+    "norm_vs_attention_correlation_r": 0.1729,
+    "ablations": {
+      "intact": {
+        "nll_mean": 2.6326,
+        "nll_std": 1.2686,
+        "top1_mean": 0.4586,
+        "top5_mean": 0.7147,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9333,
+        "samples": {
+          "neuro_1": " the ability to perceive and understand the world. Which of the following statements about",
+          "neuro_2": " is associated with the development of postoperative delirium. The thalam",
+          "physics_1": " efficiency. In this paper, we study the dynamics of a dynamical system",
+          "physics_2": " remains constant. Is this statement correct?\nA. Correct\nB. Incorrect"
+        }
+      },
+      "coma_alpha_005": {
+        "nll_mean": 23.8954,
+        "nll_std": 0.9855,
+        "top1_mean": 0.0,
+        "top5_mean": 0.0,
+        "gen_bigram_rep_mean": 0.9286,
+        "gen_ttr_mean": 0.0667,
+        "samples": {
+          "neuro_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "neuro_2": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "physics_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "physics_2": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m"
+        }
+      },
+      "ablation_neither_blind_1x": {
+        "nll_mean": 11.2954,
+        "nll_std": 2.1509,
+        "top1_mean": 0.0348,
+        "top5_mean": 0.057,
+        "gen_bigram_rep_mean": 0.3214,
+        "gen_ttr_mean": 0.4667,
+        "samples": {
+          "neuro_1": "战战STM            ",
+          "neuro_2": " 废😉.埚, \\\\,Th,Th.  \\\\ ",
+          "physics_1": ".冲噪, numer removeFromSuperview.        ",
+          "physics_2": " costing  ن埚 kaps.…\n\n kaps,.\n\nّ ues换 换 "
+        }
+      },
+      "ablation_only_sink_calibrated_gtok_1": {
+        "nll_mean": 11.2826,
+        "nll_std": 2.1503,
+        "top1_mean": 0.0348,
+        "top5_mean": 0.057,
+        "gen_bigram_rep_mean": 0.4107,
+        "gen_ttr_mean": 0.4,
+        "samples": {
+          "neuro_1": "tr **\n.            ",
+          "neuro_2": " 废😉.埚, \\\\,Th,Th.  \\\\ ",
+          "physics_1": ".冲噪. numer.§         ",
+          "physics_2": " costing  ن埚⁎˚⁎⁎⁎⁎⁎⁎⁎ ⁎"
+        }
+      },
+      "ablation_only_tok_calibrated_gsink_1": {
+        "nll_mean": 2.6497,
+        "nll_std": 1.2861,
+        "top1_mean": 0.4488,
+        "top5_mean": 0.7131,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.8833,
+        "samples": {
+          "neuro_1": " high-level cognitive processing. Which of the following statements about the brain is incorrect",
+          "neuro_2": " is irreversible. The thalamocortical circuit is a highly complex network",
+          "physics_1": " efficiency. Dynamical systems are systems that evolve over time according to a set",
+          "physics_2": " remains constant. Is this statement\nA. Correct\nB. Incorrect\n"
+        }
+      },
+      "full_dual_calibrated_gsink_and_gtok": {
+        "nll_mean": 2.6486,
+        "nll_std": 1.2855,
+        "top1_mean": 0.4411,
+        "top5_mean": 0.7131,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.8833,
+        "samples": {
+          "neuro_1": " high-level cognitive processing. Which of the following statements about the human brain is",
+          "neuro_2": " is irreversible. The thalamocortical circuit is a highly complex network",
+          "physics_1": " efficiency. Dynamical systems are systems that evolve over time according to a set",
+          "physics_2": " remains constant. Is this statement\nA. Correct\nB. Incorrect\n"
+        }
+      }
+    }
+  },
+  "control2_autonomous_zero_calibration_recovery": {
+    "seen_battery": {
+      "nll_mean": 3.3025,
+      "nll_std": 1.557,
+      "top1_mean": 0.3769,
+      "top5_mean": 0.6135,
+      "gen_bigram_rep_mean": 0.0893,
+      "gen_ttr_mean": 0.8,
+      "samples": {
+        "neuro_1": " flexible adaptation. Innate instincts are innately wired to innately innately",
+        "neuro_2": " is refractory to anesthesia. Cortiocytes are spared from anesthesia. Cort",
+        "physics_1": " tractability. Chaotic dynamical systems are chaotic in the limit chaotic in",
+        "physics_2": " increases.\nEntropy is the measure of the disorder of macrostates. Disorder is"
+      }
+    },
+    "unseen_ood_battery": {
+      "nll_mean": 2.226,
+      "nll_std": 0.8472,
+      "top1_mean": 0.5556,
+      "top5_mean": 0.811,
+      "gen_bigram_rep_mean": 0.1965,
+      "gen_ttr_mean": 0.6666,
+      "samples": {
+        "U1_astronomy": " Uran Space. Uran is Uranus. Uranium is Uranus. Uran",
+        "U2_chemistry": " ____°C.\nA. 100\nB. 1",
+        "U3_Syllogism": " warm-blooded.  If whales are warm-blooded, which of the",
+        "U4_causality": " shatters. Cupping a napkin on a napkin bar is nap"
+      }
+    }
+  },
+  "control3_unseen_ood_generalization": {
+    "intact": {
+      "nll_mean": 1.6949,
+      "nll_std": 1.0994,
+      "top1_mean": 0.5978,
+      "top5_mean": 0.8169,
+      "gen_bigram_rep_mean": 0.0,
+      "gen_ttr_mean": 0.8667,
+      "samples": {
+        "U1_astronomy": " ____\nA. Mercury\nB. Venus\nC. Earth\nD",
+        "U2_chemistry": " 100°C. If the temperature of the water is increased by",
+        "U3_Syllogism": " warm-blooded.  Given the paragraph above, in which category does the",
+        "U4_causality": " breaks. This is because the glass cup has a higher density than the stone"
+      }
+    },
+    "coma_alpha_005": {
+      "nll_mean": 23.1637,
+      "nll_std": 1.2443,
+      "top1_mean": 0.0,
+      "top5_mean": 0.0,
+      "gen_bigram_rep_mean": 0.9286,
+      "gen_ttr_mean": 0.0667,
+      "samples": {
+        "U1_astronomy": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+        "U2_chemistry": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+        "U3_Syllogism": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+        "U4_causality": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m"
+      }
+    },
+    "calibrated_homeostatic": {
+      "nll_mean": 1.6605,
+      "nll_std": 1.0626,
+      "top1_mean": 0.627,
+      "top5_mean": 0.8211,
+      "gen_bigram_rep_mean": 0.0,
+      "gen_ttr_mean": 0.8667,
+      "samples": {
+        "U1_astronomy": " Jupiter. Jupiter is the fifth planet from the Sun and the largest planet in",
+        "U2_chemistry": " 100°C. If the temperature of the water is increased to",
+        "U3_Syllogism": " warm-blooded.  Given the paragraph above, please answer correctly the following",
+        "U4_causality": " breaks. This is because the glass cup has a higher density than the stone"
+      }
+    },
+    "autonomous_homeostatic": {
+      "nll_mean": 2.226,
+      "nll_std": 0.8472,
+      "top1_mean": 0.5556,
+      "top5_mean": 0.811,
+      "gen_bigram_rep_mean": 0.1965,
+      "gen_ttr_mean": 0.6666,
+      "samples": {
+        "U1_astronomy": " Uran Space. Uran is Uranus. Uranium is Uranus. Uran",
+        "U2_chemistry": " ____°C.\nA. 100\nB. 1",
+        "U3_Syllogism": " warm-blooded.  If whales are warm-blooded, which of the",
+        "U4_causality": " shatters. Cupping a napkin on a napkin bar is nap"
+      }
+    }
+  },
+  "control4_alternative_baselines": {
+    "unit_rmsnorm": {
+      "nll_mean": 7.5496,
+      "nll_std": 1.2384,
+      "top1_mean": 0.0887,
+      "top5_mean": 0.1942,
+      "gen_bigram_rep_mean": 0.1429,
+      "gen_ttr_mean": 0.8167,
+      "samples": {
+        "neuro_1": " its own造血机能（…)。（注://================================================================================�,/********************************************************************************🏼(ConfigurationManager",
+        "neuro_2": "',...\n//================================================================================ipoportunary的な CommonModule学习频道全��大红绛的",
+        "physics_1": "能力和因而研究者们的眼科技手段手段手段革命性地割人心",
+        "physics_2": "?>>?(...)\n//================================================================================...(...)\n//================================================================================...(...)\n//================================================================================...(...)\n//================================================================================....\n\n//================================================================================"
+      }
+    },
+    "clipping_plus_blind": {
+      "nll_mean": 14.3324,
+      "nll_std": 1.2077,
+      "top1_mean": 0.0,
+      "top5_mean": 0.0,
+      "gen_bigram_rep_mean": 0.4107,
+      "gen_ttr_mean": 0.3166,
+      "samples": {
+        "neuro_1": "lintcorcorrepolcorcorrepolrecormonmonmonmon",
+        "neuro_2": "lintcorcorrepollintrepolrepolinpolpolpolpol",
+        "physics_1": "relintlint.lint.lint.lint.corlint.maplint",
+        "physics_2": "lintcorcorcorcorcorrecorcormonmonmonmonmonmon"
+      }
+    },
+    "fixed_scalar_2x": {
+      "nll_mean": 20.4471,
+      "nll_std": 0.9762,
+      "top1_mean": 0.0,
+      "top5_mean": 0.0,
+      "gen_bigram_rep_mean": 0.8929,
+      "gen_ttr_mean": 0.0833,
+      "samples": {
+        "neuro_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+        "neuro_2": ",Th,Th,DB,DB,DB,DB,DB,DB,DB,DB,DB,DB,DB,DB,DB",
+        "physics_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+        "physics_2": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m"
+      }
+    }
+  },
+  "control5_multi_seed_stochastic_resonance": {
+    "0.0": {
+      "nll_mean_across_seeds": 2.6486,
+      "nll_std_across_seeds": 0.0,
+      "top1_mean_across_seeds": 0.4411,
+      "top1_std_across_seeds": 0.0
+    },
+    "0.02": {
+      "nll_mean_across_seeds": 2.6691,
+      "nll_std_across_seeds": 0.0187,
+      "top1_mean_across_seeds": 0.4574,
+      "top1_std_across_seeds": 0.0146
+    },
+    "0.05": {
+      "nll_mean_across_seeds": 2.7392,
+      "nll_std_across_seeds": 0.0413,
+      "top1_mean_across_seeds": 0.4465,
+      "top1_std_across_seeds": 0.0223
+    },
+    "0.1": {
+      "nll_mean_across_seeds": 2.9727,
+      "nll_std_across_seeds": 0.0678,
+      "top1_mean_across_seeds": 0.4193,
+      "top1_std_across_seeds": 0.0166
+    }
+  },
+  "duration_seconds": 141.0
+}

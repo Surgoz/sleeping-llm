@@ -32,7 +32,7 @@ import torch.nn.functional as F
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 from transformers import AutoModelForCausalLM, AutoTokenizer
-from src.coma.hooks import ComaHook
+from src.coma.hooks import ComaHook, get_sublayer_modules
 from src.awakening.steering import SteeringVector, ActivationSteeringHook
 
 
@@ -45,21 +45,6 @@ PROMPT_UNSEEN = {
     "prompt": "In theoretical physics, dynamical systems poised near the edge of chaos maximize computational",
     "continuation": " storage and long-range information transmission across distributed interacting networks."
 }
-
-
-def get_sublayer_modules(model):
-    """Returns lists of attention and mlp submodules across architectures."""
-    if hasattr(model, "transformer") and hasattr(model.transformer, "h"):
-        blocks = model.transformer.h
-        attn_mods = [b.attn for b in blocks]
-        mlp_mods = [b.mlp for b in blocks]
-        return blocks, attn_mods, mlp_mods
-    elif hasattr(model, "gpt_neox") and hasattr(model.gpt_neox, "layers"):
-        blocks = model.gpt_neox.layers
-        attn_mods = [b.attention for b in blocks]
-        mlp_mods = [b.mlp for b in blocks]
-        return blocks, attn_mods, mlp_mods
-    raise ValueError(f"Unsupported model architecture: {type(model)}")
 
 
 def compute_nll_metrics(model, full_inputs, prompt_len: int) -> Dict[str, float]:

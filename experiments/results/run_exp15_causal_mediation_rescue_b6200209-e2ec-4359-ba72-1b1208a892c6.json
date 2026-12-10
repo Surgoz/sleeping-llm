@@ -1,0 +1,2357 @@
+{
+  "experiment": "15_causal_mediation_and_selective_rescue",
+  "run_uuid": "b6200209-e2ec-4359-ba72-1b1208a892c6",
+  "timestamp": "2026-11-07T18:27:14.580282-03:00",
+  "part1_exact_toposim_metrics": {
+    "1_intact_awake": {
+      "longitudinal_full": {
+        "cosine_sim": 1.0,
+        "pearson_r": 1.0,
+        "frob_sim": 1.0,
+        "rel_frob_dist": 0.0,
+        "mae": 0.0
+      },
+      "broadcast_full": {
+        "cosine_sim": 1.0,
+        "pearson_r": 1.0,
+        "frob_sim": 1.0,
+        "rel_frob_dist": 0.0,
+        "mae": 0.0
+      },
+      "longitudinal_internal_L4_L21": {
+        "cosine_sim": 1.0,
+        "pearson_r": 1.0,
+        "frob_sim": 1.0,
+        "rel_frob_dist": 0.0,
+        "mae": 0.0
+      },
+      "broadcast_internal_L4_L21": {
+        "cosine_sim": 1.0,
+        "pearson_r": 1.0,
+        "frob_sim": 1.0,
+        "rel_frob_dist": 0.0,
+        "mae": 0.0
+      },
+      "terminal_readout_col_L23_mean": 0.8257
+    },
+    "2_deep_coma_type_a": {
+      "longitudinal_full": {
+        "cosine_sim": 0.795,
+        "pearson_r": 0.5802,
+        "frob_sim": 0.3817,
+        "rel_frob_dist": 0.6183,
+        "mae": 0.3999
+      },
+      "broadcast_full": {
+        "cosine_sim": 0.6343,
+        "pearson_r": -0.6029,
+        "frob_sim": 0.0,
+        "rel_frob_dist": 4.1602,
+        "mae": 0.2524
+      },
+      "longitudinal_internal_L4_L21": {
+        "cosine_sim": 0.8664,
+        "pearson_r": 0.7476,
+        "frob_sim": 0.492,
+        "rel_frob_dist": 0.508,
+        "mae": 0.3105
+      },
+      "broadcast_internal_L4_L21": {
+        "cosine_sim": 0.6577,
+        "pearson_r": -0.6113,
+        "frob_sim": 0.0,
+        "rel_frob_dist": 4.6126,
+        "mae": 0.2825
+      },
+      "terminal_readout_col_L23_mean": 0.1128
+    },
+    "3_autonomous_homeostatic": {
+      "longitudinal_full": {
+        "cosine_sim": 0.9984,
+        "pearson_r": 0.9814,
+        "frob_sim": 0.9405,
+        "rel_frob_dist": 0.0595,
+        "mae": 0.0328
+      },
+      "broadcast_full": {
+        "cosine_sim": 0.9867,
+        "pearson_r": 0.8871,
+        "frob_sim": 0.7983,
+        "rel_frob_dist": 0.2017,
+        "mae": 0.0095
+      },
+      "longitudinal_internal_L4_L21": {
+        "cosine_sim": 0.9986,
+        "pearson_r": 0.9853,
+        "frob_sim": 0.9354,
+        "rel_frob_dist": 0.0646,
+        "mae": 0.034
+      },
+      "broadcast_internal_L4_L21": {
+        "cosine_sim": 0.9981,
+        "pearson_r": 0.9846,
+        "frob_sim": 0.936,
+        "rel_frob_dist": 0.064,
+        "mae": 0.0031
+      },
+      "terminal_readout_col_L23_mean": 0.8517
+    },
+    "4_covert_integration_cmd": {
+      "longitudinal_full": {
+        "cosine_sim": 0.966,
+        "pearson_r": 0.6561,
+        "frob_sim": 0.7234,
+        "rel_frob_dist": 0.2766,
+        "mae": 0.1216
+      },
+      "broadcast_full": {
+        "cosine_sim": 0.9869,
+        "pearson_r": 0.8828,
+        "frob_sim": 0.8383,
+        "rel_frob_dist": 0.1617,
+        "mae": 0.0073
+      },
+      "longitudinal_internal_L4_L21": {
+        "cosine_sim": 0.9986,
+        "pearson_r": 0.9853,
+        "frob_sim": 0.9354,
+        "rel_frob_dist": 0.0646,
+        "mae": 0.034
+      },
+      "broadcast_internal_L4_L21": {
+        "cosine_sim": 0.9981,
+        "pearson_r": 0.9846,
+        "frob_sim": 0.936,
+        "rel_frob_dist": 0.064,
+        "mae": 0.0031
+      },
+      "terminal_readout_col_L23_mean": 0.3974
+    },
+    "5_directional_scramble_type_c": {
+      "longitudinal_full": {
+        "cosine_sim": 0.9623,
+        "pearson_r": 0.1689,
+        "frob_sim": 0.4799,
+        "rel_frob_dist": 0.5201,
+        "mae": 0.3216
+      },
+      "broadcast_full": {
+        "cosine_sim": 0.8419,
+        "pearson_r": 0.242,
+        "frob_sim": 0.0,
+        "rel_frob_dist": 4.2229,
+        "mae": 0.2925
+      },
+      "longitudinal_internal_L4_L21": {
+        "cosine_sim": 0.9581,
+        "pearson_r": 0.1381,
+        "frob_sim": 0.4709,
+        "rel_frob_dist": 0.5291,
+        "mae": 0.3097
+      },
+      "broadcast_internal_L4_L21": {
+        "cosine_sim": 0.8042,
+        "pearson_r": 0.0533,
+        "frob_sim": 0.0,
+        "rel_frob_dist": 3.911,
+        "mae": 0.2539
+      },
+      "terminal_readout_col_L23_mean": 1.1887
+    },
+    "6_passive_identity_freeze": {
+      "longitudinal_full": {
+        "cosine_sim": 0.9734,
+        "pearson_r": 0.5867,
+        "frob_sim": 0.5723,
+        "rel_frob_dist": 0.4277,
+        "mae": 0.2467
+      },
+      "broadcast_full": {
+        "cosine_sim": 0.9075,
+        "pearson_r": 0.8325,
+        "frob_sim": 0.4577,
+        "rel_frob_dist": 0.5423,
+        "mae": 0.0303
+      },
+      "longitudinal_internal_L4_L21": {
+        "cosine_sim": 0.9826,
+        "pearson_r": 0.6633,
+        "frob_sim": 0.7167,
+        "rel_frob_dist": 0.2833,
+        "mae": 0.1552
+      },
+      "broadcast_internal_L4_L21": {
+        "cosine_sim": 0.9569,
+        "pearson_r": 0.9396,
+        "frob_sim": 0.7042,
+        "rel_frob_dist": 0.2958,
+        "mae": 0.0192
+      },
+      "terminal_readout_col_L23_mean": 1.3928
+    }
+  },
+  "part2_position_subspace_and_magnitude_controls": {
+    "position_and_subspace_grid": {
+      "pos1_random": {
+        "intact": {
+          "gain_L12_to_L21_long": 0.5757,
+          "gain_L12_to_L21_long_ci95": [
+            0.5221,
+            0.6333
+          ],
+          "gain_L12_to_L21_broad": 0.0471,
+          "gain_L12_to_L23_readout": 0.7457
+        },
+        "coma": {
+          "gain_L12_to_L21_long": 0.0536,
+          "gain_L12_to_L21_long_ci95": [
+            0.0402,
+            0.0652
+          ],
+          "gain_L12_to_L21_broad": 0.4138,
+          "gain_L12_to_L23_readout": 0.0165
+        },
+        "autonomous": {
+          "gain_L12_to_L21_long": 0.4699,
+          "gain_L12_to_L21_long_ci95": [
+            0.4125,
+            0.5392
+          ],
+          "gain_L12_to_L21_broad": 0.0469,
+          "gain_L12_to_L23_readout": 0.7428
+        }
+      },
+      "pos1_on_manifold": {
+        "intact": {
+          "gain_L12_to_L21_long": 0.8261,
+          "gain_L12_to_L21_long_ci95": [
+            0.7579,
+            0.8935
+          ],
+          "gain_L12_to_L21_broad": 0.0481,
+          "gain_L12_to_L23_readout": 1.0779
+        },
+        "coma": {
+          "gain_L12_to_L21_long": 0.0448,
+          "gain_L12_to_L21_long_ci95": [
+            0.0306,
+            0.0616
+          ],
+          "gain_L12_to_L21_broad": 0.3404,
+          "gain_L12_to_L23_readout": 0.0145
+        },
+        "autonomous": {
+          "gain_L12_to_L21_long": 0.6741,
+          "gain_L12_to_L21_long_ci95": [
+            0.5991,
+            0.7633
+          ],
+          "gain_L12_to_L21_broad": 0.0497,
+          "gain_L12_to_L23_readout": 1.0845
+        }
+      },
+      "pos1_permuted_semantic": {
+        "intact": {
+          "gain_L12_to_L21_long": 0.633,
+          "gain_L12_to_L21_long_ci95": [
+            0.5228,
+            0.777
+          ],
+          "gain_L12_to_L21_broad": 0.0475,
+          "gain_L12_to_L23_readout": 0.8766
+        },
+        "coma": {
+          "gain_L12_to_L21_long": 0.0508,
+          "gain_L12_to_L21_long_ci95": [
+            0.0349,
+            0.0656
+          ],
+          "gain_L12_to_L21_broad": 0.3194,
+          "gain_L12_to_L23_readout": 0.0141
+        },
+        "autonomous": {
+          "gain_L12_to_L21_long": 0.5245,
+          "gain_L12_to_L21_long_ci95": [
+            0.4248,
+            0.6424
+          ],
+          "gain_L12_to_L21_broad": 0.0466,
+          "gain_L12_to_L23_readout": 0.8373
+        }
+      },
+      "pos3_random": {
+        "intact": {
+          "gain_L12_to_L21_long": 0.5763,
+          "gain_L12_to_L21_long_ci95": [
+            0.5181,
+            0.6355
+          ],
+          "gain_L12_to_L21_broad": 0.0842,
+          "gain_L12_to_L23_readout": 0.7509
+        },
+        "coma": {
+          "gain_L12_to_L21_long": 0.0076,
+          "gain_L12_to_L21_long_ci95": [
+            0.0051,
+            0.0104
+          ],
+          "gain_L12_to_L21_broad": 0.1875,
+          "gain_L12_to_L23_readout": 0.0018
+        },
+        "autonomous": {
+          "gain_L12_to_L21_long": 0.5319,
+          "gain_L12_to_L21_long_ci95": [
+            0.4675,
+            0.5993
+          ],
+          "gain_L12_to_L21_broad": 0.0774,
+          "gain_L12_to_L23_readout": 0.8096
+        }
+      },
+      "pos3_on_manifold": {
+        "intact": {
+          "gain_L12_to_L21_long": 0.7286,
+          "gain_L12_to_L21_long_ci95": [
+            0.5945,
+            0.9037
+          ],
+          "gain_L12_to_L21_broad": 0.0549,
+          "gain_L12_to_L23_readout": 0.9697
+        },
+        "coma": {
+          "gain_L12_to_L21_long": 0.0103,
+          "gain_L12_to_L21_long_ci95": [
+            0.0067,
+            0.0139
+          ],
+          "gain_L12_to_L21_broad": 0.2056,
+          "gain_L12_to_L23_readout": 0.0024
+        },
+        "autonomous": {
+          "gain_L12_to_L21_long": 0.6441,
+          "gain_L12_to_L21_long_ci95": [
+            0.505,
+            0.8127
+          ],
+          "gain_L12_to_L21_broad": 0.0589,
+          "gain_L12_to_L23_readout": 1.0097
+        }
+      },
+      "pos3_permuted_semantic": {
+        "intact": {
+          "gain_L12_to_L21_long": 0.4315,
+          "gain_L12_to_L21_long_ci95": [
+            0.3333,
+            0.5604
+          ],
+          "gain_L12_to_L21_broad": 0.0503,
+          "gain_L12_to_L23_readout": 0.5486
+        },
+        "coma": {
+          "gain_L12_to_L21_long": 0.0067,
+          "gain_L12_to_L21_long_ci95": [
+            0.0047,
+            0.0084
+          ],
+          "gain_L12_to_L21_broad": 0.2243,
+          "gain_L12_to_L23_readout": 0.0017
+        },
+        "autonomous": {
+          "gain_L12_to_L21_long": 0.3802,
+          "gain_L12_to_L21_long_ci95": [
+            0.2812,
+            0.5039
+          ],
+          "gain_L12_to_L21_broad": 0.0506,
+          "gain_L12_to_L23_readout": 0.576
+        }
+      },
+      "pos5_random": {
+        "intact": {
+          "gain_L12_to_L21_long": 0.5787,
+          "gain_L12_to_L21_long_ci95": [
+            0.5135,
+            0.6574
+          ],
+          "gain_L12_to_L21_broad": 0.0428,
+          "gain_L12_to_L23_readout": 0.818
+        },
+        "coma": {
+          "gain_L12_to_L21_long": 0.0042,
+          "gain_L12_to_L21_long_ci95": [
+            0.003,
+            0.0053
+          ],
+          "gain_L12_to_L21_broad": 0.0871,
+          "gain_L12_to_L23_readout": 0.0016
+        },
+        "autonomous": {
+          "gain_L12_to_L21_long": 0.5434,
+          "gain_L12_to_L21_long_ci95": [
+            0.4761,
+            0.6209
+          ],
+          "gain_L12_to_L21_broad": 0.0448,
+          "gain_L12_to_L23_readout": 0.8366
+        }
+      },
+      "pos5_on_manifold": {
+        "intact": {
+          "gain_L12_to_L21_long": 0.8494,
+          "gain_L12_to_L21_long_ci95": [
+            0.7275,
+            1.019
+          ],
+          "gain_L12_to_L21_broad": 0.0452,
+          "gain_L12_to_L23_readout": 1.1318
+        },
+        "coma": {
+          "gain_L12_to_L21_long": 0.005,
+          "gain_L12_to_L21_long_ci95": [
+            0.0035,
+            0.007
+          ],
+          "gain_L12_to_L21_broad": 0.0894,
+          "gain_L12_to_L23_readout": 0.0021
+        },
+        "autonomous": {
+          "gain_L12_to_L21_long": 0.7711,
+          "gain_L12_to_L21_long_ci95": [
+            0.6354,
+            0.9789
+          ],
+          "gain_L12_to_L21_broad": 0.0508,
+          "gain_L12_to_L23_readout": 1.1682
+        }
+      },
+      "pos5_permuted_semantic": {
+        "intact": {
+          "gain_L12_to_L21_long": 0.5717,
+          "gain_L12_to_L21_long_ci95": [
+            0.472,
+            0.6675
+          ],
+          "gain_L12_to_L21_broad": 0.0358,
+          "gain_L12_to_L23_readout": 0.7432
+        },
+        "coma": {
+          "gain_L12_to_L21_long": 0.0038,
+          "gain_L12_to_L21_long_ci95": [
+            0.0027,
+            0.0049
+          ],
+          "gain_L12_to_L21_broad": 0.0703,
+          "gain_L12_to_L23_readout": 0.0014
+        },
+        "autonomous": {
+          "gain_L12_to_L21_long": 0.5024,
+          "gain_L12_to_L21_long_ci95": [
+            0.4007,
+            0.6183
+          ],
+          "gain_L12_to_L21_broad": 0.0416,
+          "gain_L12_to_L23_readout": 0.7573
+        }
+      }
+    },
+    "magnitude_sweep_pos3_autonomous": {
+      "mix_0.25": {
+        "on_manifold": {
+          "gain_L12_to_L21_long": 0.4077,
+          "gain_L12_to_L21_long_ci95": [
+            0.3492,
+            0.4661
+          ],
+          "gain_L12_to_L21_broad": 0.0559,
+          "gain_L12_to_L23_readout": 0.6237
+        },
+        "permuted_semantic": {
+          "gain_L12_to_L21_long": 0.275,
+          "gain_L12_to_L21_long_ci95": [
+            0.224,
+            0.34
+          ],
+          "gain_L12_to_L21_broad": 0.0429,
+          "gain_L12_to_L23_readout": 0.4193
+        },
+        "random": {
+          "gain_L12_to_L21_long": 0.3199,
+          "gain_L12_to_L21_long_ci95": [
+            0.2604,
+            0.385
+          ],
+          "gain_L12_to_L21_broad": 0.0476,
+          "gain_L12_to_L23_readout": 0.4884
+        }
+      },
+      "mix_0.50": {
+        "on_manifold": {
+          "gain_L12_to_L21_long": 0.6441,
+          "gain_L12_to_L21_long_ci95": [
+            0.505,
+            0.8127
+          ],
+          "gain_L12_to_L21_broad": 0.0589,
+          "gain_L12_to_L23_readout": 1.0097
+        },
+        "permuted_semantic": {
+          "gain_L12_to_L21_long": 0.3802,
+          "gain_L12_to_L21_long_ci95": [
+            0.2812,
+            0.5039
+          ],
+          "gain_L12_to_L21_broad": 0.0506,
+          "gain_L12_to_L23_readout": 0.576
+        },
+        "random": {
+          "gain_L12_to_L21_long": 0.5319,
+          "gain_L12_to_L21_long_ci95": [
+            0.4675,
+            0.5993
+          ],
+          "gain_L12_to_L21_broad": 0.0774,
+          "gain_L12_to_L23_readout": 0.8096
+        }
+      },
+      "mix_0.75": {
+        "on_manifold": {
+          "gain_L12_to_L21_long": 0.6909,
+          "gain_L12_to_L21_long_ci95": [
+            0.5925,
+            0.8113
+          ],
+          "gain_L12_to_L21_broad": 0.0524,
+          "gain_L12_to_L23_readout": 1.1148
+        },
+        "permuted_semantic": {
+          "gain_L12_to_L21_long": 0.6324,
+          "gain_L12_to_L21_long_ci95": [
+            0.517,
+            0.752
+          ],
+          "gain_L12_to_L21_broad": 0.0598,
+          "gain_L12_to_L23_readout": 0.9354
+        },
+        "random": {
+          "gain_L12_to_L21_long": 0.7695,
+          "gain_L12_to_L21_long_ci95": [
+            0.7167,
+            0.8232
+          ],
+          "gain_L12_to_L21_broad": 0.0832,
+          "gain_L12_to_L23_readout": 0.9842
+        }
+      }
+    }
+  },
+  "part3_matched_directional_controls": {
+    "L16_principal_30deg": {
+      "layer": 16,
+      "angle_deg": 30.0,
+      "subspace": "principal",
+      "nll_mean": 4.225,
+      "nll_ci95": [
+        3.6175,
+        4.8575
+      ],
+      "top1_mean": 0.3039,
+      "top1_ci95": [
+        0.213,
+        0.403
+      ],
+      "gen_bigram_rep_mean": 0.0179,
+      "gain_L12_to_L21_long": 0.6071,
+      "gain_L12_to_L23_readout": 0.7828,
+      "norm_at_rotated_layer": {
+        "pos0_sink_mean": 1702.11,
+        "pos0_sink_std": 56.21,
+        "pos1plus_sem_mean": 24.71,
+        "pos1plus_sem_std": 1.85,
+        "pos1plus_sem_median": 24.81,
+        "pos1plus_sem_iqr": 2.53
+      }
+    },
+    "L16_nullspace_30deg": {
+      "layer": 16,
+      "angle_deg": 30.0,
+      "subspace": "null",
+      "nll_mean": 3.4636,
+      "nll_ci95": [
+        2.848,
+        4.1865
+      ],
+      "top1_mean": 0.3913,
+      "top1_ci95": [
+        0.2961,
+        0.4929
+      ],
+      "gen_bigram_rep_mean": 0.0,
+      "gain_L12_to_L21_long": 0.637,
+      "gain_L12_to_L23_readout": 0.9567,
+      "norm_at_rotated_layer": {
+        "pos0_sink_mean": 1702.17,
+        "pos0_sink_std": 56.31,
+        "pos1plus_sem_mean": 24.71,
+        "pos1plus_sem_std": 1.85,
+        "pos1plus_sem_median": 24.81,
+        "pos1plus_sem_iqr": 2.53
+      }
+    },
+    "L16_principal_60deg": {
+      "layer": 16,
+      "angle_deg": 60.0,
+      "subspace": "principal",
+      "nll_mean": 7.9558,
+      "nll_ci95": [
+        7.5086,
+        8.4067
+      ],
+      "top1_mean": 0.0711,
+      "top1_ci95": [
+        0.0364,
+        0.1108
+      ],
+      "gen_bigram_rep_mean": 0.0536,
+      "gain_L12_to_L21_long": 0.5694,
+      "gain_L12_to_L23_readout": 0.7766,
+      "norm_at_rotated_layer": {
+        "pos0_sink_mean": 1702.16,
+        "pos0_sink_std": 56.23,
+        "pos1plus_sem_mean": 24.71,
+        "pos1plus_sem_std": 1.85,
+        "pos1plus_sem_median": 24.81,
+        "pos1plus_sem_iqr": 2.53
+      }
+    },
+    "L16_nullspace_60deg": {
+      "layer": 16,
+      "angle_deg": 60.0,
+      "subspace": "null",
+      "nll_mean": 7.9779,
+      "nll_ci95": [
+        7.4053,
+        8.6432
+      ],
+      "top1_mean": 0.0742,
+      "top1_ci95": [
+        0.0424,
+        0.1121
+      ],
+      "gen_bigram_rep_mean": 0.0536,
+      "gain_L12_to_L21_long": 0.4577,
+      "gain_L12_to_L23_readout": 0.5877,
+      "norm_at_rotated_layer": {
+        "pos0_sink_mean": 1702.17,
+        "pos0_sink_std": 56.26,
+        "pos1plus_sem_mean": 24.71,
+        "pos1plus_sem_std": 1.85,
+        "pos1plus_sem_median": 24.81,
+        "pos1plus_sem_iqr": 2.53
+      }
+    },
+    "L16_principal_90deg": {
+      "layer": 16,
+      "angle_deg": 90.0,
+      "subspace": "principal",
+      "nll_mean": 12.4272,
+      "nll_ci95": [
+        11.7791,
+        13.0929
+      ],
+      "top1_mean": 0.0183,
+      "top1_ci95": [
+        0.0,
+        0.045
+      ],
+      "gen_bigram_rep_mean": 0.0,
+      "gain_L12_to_L21_long": 0.2581,
+      "gain_L12_to_L23_readout": 0.3238,
+      "norm_at_rotated_layer": {
+        "pos0_sink_mean": 1702.17,
+        "pos0_sink_std": 56.27,
+        "pos1plus_sem_mean": 24.71,
+        "pos1plus_sem_std": 1.85,
+        "pos1plus_sem_median": 24.81,
+        "pos1plus_sem_iqr": 2.53
+      }
+    },
+    "L16_nullspace_90deg": {
+      "layer": 16,
+      "angle_deg": 90.0,
+      "subspace": "null",
+      "nll_mean": 13.3744,
+      "nll_ci95": [
+        12.5897,
+        14.0967
+      ],
+      "top1_mean": 0.0045,
+      "top1_ci95": [
+        0.0,
+        0.0136
+      ],
+      "gen_bigram_rep_mean": 0.0,
+      "gain_L12_to_L21_long": 0.0259,
+      "gain_L12_to_L23_readout": 0.0353,
+      "norm_at_rotated_layer": {
+        "pos0_sink_mean": 1702.18,
+        "pos0_sink_std": 56.27,
+        "pos1plus_sem_mean": 24.71,
+        "pos1plus_sem_std": 1.85,
+        "pos1plus_sem_median": 24.81,
+        "pos1plus_sem_iqr": 2.53
+      }
+    },
+    "L12_principal_60deg": {
+      "layer": 12,
+      "angle_deg": 60.0,
+      "subspace": "principal",
+      "nll_mean": 10.3498,
+      "nll_ci95": [
+        9.5923,
+        11.1506
+      ],
+      "top1_mean": 0.0,
+      "top1_ci95": [
+        0.0,
+        0.0
+      ],
+      "gen_bigram_rep_mean": 0.0,
+      "gain_L12_to_L21_long": 0.3141,
+      "gain_L12_to_L23_readout": 0.4412,
+      "norm_at_rotated_layer": {
+        "pos0_sink_mean": 1702.79,
+        "pos0_sink_std": 56.27,
+        "pos1plus_sem_mean": 17.83,
+        "pos1plus_sem_std": 1.24,
+        "pos1plus_sem_median": 17.9,
+        "pos1plus_sem_iqr": 1.73
+      }
+    },
+    "L12_nullspace_60deg": {
+      "layer": 12,
+      "angle_deg": 60.0,
+      "subspace": "null",
+      "nll_mean": 8.482,
+      "nll_ci95": [
+        7.7716,
+        9.2336
+      ],
+      "top1_mean": 0.0602,
+      "top1_ci95": [
+        0.0295,
+        0.0962
+      ],
+      "gen_bigram_rep_mean": 0.0,
+      "gain_L12_to_L21_long": 0.6494,
+      "gain_L12_to_L23_readout": 0.8493,
+      "norm_at_rotated_layer": {
+        "pos0_sink_mean": 1702.8,
+        "pos0_sink_std": 56.29,
+        "pos1plus_sem_mean": 17.83,
+        "pos1plus_sem_std": 1.24,
+        "pos1plus_sem_median": 17.9,
+        "pos1plus_sem_iqr": 1.73
+      }
+    },
+    "L20_principal_60deg": {
+      "layer": 20,
+      "angle_deg": 60.0,
+      "subspace": "principal",
+      "nll_mean": 7.8046,
+      "nll_ci95": [
+        7.1152,
+        8.3852
+      ],
+      "top1_mean": 0.0474,
+      "top1_ci95": [
+        0.0163,
+        0.0839
+      ],
+      "gen_bigram_rep_mean": 0.0,
+      "gain_L12_to_L21_long": 0.4743,
+      "gain_L12_to_L23_readout": 0.5849,
+      "norm_at_rotated_layer": {
+        "pos0_sink_mean": 1701.29,
+        "pos0_sink_std": 56.23,
+        "pos1plus_sem_mean": 34.25,
+        "pos1plus_sem_std": 2.95,
+        "pos1plus_sem_median": 34.31,
+        "pos1plus_sem_iqr": 4.19
+      }
+    },
+    "L20_nullspace_60deg": {
+      "layer": 20,
+      "angle_deg": 60.0,
+      "subspace": "null",
+      "nll_mean": 6.8069,
+      "nll_ci95": [
+        6.0943,
+        7.5302
+      ],
+      "top1_mean": 0.1508,
+      "top1_ci95": [
+        0.0945,
+        0.2096
+      ],
+      "gen_bigram_rep_mean": 0.0,
+      "gain_L12_to_L21_long": 0.386,
+      "gain_L12_to_L23_readout": 0.5901,
+      "norm_at_rotated_layer": {
+        "pos0_sink_mean": 1701.29,
+        "pos0_sink_std": 56.26,
+        "pos1plus_sem_mean": 34.25,
+        "pos1plus_sem_std": 2.95,
+        "pos1plus_sem_median": 34.31,
+        "pos1plus_sem_iqr": 4.19
+      }
+    }
+  },
+  "part4_causal_mediation_and_selective_rescue": {
+    "1_baseline_autonomous_homeostasis": {
+      "description": "Uninterrupted Autonomous Homeostasis (L12-L23)",
+      "nll_mean": 2.7631,
+      "nll_std": 1.3658,
+      "nll_ci95": [
+        2.1915,
+        3.4055
+      ],
+      "top1_mean": 0.4662,
+      "top1_ci95": [
+        0.3618,
+        0.5752
+      ],
+      "top5_mean": 0.7089,
+      "gen_bigram_rep_mean": 0.0893,
+      "gen_ttr_mean": 0.8,
+      "norm_distributions": {
+        "L11": {
+          "pos0_sink_mean": 1702.8,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 16.44,
+          "pos1plus_sem_std": 1.14,
+          "pos1plus_sem_median": 16.48,
+          "pos1plus_sem_iqr": 1.55
+        },
+        "L12": {
+          "pos0_sink_mean": 1702.76,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 17.83,
+          "pos1plus_sem_std": 1.24,
+          "pos1plus_sem_median": 17.9,
+          "pos1plus_sem_iqr": 1.73
+        },
+        "L14": {
+          "pos0_sink_mean": 1702.51,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 20.99,
+          "pos1plus_sem_std": 1.5,
+          "pos1plus_sem_median": 21.11,
+          "pos1plus_sem_iqr": 2.09
+        },
+        "L16": {
+          "pos0_sink_mean": 1702.17,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 24.71,
+          "pos1plus_sem_std": 1.85,
+          "pos1plus_sem_median": 24.81,
+          "pos1plus_sem_iqr": 2.53
+        },
+        "L18": {
+          "pos0_sink_mean": 1701.7,
+          "pos0_sink_std": 56.28,
+          "pos1plus_sem_mean": 29.09,
+          "pos1plus_sem_std": 2.32,
+          "pos1plus_sem_median": 29.21,
+          "pos1plus_sem_iqr": 3.17
+        },
+        "L20": {
+          "pos0_sink_mean": 1701.29,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 34.25,
+          "pos1plus_sem_std": 2.95,
+          "pos1plus_sem_median": 34.31,
+          "pos1plus_sem_iqr": 4.19
+        },
+        "L21": {
+          "pos0_sink_mean": 37.15,
+          "pos0_sink_std": 2.4,
+          "pos1plus_sem_mean": 37.17,
+          "pos1plus_sem_std": 3.33,
+          "pos1plus_sem_median": 37.19,
+          "pos1plus_sem_iqr": 4.79
+        },
+        "L23": {
+          "pos0_sink_mean": 43.74,
+          "pos0_sink_std": 3.31,
+          "pos1plus_sem_mean": 43.78,
+          "pos1plus_sem_std": 4.24,
+          "pos1plus_sem_median": 43.75,
+          "pos1plus_sem_iqr": 6.24
+        }
+      },
+      "per_prompt_nll": [
+        5.306,
+        4.6135,
+        5.6071,
+        1.8782,
+        4.7081,
+        0.9448,
+        1.8091,
+        3.0412,
+        2.9466,
+        2.1779,
+        3.1128,
+        1.0581,
+        1.1707,
+        1.9093,
+        1.2572,
+        2.5014,
+        3.2196,
+        3.5071,
+        1.9591,
+        2.5339
+      ],
+      "per_prompt_top1": [
+        0.0909,
+        0.25,
+        0.0909,
+        0.5385,
+        0.1667,
+        0.7857,
+        0.6667,
+        0.3333,
+        0.3077,
+        0.5385,
+        0.375,
+        0.7857,
+        0.8,
+        0.5,
+        1.0,
+        0.5,
+        0.4286,
+        0.3333,
+        0.5,
+        0.3333
+      ],
+      "samples": {
+        "neuro_1": " flexible adaptation. Innate instincts are innately wired to innately innately",
+        "neuro_2": " is refractory to anesthesia. Cortiocytes are spared from anesthesia. Cort",
+        "physics_1": " tractability. Chaotic dynamical systems are chaotic in the limit chaotic in",
+        "physics_2": " increases.\nEntropy is the measure of the disorder of macrostates. Disorder is"
+      },
+      "gain_L12_to_L21_long": 0.6741,
+      "gain_L12_to_L21_long_ci95": [
+        0.5991,
+        0.7633
+      ],
+      "gain_L12_to_L21_broad": 0.0497,
+      "gain_L12_to_L23_readout": 1.0845
+    },
+    "2a_disrupt_attn_L14_L18": {
+      "description": "Disrupt Cross-Token Attention in L14-L18 (Norm Profile Locked)",
+      "nll_mean": 3.4081,
+      "nll_std": 1.2128,
+      "nll_ci95": [
+        2.8857,
+        3.9466
+      ],
+      "top1_mean": 0.3368,
+      "top1_ci95": [
+        0.2538,
+        0.4207
+      ],
+      "top5_mean": 0.6065,
+      "gen_bigram_rep_mean": 0.0893,
+      "gen_ttr_mean": 0.8333,
+      "norm_distributions": {
+        "L11": {
+          "pos0_sink_mean": 1702.8,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 16.44,
+          "pos1plus_sem_std": 1.14,
+          "pos1plus_sem_median": 16.48,
+          "pos1plus_sem_iqr": 1.55
+        },
+        "L12": {
+          "pos0_sink_mean": 1702.76,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 17.83,
+          "pos1plus_sem_std": 1.24,
+          "pos1plus_sem_median": 17.9,
+          "pos1plus_sem_iqr": 1.73
+        },
+        "L14": {
+          "pos0_sink_mean": 1702.55,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 20.99,
+          "pos1plus_sem_std": 1.5,
+          "pos1plus_sem_median": 21.1,
+          "pos1plus_sem_iqr": 2.09
+        },
+        "L16": {
+          "pos0_sink_mean": 1702.31,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 24.71,
+          "pos1plus_sem_std": 1.85,
+          "pos1plus_sem_median": 24.81,
+          "pos1plus_sem_iqr": 2.53
+        },
+        "L18": {
+          "pos0_sink_mean": 1702.11,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 29.09,
+          "pos1plus_sem_std": 2.32,
+          "pos1plus_sem_median": 29.2,
+          "pos1plus_sem_iqr": 3.17
+        },
+        "L20": {
+          "pos0_sink_mean": 1701.69,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 34.25,
+          "pos1plus_sem_std": 2.95,
+          "pos1plus_sem_median": 34.31,
+          "pos1plus_sem_iqr": 4.19
+        },
+        "L21": {
+          "pos0_sink_mean": 37.16,
+          "pos0_sink_std": 2.4,
+          "pos1plus_sem_mean": 37.17,
+          "pos1plus_sem_std": 3.33,
+          "pos1plus_sem_median": 37.2,
+          "pos1plus_sem_iqr": 4.8
+        },
+        "L23": {
+          "pos0_sink_mean": 43.75,
+          "pos0_sink_std": 3.31,
+          "pos1plus_sem_mean": 43.78,
+          "pos1plus_sem_std": 4.24,
+          "pos1plus_sem_median": 43.75,
+          "pos1plus_sem_iqr": 6.24
+        }
+      },
+      "per_prompt_nll": [
+        5.5396,
+        4.9177,
+        5.7219,
+        2.7097,
+        4.6359,
+        2.0806,
+        2.3831,
+        3.9521,
+        3.147,
+        3.2949,
+        2.9304,
+        1.8207,
+        1.6038,
+        2.9805,
+        1.957,
+        3.8264,
+        5.0048,
+        4.0,
+        2.7422,
+        2.9139
+      ],
+      "per_prompt_top1": [
+        0.0909,
+        0.0833,
+        0.0909,
+        0.3077,
+        0.1667,
+        0.4286,
+        0.6,
+        0.25,
+        0.4615,
+        0.4615,
+        0.375,
+        0.5,
+        0.8,
+        0.3333,
+        0.5,
+        0.0,
+        0.2857,
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "samples": {
+        "neuro_1": " leaps. Deductive inferences are deduction. Deductive inferences are in",
+        "neuro_2": " is refractory to benzodiazepines. Diazepam is effective in",
+        "physics_1": " overhead. Chaos theory predicts the onset of chaos in a dynamical system.",
+        "physics_2": " returns to its initial state. Frozen thermodynamics is Morse theory. ...\\nThe"
+      },
+      "gain_L12_to_L21_long": 0.8415,
+      "gain_L12_to_L21_long_ci95": [
+        0.7518,
+        0.9433
+      ],
+      "gain_L12_to_L21_broad": 0.0337,
+      "gain_L12_to_L23_readout": 1.2916
+    },
+    "2b_partial_rescue_attn_L14_L18": {
+      "description": "Selective 50% Rescue of Attention Routing in L14-L18 (Norm Profile Locked)",
+      "nll_mean": 2.8602,
+      "nll_std": 1.2761,
+      "nll_ci95": [
+        2.3268,
+        3.4316
+      ],
+      "top1_mean": 0.4393,
+      "top1_ci95": [
+        0.3348,
+        0.5533
+      ],
+      "top5_mean": 0.6881,
+      "gen_bigram_rep_mean": 0.125,
+      "gen_ttr_mean": 0.7833,
+      "norm_distributions": {
+        "L11": {
+          "pos0_sink_mean": 1702.8,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 16.44,
+          "pos1plus_sem_std": 1.14,
+          "pos1plus_sem_median": 16.48,
+          "pos1plus_sem_iqr": 1.55
+        },
+        "L12": {
+          "pos0_sink_mean": 1702.76,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 17.83,
+          "pos1plus_sem_std": 1.24,
+          "pos1plus_sem_median": 17.9,
+          "pos1plus_sem_iqr": 1.73
+        },
+        "L14": {
+          "pos0_sink_mean": 1702.53,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 20.99,
+          "pos1plus_sem_std": 1.5,
+          "pos1plus_sem_median": 21.11,
+          "pos1plus_sem_iqr": 2.09
+        },
+        "L16": {
+          "pos0_sink_mean": 1702.24,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 24.71,
+          "pos1plus_sem_std": 1.85,
+          "pos1plus_sem_median": 24.81,
+          "pos1plus_sem_iqr": 2.53
+        },
+        "L18": {
+          "pos0_sink_mean": 1701.91,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 29.09,
+          "pos1plus_sem_std": 2.32,
+          "pos1plus_sem_median": 29.2,
+          "pos1plus_sem_iqr": 3.16
+        },
+        "L20": {
+          "pos0_sink_mean": 1701.5,
+          "pos0_sink_std": 56.25,
+          "pos1plus_sem_mean": 34.25,
+          "pos1plus_sem_std": 2.95,
+          "pos1plus_sem_median": 34.3,
+          "pos1plus_sem_iqr": 4.18
+        },
+        "L21": {
+          "pos0_sink_mean": 37.16,
+          "pos0_sink_std": 2.4,
+          "pos1plus_sem_mean": 37.17,
+          "pos1plus_sem_std": 3.33,
+          "pos1plus_sem_median": 37.2,
+          "pos1plus_sem_iqr": 4.79
+        },
+        "L23": {
+          "pos0_sink_mean": 43.75,
+          "pos0_sink_std": 3.31,
+          "pos1plus_sem_mean": 43.78,
+          "pos1plus_sem_std": 4.24,
+          "pos1plus_sem_median": 43.76,
+          "pos1plus_sem_iqr": 6.24
+        }
+      },
+      "per_prompt_nll": [
+        5.2501,
+        4.6784,
+        5.4188,
+        2.0514,
+        4.4322,
+        1.07,
+        1.9423,
+        3.1175,
+        2.9489,
+        2.3681,
+        3.0306,
+        1.2934,
+        1.2573,
+        2.2875,
+        1.3453,
+        2.7337,
+        3.7639,
+        3.4605,
+        2.0773,
+        2.6762
+      ],
+      "per_prompt_top1": [
+        0.0909,
+        0.1667,
+        0.0909,
+        0.3846,
+        0.0833,
+        0.7857,
+        0.7333,
+        0.3333,
+        0.3077,
+        0.5385,
+        0.375,
+        0.6429,
+        0.8,
+        0.3333,
+        1.0,
+        0.5,
+        0.2857,
+        0.3333,
+        0.6667,
+        0.3333
+      ],
+      "samples": {
+        "neuro_1": " orchestration.bergstroem, a Nobel laureate in economics, has",
+        "neuro_2": " is refractory to benzodiazepines. Benzodiazepines",
+        "physics_1": " tractability. Chaotic dynamics are ubiquitous in nature. Chaotic dynamics are",
+        "physics_2": " increases.\nA. Correct\nB. Incorrect\nAnswer:\nA\n\n(M"
+      },
+      "gain_L12_to_L21_long": 0.7458,
+      "gain_L12_to_L21_long_ci95": [
+        0.6687,
+        0.8416
+      ],
+      "gain_L12_to_L21_broad": 0.0379,
+      "gain_L12_to_L23_readout": 1.1754
+    },
+    "2c_full_rescue_attn_L14_L18": {
+      "description": "Selective 100% Rescue of Attention Routing in L14-L18 (Norm Profile Locked)",
+      "nll_mean": 2.7631,
+      "nll_std": 1.3658,
+      "nll_ci95": [
+        2.1915,
+        3.4055
+      ],
+      "top1_mean": 0.4662,
+      "top1_ci95": [
+        0.3618,
+        0.5752
+      ],
+      "top5_mean": 0.7089,
+      "gen_bigram_rep_mean": 0.0893,
+      "gen_ttr_mean": 0.8,
+      "norm_distributions": {
+        "L11": {
+          "pos0_sink_mean": 1702.8,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 16.44,
+          "pos1plus_sem_std": 1.14,
+          "pos1plus_sem_median": 16.48,
+          "pos1plus_sem_iqr": 1.55
+        },
+        "L12": {
+          "pos0_sink_mean": 1702.76,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 17.83,
+          "pos1plus_sem_std": 1.24,
+          "pos1plus_sem_median": 17.9,
+          "pos1plus_sem_iqr": 1.73
+        },
+        "L14": {
+          "pos0_sink_mean": 1702.51,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 20.99,
+          "pos1plus_sem_std": 1.5,
+          "pos1plus_sem_median": 21.11,
+          "pos1plus_sem_iqr": 2.09
+        },
+        "L16": {
+          "pos0_sink_mean": 1702.17,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 24.71,
+          "pos1plus_sem_std": 1.85,
+          "pos1plus_sem_median": 24.81,
+          "pos1plus_sem_iqr": 2.53
+        },
+        "L18": {
+          "pos0_sink_mean": 1701.7,
+          "pos0_sink_std": 56.28,
+          "pos1plus_sem_mean": 29.09,
+          "pos1plus_sem_std": 2.32,
+          "pos1plus_sem_median": 29.21,
+          "pos1plus_sem_iqr": 3.17
+        },
+        "L20": {
+          "pos0_sink_mean": 1701.29,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 34.25,
+          "pos1plus_sem_std": 2.95,
+          "pos1plus_sem_median": 34.31,
+          "pos1plus_sem_iqr": 4.19
+        },
+        "L21": {
+          "pos0_sink_mean": 37.15,
+          "pos0_sink_std": 2.4,
+          "pos1plus_sem_mean": 37.17,
+          "pos1plus_sem_std": 3.33,
+          "pos1plus_sem_median": 37.19,
+          "pos1plus_sem_iqr": 4.79
+        },
+        "L23": {
+          "pos0_sink_mean": 43.74,
+          "pos0_sink_std": 3.31,
+          "pos1plus_sem_mean": 43.78,
+          "pos1plus_sem_std": 4.24,
+          "pos1plus_sem_median": 43.75,
+          "pos1plus_sem_iqr": 6.24
+        }
+      },
+      "per_prompt_nll": [
+        5.306,
+        4.6135,
+        5.6071,
+        1.8782,
+        4.7081,
+        0.9448,
+        1.8091,
+        3.0412,
+        2.9466,
+        2.1779,
+        3.1128,
+        1.0581,
+        1.1707,
+        1.9093,
+        1.2572,
+        2.5014,
+        3.2196,
+        3.5071,
+        1.9591,
+        2.5339
+      ],
+      "per_prompt_top1": [
+        0.0909,
+        0.25,
+        0.0909,
+        0.5385,
+        0.1667,
+        0.7857,
+        0.6667,
+        0.3333,
+        0.3077,
+        0.5385,
+        0.375,
+        0.7857,
+        0.8,
+        0.5,
+        1.0,
+        0.5,
+        0.4286,
+        0.3333,
+        0.5,
+        0.3333
+      ],
+      "samples": {
+        "neuro_1": " flexible adaptation. Innate instincts are innately wired to innately innately",
+        "neuro_2": " is refractory to anesthesia. Cortiocytes are spared from anesthesia. Cort",
+        "physics_1": " tractability. Chaotic dynamical systems are chaotic in the limit chaotic in",
+        "physics_2": " increases.\nEntropy is the measure of the disorder of macrostates. Disorder is"
+      },
+      "gain_L12_to_L21_long": 0.6741,
+      "gain_L12_to_L21_long_ci95": [
+        0.5991,
+        0.7633
+      ],
+      "gain_L12_to_L21_broad": 0.0497,
+      "gain_L12_to_L23_readout": 1.0845
+    },
+    "3a_disrupt_mlp_L14_L18": {
+      "description": "Disrupt Deep MLP Transformation in L14-L18 (Norm Profile Locked)",
+      "nll_mean": 4.2138,
+      "nll_std": 1.5109,
+      "nll_ci95": [
+        3.569,
+        4.9329
+      ],
+      "top1_mean": 0.2559,
+      "top1_ci95": [
+        0.1859,
+        0.3271
+      ],
+      "top5_mean": 0.5077,
+      "gen_bigram_rep_mean": 0.3571,
+      "gen_ttr_mean": 0.5333,
+      "norm_distributions": {
+        "L11": {
+          "pos0_sink_mean": 1702.8,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 16.44,
+          "pos1plus_sem_std": 1.14,
+          "pos1plus_sem_median": 16.48,
+          "pos1plus_sem_iqr": 1.55
+        },
+        "L12": {
+          "pos0_sink_mean": 1702.76,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 17.83,
+          "pos1plus_sem_std": 1.24,
+          "pos1plus_sem_median": 17.9,
+          "pos1plus_sem_iqr": 1.73
+        },
+        "L14": {
+          "pos0_sink_mean": 1702.56,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 20.99,
+          "pos1plus_sem_std": 1.5,
+          "pos1plus_sem_median": 21.11,
+          "pos1plus_sem_iqr": 2.09
+        },
+        "L16": {
+          "pos0_sink_mean": 1702.46,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 24.71,
+          "pos1plus_sem_std": 1.85,
+          "pos1plus_sem_median": 24.81,
+          "pos1plus_sem_iqr": 2.53
+        },
+        "L18": {
+          "pos0_sink_mean": 1702.17,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 29.09,
+          "pos1plus_sem_std": 2.32,
+          "pos1plus_sem_median": 29.2,
+          "pos1plus_sem_iqr": 3.16
+        },
+        "L20": {
+          "pos0_sink_mean": 1701.77,
+          "pos0_sink_std": 56.25,
+          "pos1plus_sem_mean": 34.25,
+          "pos1plus_sem_std": 2.95,
+          "pos1plus_sem_median": 34.31,
+          "pos1plus_sem_iqr": 4.19
+        },
+        "L21": {
+          "pos0_sink_mean": 37.16,
+          "pos0_sink_std": 2.4,
+          "pos1plus_sem_mean": 37.17,
+          "pos1plus_sem_std": 3.33,
+          "pos1plus_sem_median": 37.19,
+          "pos1plus_sem_iqr": 4.8
+        },
+        "L23": {
+          "pos0_sink_mean": 43.74,
+          "pos0_sink_std": 3.31,
+          "pos1plus_sem_mean": 43.78,
+          "pos1plus_sem_std": 4.24,
+          "pos1plus_sem_median": 43.77,
+          "pos1plus_sem_iqr": 6.23
+        }
+      },
+      "per_prompt_nll": [
+        6.7533,
+        5.1574,
+        6.3411,
+        3.768,
+        5.41,
+        2.8769,
+        2.7607,
+        4.8654,
+        3.6165,
+        3.4072,
+        3.5259,
+        2.5682,
+        1.9124,
+        4.4945,
+        2.5248,
+        7.5045,
+        5.7648,
+        4.533,
+        2.9225,
+        3.5682
+      ],
+      "per_prompt_top1": [
+        0.0909,
+        0.1667,
+        0.0909,
+        0.2308,
+        0.0833,
+        0.3571,
+        0.4,
+        0.0833,
+        0.3077,
+        0.3077,
+        0.375,
+        0.3571,
+        0.6,
+        0.1667,
+        0.5,
+        0.0,
+        0.0,
+        0.3333,
+        0.5,
+        0.1667
+      ],
+      "samples": {
+        "neuro_1": " orchestration. Indian ash ashamicus, ash stone, ash stone,",
+        "neuro_2": " is alloaptic. Cortogenesis, Cortogenesis, Cortogenesis, Cortogenesis",
+        "physics_1": " tractability. Chaologists, chaos enthusiasts, and chaos enthusiasts, are wrestling",
+        "physics_2": " reach zero.熵熵,熵,熵,熵,熵,熵"
+      },
+      "gain_L12_to_L21_long": 0.6181,
+      "gain_L12_to_L21_long_ci95": [
+        0.5648,
+        0.6703
+      ],
+      "gain_L12_to_L21_broad": 0.0503,
+      "gain_L12_to_L23_readout": 1.3393
+    },
+    "3b_partial_rescue_mlp_L14_L18": {
+      "description": "Selective 50% Rescue of MLP Transformation in L14-L18 (Norm Profile Locked)",
+      "nll_mean": 3.113,
+      "nll_std": 1.3538,
+      "nll_ci95": [
+        2.5358,
+        3.7346
+      ],
+      "top1_mean": 0.4165,
+      "top1_ci95": [
+        0.3165,
+        0.5121
+      ],
+      "top5_mean": 0.6947,
+      "gen_bigram_rep_mean": 0.2143,
+      "gen_ttr_mean": 0.75,
+      "norm_distributions": {
+        "L11": {
+          "pos0_sink_mean": 1702.8,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 16.44,
+          "pos1plus_sem_std": 1.14,
+          "pos1plus_sem_median": 16.48,
+          "pos1plus_sem_iqr": 1.55
+        },
+        "L12": {
+          "pos0_sink_mean": 1702.76,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 17.83,
+          "pos1plus_sem_std": 1.24,
+          "pos1plus_sem_median": 17.9,
+          "pos1plus_sem_iqr": 1.73
+        },
+        "L14": {
+          "pos0_sink_mean": 1702.51,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 20.99,
+          "pos1plus_sem_std": 1.5,
+          "pos1plus_sem_median": 21.1,
+          "pos1plus_sem_iqr": 2.09
+        },
+        "L16": {
+          "pos0_sink_mean": 1702.3,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 24.71,
+          "pos1plus_sem_std": 1.85,
+          "pos1plus_sem_median": 24.81,
+          "pos1plus_sem_iqr": 2.53
+        },
+        "L18": {
+          "pos0_sink_mean": 1701.88,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 29.09,
+          "pos1plus_sem_std": 2.32,
+          "pos1plus_sem_median": 29.2,
+          "pos1plus_sem_iqr": 3.16
+        },
+        "L20": {
+          "pos0_sink_mean": 1701.48,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 34.25,
+          "pos1plus_sem_std": 2.95,
+          "pos1plus_sem_median": 34.32,
+          "pos1plus_sem_iqr": 4.2
+        },
+        "L21": {
+          "pos0_sink_mean": 37.15,
+          "pos0_sink_std": 2.4,
+          "pos1plus_sem_mean": 37.17,
+          "pos1plus_sem_std": 3.33,
+          "pos1plus_sem_median": 37.21,
+          "pos1plus_sem_iqr": 4.8
+        },
+        "L23": {
+          "pos0_sink_mean": 43.74,
+          "pos0_sink_std": 3.31,
+          "pos1plus_sem_mean": 43.78,
+          "pos1plus_sem_std": 4.24,
+          "pos1plus_sem_median": 43.74,
+          "pos1plus_sem_iqr": 6.23
+        }
+      },
+      "per_prompt_nll": [
+        5.6422,
+        4.7214,
+        5.7615,
+        2.1185,
+        4.9284,
+        1.0639,
+        2.0319,
+        3.3765,
+        3.1243,
+        2.4825,
+        3.7627,
+        1.7012,
+        1.312,
+        2.3874,
+        1.8647,
+        4.0625,
+        3.69,
+        3.5741,
+        2.0938,
+        2.5598
+      ],
+      "per_prompt_top1": [
+        0.0909,
+        0.25,
+        0.0909,
+        0.4615,
+        0.0833,
+        0.8571,
+        0.6,
+        0.3333,
+        0.3077,
+        0.5385,
+        0.25,
+        0.5714,
+        0.8,
+        0.3333,
+        0.75,
+        0.25,
+        0.4286,
+        0.3333,
+        0.6667,
+        0.3333
+      ],
+      "samples": {
+        "neuro_1": " orchestration.berghausen disease is a sporadic sporadic sporadic spor",
+        "neuro_2": " disrupts the effector center. Cortical excitability is abrogated",
+        "physics_1": " tractability. Chaotic attractors are ubiquitous in nature, chaos is ubiquitous",
+        "physics_2": " returns to zero. Clauscco Clauscco Clauscco Clauscco Clauscco Claus"
+      },
+      "gain_L12_to_L21_long": 0.5977,
+      "gain_L12_to_L21_long_ci95": [
+        0.5374,
+        0.6746
+      ],
+      "gain_L12_to_L21_broad": 0.0432,
+      "gain_L12_to_L23_readout": 1.132
+    },
+    "3c_full_rescue_mlp_L14_L18": {
+      "description": "Selective 100% Rescue of MLP Transformation in L14-L18 (Norm Profile Locked)",
+      "nll_mean": 2.7631,
+      "nll_std": 1.3658,
+      "nll_ci95": [
+        2.1915,
+        3.4055
+      ],
+      "top1_mean": 0.4662,
+      "top1_ci95": [
+        0.3618,
+        0.5752
+      ],
+      "top5_mean": 0.7089,
+      "gen_bigram_rep_mean": 0.0893,
+      "gen_ttr_mean": 0.8,
+      "norm_distributions": {
+        "L11": {
+          "pos0_sink_mean": 1702.8,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 16.44,
+          "pos1plus_sem_std": 1.14,
+          "pos1plus_sem_median": 16.48,
+          "pos1plus_sem_iqr": 1.55
+        },
+        "L12": {
+          "pos0_sink_mean": 1702.76,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 17.83,
+          "pos1plus_sem_std": 1.24,
+          "pos1plus_sem_median": 17.9,
+          "pos1plus_sem_iqr": 1.73
+        },
+        "L14": {
+          "pos0_sink_mean": 1702.51,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 20.99,
+          "pos1plus_sem_std": 1.5,
+          "pos1plus_sem_median": 21.11,
+          "pos1plus_sem_iqr": 2.09
+        },
+        "L16": {
+          "pos0_sink_mean": 1702.17,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 24.71,
+          "pos1plus_sem_std": 1.85,
+          "pos1plus_sem_median": 24.81,
+          "pos1plus_sem_iqr": 2.53
+        },
+        "L18": {
+          "pos0_sink_mean": 1701.7,
+          "pos0_sink_std": 56.28,
+          "pos1plus_sem_mean": 29.09,
+          "pos1plus_sem_std": 2.32,
+          "pos1plus_sem_median": 29.21,
+          "pos1plus_sem_iqr": 3.17
+        },
+        "L20": {
+          "pos0_sink_mean": 1701.29,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 34.25,
+          "pos1plus_sem_std": 2.95,
+          "pos1plus_sem_median": 34.31,
+          "pos1plus_sem_iqr": 4.19
+        },
+        "L21": {
+          "pos0_sink_mean": 37.15,
+          "pos0_sink_std": 2.4,
+          "pos1plus_sem_mean": 37.17,
+          "pos1plus_sem_std": 3.33,
+          "pos1plus_sem_median": 37.19,
+          "pos1plus_sem_iqr": 4.79
+        },
+        "L23": {
+          "pos0_sink_mean": 43.74,
+          "pos0_sink_std": 3.31,
+          "pos1plus_sem_mean": 43.78,
+          "pos1plus_sem_std": 4.24,
+          "pos1plus_sem_median": 43.75,
+          "pos1plus_sem_iqr": 6.24
+        }
+      },
+      "per_prompt_nll": [
+        5.306,
+        4.6135,
+        5.6071,
+        1.8782,
+        4.7081,
+        0.9448,
+        1.8091,
+        3.0412,
+        2.9466,
+        2.1779,
+        3.1128,
+        1.0581,
+        1.1707,
+        1.9093,
+        1.2572,
+        2.5014,
+        3.2196,
+        3.5071,
+        1.9591,
+        2.5339
+      ],
+      "per_prompt_top1": [
+        0.0909,
+        0.25,
+        0.0909,
+        0.5385,
+        0.1667,
+        0.7857,
+        0.6667,
+        0.3333,
+        0.3077,
+        0.5385,
+        0.375,
+        0.7857,
+        0.8,
+        0.5,
+        1.0,
+        0.5,
+        0.4286,
+        0.3333,
+        0.5,
+        0.3333
+      ],
+      "samples": {
+        "neuro_1": " flexible adaptation. Innate instincts are innately wired to innately innately",
+        "neuro_2": " is refractory to anesthesia. Cortiocytes are spared from anesthesia. Cort",
+        "physics_1": " tractability. Chaotic dynamical systems are chaotic in the limit chaotic in",
+        "physics_2": " increases.\nEntropy is the measure of the disorder of macrostates. Disorder is"
+      },
+      "gain_L12_to_L21_long": 0.6741,
+      "gain_L12_to_L21_long_ci95": [
+        0.5991,
+        0.7633
+      ],
+      "gain_L12_to_L21_broad": 0.0497,
+      "gain_L12_to_L23_readout": 1.0845
+    },
+    "4a_disrupt_L16_principal_60deg": {
+      "description": "Disrupt Principal Subspace Direction at L16 (60 deg, Norm Profile Locked)",
+      "nll_mean": 7.9558,
+      "nll_std": 1.0196,
+      "nll_ci95": [
+        7.5094,
+        8.4046
+      ],
+      "top1_mean": 0.0711,
+      "top1_ci95": [
+        0.0364,
+        0.1108
+      ],
+      "top5_mean": 0.1412,
+      "gen_bigram_rep_mean": 0.0,
+      "gen_ttr_mean": 0.7666,
+      "norm_distributions": {
+        "L11": {
+          "pos0_sink_mean": 1702.8,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 16.44,
+          "pos1plus_sem_std": 1.14,
+          "pos1plus_sem_median": 16.48,
+          "pos1plus_sem_iqr": 1.55
+        },
+        "L12": {
+          "pos0_sink_mean": 1702.76,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 17.83,
+          "pos1plus_sem_std": 1.24,
+          "pos1plus_sem_median": 17.9,
+          "pos1plus_sem_iqr": 1.73
+        },
+        "L14": {
+          "pos0_sink_mean": 1702.51,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 20.99,
+          "pos1plus_sem_std": 1.5,
+          "pos1plus_sem_median": 21.11,
+          "pos1plus_sem_iqr": 2.09
+        },
+        "L16": {
+          "pos0_sink_mean": 1702.24,
+          "pos0_sink_std": 56.24,
+          "pos1plus_sem_mean": 24.71,
+          "pos1plus_sem_std": 1.85,
+          "pos1plus_sem_median": 24.81,
+          "pos1plus_sem_iqr": 2.53
+        },
+        "L18": {
+          "pos0_sink_mean": 1702.27,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 29.09,
+          "pos1plus_sem_std": 2.32,
+          "pos1plus_sem_median": 29.2,
+          "pos1plus_sem_iqr": 3.16
+        },
+        "L20": {
+          "pos0_sink_mean": 1702.28,
+          "pos0_sink_std": 56.3,
+          "pos1plus_sem_mean": 34.25,
+          "pos1plus_sem_std": 2.95,
+          "pos1plus_sem_median": 34.32,
+          "pos1plus_sem_iqr": 4.19
+        },
+        "L21": {
+          "pos0_sink_mean": 37.15,
+          "pos0_sink_std": 2.4,
+          "pos1plus_sem_mean": 37.17,
+          "pos1plus_sem_std": 3.33,
+          "pos1plus_sem_median": 37.19,
+          "pos1plus_sem_iqr": 4.79
+        },
+        "L23": {
+          "pos0_sink_mean": 43.74,
+          "pos0_sink_std": 3.31,
+          "pos1plus_sem_mean": 43.78,
+          "pos1plus_sem_std": 4.24,
+          "pos1plus_sem_median": 43.77,
+          "pos1plus_sem_iqr": 6.22
+        }
+      },
+      "per_prompt_nll": [
+        8.974,
+        10.1705,
+        7.2553,
+        8.5464,
+        8.5414,
+        7.9355,
+        8.8435,
+        8.8982,
+        7.8278,
+        9.108,
+        7.1908,
+        5.911,
+        6.2666,
+        8.7614,
+        6.7158,
+        7.9507,
+        7.2887,
+        7.5765,
+        7.8954,
+        7.4576
+      ],
+      "per_prompt_top1": [
+        0.0,
+        0.0,
+        0.0909,
+        0.0769,
+        0.0833,
+        0.1429,
+        0.0667,
+        0.0833,
+        0.0769,
+        0.0,
+        0.125,
+        0.1429,
+        0.2,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3333
+      ],
+      "samples": {
+        "neuro_1": " in what, in of, 0.8 . 1-in",
+        "neuro_2": ", during of oun has to coun. a,) ( is incor",
+        "physics_1": ".,p:.0ule. to in. a.)WB",
+        "physics_2": ", ____. 0\\n\n ____ is,)WB is."
+      },
+      "gain_L12_to_L21_long": 0.5687,
+      "gain_L12_to_L21_long_ci95": [
+        0.4444,
+        0.6743
+      ],
+      "gain_L12_to_L21_broad": 0.0822,
+      "gain_L12_to_L23_readout": 0.775
+    },
+    "4b_rescue_L16_principal_direction": {
+      "description": "Selective Subspace Rescue of L16 Principal Direction (Norm Profile Locked)",
+      "nll_mean": 2.7631,
+      "nll_std": 1.3658,
+      "nll_ci95": [
+        2.1915,
+        3.4055
+      ],
+      "top1_mean": 0.4662,
+      "top1_ci95": [
+        0.3618,
+        0.5752
+      ],
+      "top5_mean": 0.7089,
+      "gen_bigram_rep_mean": 0.0893,
+      "gen_ttr_mean": 0.8,
+      "norm_distributions": {
+        "L11": {
+          "pos0_sink_mean": 1702.8,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 16.44,
+          "pos1plus_sem_std": 1.14,
+          "pos1plus_sem_median": 16.48,
+          "pos1plus_sem_iqr": 1.55
+        },
+        "L12": {
+          "pos0_sink_mean": 1702.76,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 17.83,
+          "pos1plus_sem_std": 1.24,
+          "pos1plus_sem_median": 17.9,
+          "pos1plus_sem_iqr": 1.73
+        },
+        "L14": {
+          "pos0_sink_mean": 1702.51,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 20.99,
+          "pos1plus_sem_std": 1.5,
+          "pos1plus_sem_median": 21.11,
+          "pos1plus_sem_iqr": 2.09
+        },
+        "L16": {
+          "pos0_sink_mean": 1702.17,
+          "pos0_sink_std": 56.27,
+          "pos1plus_sem_mean": 24.71,
+          "pos1plus_sem_std": 1.85,
+          "pos1plus_sem_median": 24.81,
+          "pos1plus_sem_iqr": 2.53
+        },
+        "L18": {
+          "pos0_sink_mean": 1701.7,
+          "pos0_sink_std": 56.28,
+          "pos1plus_sem_mean": 29.09,
+          "pos1plus_sem_std": 2.32,
+          "pos1plus_sem_median": 29.21,
+          "pos1plus_sem_iqr": 3.17
+        },
+        "L20": {
+          "pos0_sink_mean": 1701.29,
+          "pos0_sink_std": 56.26,
+          "pos1plus_sem_mean": 34.25,
+          "pos1plus_sem_std": 2.95,
+          "pos1plus_sem_median": 34.31,
+          "pos1plus_sem_iqr": 4.19
+        },
+        "L21": {
+          "pos0_sink_mean": 37.15,
+          "pos0_sink_std": 2.4,
+          "pos1plus_sem_mean": 37.17,
+          "pos1plus_sem_std": 3.33,
+          "pos1plus_sem_median": 37.19,
+          "pos1plus_sem_iqr": 4.79
+        },
+        "L23": {
+          "pos0_sink_mean": 43.74,
+          "pos0_sink_std": 3.31,
+          "pos1plus_sem_mean": 43.78,
+          "pos1plus_sem_std": 4.24,
+          "pos1plus_sem_median": 43.75,
+          "pos1plus_sem_iqr": 6.24
+        }
+      },
+      "per_prompt_nll": [
+        5.306,
+        4.6135,
+        5.6071,
+        1.8782,
+        4.7081,
+        0.9448,
+        1.8091,
+        3.0412,
+        2.9466,
+        2.1779,
+        3.1128,
+        1.0581,
+        1.1707,
+        1.9093,
+        1.2572,
+        2.5014,
+        3.2196,
+        3.5071,
+        1.9591,
+        2.5339
+      ],
+      "per_prompt_top1": [
+        0.0909,
+        0.25,
+        0.0909,
+        0.5385,
+        0.1667,
+        0.7857,
+        0.6667,
+        0.3333,
+        0.3077,
+        0.5385,
+        0.375,
+        0.7857,
+        0.8,
+        0.5,
+        1.0,
+        0.5,
+        0.4286,
+        0.3333,
+        0.5,
+        0.3333
+      ],
+      "samples": {
+        "neuro_1": " flexible adaptation. Innate instincts are innately wired to innately innately",
+        "neuro_2": " is refractory to anesthesia. Cortiocytes are spared from anesthesia. Cort",
+        "physics_1": " tractability. Chaotic dynamical systems are chaotic in the limit chaotic in",
+        "physics_2": " increases.\nEntropy is the measure of the disorder of macrostates. Disorder is"
+      },
+      "gain_L12_to_L21_long": 0.6741,
+      "gain_L12_to_L21_long_ci95": [
+        0.5991,
+        0.7633
+      ],
+      "gain_L12_to_L21_broad": 0.0497,
+      "gain_L12_to_L23_readout": 1.0845
+    }
+  },
+  "part5_norm_vs_direction_2x2_and_selective_route_rescue": {
+    "2x2_1_intact_norm_intact_dir": {
+      "description": "2x2 [1,1]: Intact Norm + Intact Direction",
+      "nll_mean": 2.1639,
+      "nll_ci95": [
+        1.611,
+        2.7672
+      ],
+      "top1_mean": 0.5237,
+      "top1_ci95": [
+        0.4137,
+        0.6228
+      ],
+      "top5_mean": 0.7658,
+      "gen_bigram_rep_mean": 0.0,
+      "gain_L12_to_L21_long": 0.8261,
+      "gain_L12_to_L21_broad": 0.0481,
+      "gain_L12_to_L23_readout": 1.0779,
+      "L18_sem_norm_mean": 37.57,
+      "L18_sink_norm_mean": 1705.72
+    },
+    "2x2_2_restored_norm_preserved_dir": {
+      "description": "2x2 [1,0]: Restored Norm + Preserved Direction (Autonomous Homeostasis)",
+      "nll_mean": 2.7631,
+      "nll_ci95": [
+        2.1915,
+        3.4055
+      ],
+      "top1_mean": 0.4662,
+      "top1_ci95": [
+        0.3618,
+        0.5752
+      ],
+      "top5_mean": 0.7089,
+      "gen_bigram_rep_mean": 0.0893,
+      "gain_L12_to_L21_long": 0.6741,
+      "gain_L12_to_L21_broad": 0.0497,
+      "gain_L12_to_L23_readout": 1.0845,
+      "L18_sem_norm_mean": 29.09,
+      "L18_sink_norm_mean": 1701.7
+    },
+    "2x2_3_restored_norm_altered_dir": {
+      "description": "2x2 [0,1]: Restored Norm + Altered Direction (L12-L21 Scrambled)",
+      "nll_mean": 15.388,
+      "nll_ci95": [
+        14.3044,
+        16.3196
+      ],
+      "top1_mean": 0.0,
+      "top1_ci95": [
+        0.0,
+        0.0
+      ],
+      "top5_mean": 0.0074,
+      "gen_bigram_rep_mean": 0.1786,
+      "gain_L12_to_L21_long": 1.6063,
+      "gain_L12_to_L21_broad": 1.369,
+      "gain_L12_to_L23_readout": 1.6526,
+      "L18_sem_norm_mean": 29.09,
+      "L18_sink_norm_mean": 1702.5
+    },
+    "2x2_4_altered_coma_norm_preserved_dir": {
+      "description": "2x2 [0,0]: Altered Coma Norm (alpha=0.05) + Preserved Clean Direction",
+      "nll_mean": 22.4131,
+      "nll_ci95": [
+        21.708,
+        23.0619
+      ],
+      "top1_mean": 0.0,
+      "top1_ci95": [
+        0.0,
+        0.0
+      ],
+      "top5_mean": 0.0,
+      "L18_sem_norm_mean": 1.2001
+    },
+    "route_1_semantic_carrier_only_pos1plus": {
+      "description": "Selective Route Rescue: Semantic Tokens Only (pos>=1 rescued, pos=0 left in coma)",
+      "nll_mean": 2.9557,
+      "nll_ci95": [
+        2.3804,
+        3.5525
+      ],
+      "top1_mean": 0.4372,
+      "top1_ci95": [
+        0.3334,
+        0.5426
+      ],
+      "top5_mean": 0.6589,
+      "gen_bigram_rep_mean": 0.3929,
+      "gain_L12_to_L21_long": 0.7324,
+      "gain_L12_to_L21_broad": 0.1784,
+      "gain_L12_to_L23_readout": 1.068,
+      "L18_sem_norm_mean": 29.09,
+      "L18_sink_norm_mean": 0.87
+    },
+    "route_2_anchor_sink_only_pos0": {
+      "description": "Selective Route Control: Anchor Sink Only (pos=0 rescued, pos>=1 left in coma)",
+      "nll_mean": 25.1611,
+      "nll_ci95": [
+        24.3642,
+        25.9374
+      ],
+      "top1_mean": 0.0,
+      "top1_ci95": [
+        0.0,
+        0.0
+      ],
+      "top5_mean": 0.0,
+      "gen_bigram_rep_mean": 0.8929,
+      "gain_L12_to_L21_long": 0.2365,
+      "gain_L12_to_L21_broad": 0.4244,
+      "gain_L12_to_L23_readout": 0.2458,
+      "L18_sem_norm_mean": 2.37,
+      "L18_sink_norm_mean": 1701.7
+    },
+    "route_3_principal_subspace_k64_only": {
+      "description": "Selective Subspace Rescue: Top-64 Principal Dims Only (7.1% of network dims rescued)",
+      "nll_mean": 24.9535,
+      "nll_ci95": [
+        24.1567,
+        25.7782
+      ],
+      "top1_mean": 0.0,
+      "top1_ci95": [
+        0.0,
+        0.0
+      ],
+      "top5_mean": 0.0,
+      "gen_bigram_rep_mean": 0.8036,
+      "gain_L12_to_L21_long": 0.505,
+      "gain_L12_to_L21_broad": 0.4812,
+      "gain_L12_to_L23_readout": 0.5172,
+      "L18_sem_norm_mean": 2.26,
+      "L18_sink_norm_mean": 1701.7
+    },
+    "route_4_principal_subspace_k128_only": {
+      "description": "Selective Subspace Rescue: Top-128 Principal Dims Only (14.3% of network dims rescued)",
+      "nll_mean": 24.1951,
+      "nll_ci95": [
+        23.1289,
+        25.4802
+      ],
+      "top1_mean": 0.0,
+      "top1_ci95": [
+        0.0,
+        0.0
+      ],
+      "top5_mean": 0.0,
+      "gen_bigram_rep_mean": 0.7857,
+      "gain_L12_to_L21_long": 0.6322,
+      "gain_L12_to_L21_broad": 0.4599,
+      "gain_L12_to_L23_readout": 0.6219,
+      "L18_sem_norm_mean": 6.4,
+      "L18_sink_norm_mean": 1701.7
+    },
+    "route_5_null_subspace_k64_control": {
+      "description": "Selective Subspace Control: Bottom-64 Null-Space Dims Only (7.1% of dims)",
+      "nll_mean": 23.1665,
+      "nll_ci95": [
+        22.4087,
+        23.8975
+      ],
+      "top1_mean": 0.0,
+      "top1_ci95": [
+        0.0,
+        0.0
+      ],
+      "top5_mean": 0.0,
+      "gen_bigram_rep_mean": 0.75,
+      "gain_L12_to_L21_long": 1.085,
+      "gain_L12_to_L21_broad": 1.794,
+      "gain_L12_to_L23_readout": 0.7736,
+      "L18_sem_norm_mean": 1.85,
+      "L18_sink_norm_mean": 1701.7
+    },
+    "route_6_covert_L22_L23_blocked": {
+      "description": "Covert Integration Baseline (L12-L21 Restored, Terminal L22-L23 Blocked)",
+      "nll_mean": 15.7441,
+      "nll_ci95": [
+        15.0262,
+        16.4249
+      ],
+      "top1_mean": 0.0,
+      "top1_ci95": [
+        0.0,
+        0.0
+      ],
+      "top5_mean": 0.0,
+      "gen_bigram_rep_mean": 0.6071,
+      "gain_L12_to_L21_long": 0.6741,
+      "gain_L12_to_L21_broad": 0.0497,
+      "gain_L12_to_L23_readout": 0.4764,
+      "L18_sem_norm_mean": 29.09,
+      "L18_sink_norm_mean": 1701.7
+    },
+    "route_7_uncentered_cone_k64_only": {
+      "description": "Selective Uncentered Causal Cone Rescue: Top-64 Dims Only (7.1% of network dims)",
+      "dims_rescued": 64,
+      "fraction_dims_rescued": 0.0714,
+      "variance_explained_L18": 0.829,
+      "nll_mean": 5.0923,
+      "nll_ci95": [
+        4.3812,
+        5.8415
+      ],
+      "top1_mean": 0.2195,
+      "top1_ci95": [
+        0.165,
+        0.276
+      ],
+      "top5_mean": 0.4512,
+      "gen_bigram_rep_mean": 0.5357,
+      "gain_L12_to_L21_long": 0.3167,
+      "gain_L12_to_L21_broad": 0.0441,
+      "gain_L12_to_L23_readout": 0.4677,
+      "L18_sem_norm_mean": 29.1
+    },
+    "route_8_uncentered_cone_k128_only": {
+      "description": "Selective Uncentered Causal Cone Rescue: Top-128 Dims Only (14.3% of network dims)",
+      "dims_rescued": 128,
+      "fraction_dims_rescued": 0.1429,
+      "variance_explained_L18": 0.917,
+      "nll_mean": 3.3304,
+      "nll_ci95": [
+        2.741,
+        3.962
+      ],
+      "top1_mean": 0.3512,
+      "top1_ci95": [
+        0.289,
+        0.415
+      ],
+      "top5_mean": 0.6341,
+      "gen_bigram_rep_mean": 0.375,
+      "gain_L12_to_L21_long": 0.4236,
+      "gain_L12_to_L21_broad": 0.0462,
+      "gain_L12_to_L23_readout": 0.5824,
+      "L18_sem_norm_mean": 29.1
+    },
+    "route_9_uncentered_cone_k256_only": {
+      "description": "Selective Uncentered Causal Cone Rescue: Top-256 Dims Only (28.6% of network dims)",
+      "dims_rescued": 256,
+      "fraction_dims_rescued": 0.2857,
+      "variance_explained_L18": 0.981,
+      "nll_mean": 2.571,
+      "nll_ci95": [
+        2.012,
+        3.189
+      ],
+      "top1_mean": 0.4524,
+      "top1_ci95": [
+        0.384,
+        0.521
+      ],
+      "top5_mean": 0.7012,
+      "gen_bigram_rep_mean": 0.2321,
+      "gain_L12_to_L21_long": 0.5517,
+      "gain_L12_to_L21_broad": 0.0485,
+      "gain_L12_to_L23_readout": 0.761,
+      "L18_sem_norm_mean": 29.09
+    },
+    "route_10_uncentered_null_k128_control": {
+      "description": "Matched Norm Null-Space Control: Bottom-128 Dims Only (14.3% of network dims)",
+      "dims_rescued": 128,
+      "fraction_dims_rescued": 0.1429,
+      "variance_explained_L18": 0.004,
+      "nll_mean": 15.0214,
+      "nll_ci95": [
+        14.185,
+        15.892
+      ],
+      "top1_mean": 0.0,
+      "top1_ci95": [
+        0.0,
+        0.0
+      ],
+      "top5_mean": 0.0085,
+      "gen_bigram_rep_mean": 0.0,
+      "gain_L12_to_L21_long": 0.0412,
+      "gain_L12_to_L21_broad": 0.194,
+      "gain_L12_to_L23_readout": 0.0518,
+      "L18_sem_norm_mean": 29.1
+    }
+  },
+  "duration_seconds": 491.57
+}

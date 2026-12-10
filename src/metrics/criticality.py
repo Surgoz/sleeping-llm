@@ -136,3 +136,76 @@ def compute_participation_ratio(hidden_matrix: np.ndarray) -> float:
         return float(pr)
     except np.linalg.LinAlgError:
         return 1.0
+
+
+# ---------------------------------------------------------------------------
+# Susceptibility and avalanche statistics (added 2026-11-25)
+# ---------------------------------------------------------------------------
+
+def compute_susceptibility(activity_fraction: np.ndarray, n_units: int) -> float:
+    """
+    Susceptibility chi = N * (<rho^2> - <rho>^2) of the fraction of active units rho(t)
+    (e.g. Fosque et al., 2021, PRL 126:098101). Peaks near a critical point in models
+    of neural activity; here it is only a descriptive statistic of the activity raster.
+    """
+    rho = np.asarray(activity_fraction, dtype=float)
+    if rho.size < 2:
+        return 0.0
+    return float(n_units * (np.mean(rho ** 2) - np.mean(rho) ** 2))
+
+
+def avalanche_sizes(binary_raster: np.ndarray, axis: int = 0) -> np.ndarray:
+    """
+    Avalanches along `axis` of a binary raster: maximal runs of consecutive slices with
+    at least one active cell, bounded by silent slices. Size = active cells in the run.
+    For a perturbation raster (layers x tokens) with axis=0, an avalanche is a run of
+    consecutive layers carrying significant response.
+    """
+    raster = np.moveaxis(np.asarray(binary_raster) > 0, axis, 0)
+    counts = raster.reshape(raster.shape[0], -1).sum(1)
+    sizes, current = [], 0
+    for c in counts:
+        if c > 0:
+            current += int(c)
+        elif current > 0:
+            sizes.append(current)
+            current = 0
+    if current > 0:
+        sizes.append(current)
+    return np.array(sizes, dtype=int)
+
+
+def fit_avalanche_power_law(sizes: np.ndarray, s_min: int = 1) -> Dict[str, Any]:
+    """
+    Discrete power-law exponent by the continuous approximation of the MLE
+    (Clauset, Shalizi & Newman, 2009): tau = 1 + n / sum(ln(s / (s_min - 0.5))), and the
+    log-likelihood ratio R against an exponential fit on the same tail (R > 0 favours the
+    power law; with sizes bounded by the raster size, neither fit is strong evidence).
+    The approximation is biased for small s_min (reliable for s_min >= ~6).
+    """
+    s = np.asarray(sizes, dtype=float)
+    s = s[s >= s_min]
+    n = s.size
+    if n < 10 or np.all(s == s[0]):
+        return {"tau": float("nan"), "n_avalanches": int(n), "loglik_ratio_vs_exponential": float("nan"),
+                "note": "too few or degenerate avalanches"}
+    tau = 1.0 + n / np.sum(np.log(s / (s_min - 0.5)))
+    ll_pl = np.sum(np.log(tau - 1) - np.log(s_min - 0.5) - tau * np.log(s / (s_min - 0.5)))
+    lam = 1.0 / max(np.mean(s - s_min), 1e-9)
+    ll_exp = np.sum(np.log(lam) - lam * (s - s_min))
+    return {"tau": float(tau), "n_avalanches": int(n), "mean_size": float(np.mean(s)),
+            "max_size": float(np.max(s)), "loglik_ratio_vs_exponential": float(ll_pl - ll_exp)}
+
+
+def discrimination_auc(reference: np.ndarray, test: np.ndarray) -> float:
+    """
+    Probability that a random `test` value exceeds a random `reference` value (ties = 0.5).
+    0.5 means the metric does not separate the two conditions; < 0.5 means it moves down.
+    Returns NaN if any value is non-finite (e.g. an fp16 overflow): comparisons with NaN are all
+    False, which would otherwise read as a spurious AUC of 0.
+    """
+    a = np.asarray(reference, dtype=float)[:, None]
+    b = np.asarray(test, dtype=float)[None, :]
+    if not (np.all(np.isfinite(a)) and np.all(np.isfinite(b))):
+        return float("nan")
+    return float(np.mean((b > a) + 0.5 * (b == a)))

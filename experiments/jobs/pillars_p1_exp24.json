@@ -1,0 +1,10 @@
+[
+  {"name": "exp24_gpt2_fp16", "device": "cuda", "threads": 2,
+   "cmd": ["experiments/24_stress_conditions_validity.py", "--model", "gpt2", "--prefer", "cuda", "--gpu-dtype", "float16"]},
+  {"name": "exp24_pythia160m_fp16", "device": "cuda", "threads": 2,
+   "cmd": ["experiments/24_stress_conditions_validity.py", "--model", "EleutherAI/pythia-160m", "--prefer", "cuda", "--gpu-dtype", "float16"]},
+  {"name": "exp24_qwen05b_fp16", "device": "cuda", "threads": 2,
+   "cmd": ["experiments/24_stress_conditions_validity.py", "--model", "Qwen/Qwen2.5-0.5B", "--prefer", "cuda", "--gpu-dtype", "float16"]},
+  {"name": "exp24_qwen15b_bf16", "device": "cuda", "threads": 2,
+   "cmd": ["experiments/24_stress_conditions_validity.py", "--model", "Qwen/Qwen2.5-1.5B", "--prefer", "cuda", "--gpu-dtype", "bfloat16"]}
+]

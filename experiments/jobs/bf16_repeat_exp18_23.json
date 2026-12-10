@@ -1,0 +1,215 @@
+[
+ {
+  "name": "exp23_models_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/23_eeg_comparison_propofol.py",
+   "--eeg-dir",
+   "../sleeping-llm-data/chennu2016_propofol/Sedation-RestingState",
+   "--eeg-run",
+   "experiments/results/run_exp23_eeg_part_ead84868-6b8a-4b7d-860b-b35e4c883aad.json",
+   "--models",
+   "gpt2",
+   "Qwen/Qwen2.5-0.5B",
+   "Qwen/Qwen2.5-1.5B",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16"
+  ]
+ },
+ {
+  "name": "exp18_gpt2_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/18_comabench_core_scaling.py",
+   "--model",
+   "gpt2",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16"
+  ]
+ },
+ {
+  "name": "exp18_pythia160m_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/18_comabench_core_scaling.py",
+   "--model",
+   "EleutherAI/pythia-160m",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16"
+  ]
+ },
+ {
+  "name": "exp18_qwen05b_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/18_comabench_core_scaling.py",
+   "--model",
+   "Qwen/Qwen2.5-0.5B",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16"
+  ]
+ },
+ {
+  "name": "exp18_qwen15b_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/18_comabench_core_scaling.py",
+   "--model",
+   "Qwen/Qwen2.5-1.5B",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16"
+  ]
+ },
+ {
+  "name": "exp20v2_qwen05b_instruct_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/20_sleeping_beauty_credence.py",
+   "--models",
+   "Qwen/Qwen2.5-0.5B-Instruct",
+   "--answer-prefix",
+   "The answer is",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16"
+  ]
+ },
+ {
+  "name": "exp20v2_qwen15b_instruct_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/20_sleeping_beauty_credence.py",
+   "--models",
+   "Qwen/Qwen2.5-1.5B-Instruct",
+   "--answer-prefix",
+   "The answer is",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16"
+  ]
+ },
+ {
+  "name": "exp19_qwen05b_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/19_steering_and_patching.py",
+   "--models",
+   "Qwen/Qwen2.5-0.5B",
+   "--gpu-dtype",
+   "bfloat16"
+  ]
+ },
+ {
+  "name": "exp22_gpt2_qwen05b_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/22_tdcs_tacs_stimulation.py",
+   "--models",
+   "gpt2",
+   "Qwen/Qwen2.5-0.5B",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16"
+  ]
+ },
+ {
+  "name": "exp21_gpt2_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/21_metrics_benchmarks_phi_criticality.py",
+   "--model",
+   "gpt2",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16"
+  ]
+ },
+ {
+  "name": "exp21_pythia160m_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/21_metrics_benchmarks_phi_criticality.py",
+   "--model",
+   "EleutherAI/pythia-160m",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16"
+  ]
+ },
+ {
+  "name": "exp21_qwen05b_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/21_metrics_benchmarks_phi_criticality.py",
+   "--model",
+   "Qwen/Qwen2.5-0.5B",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16"
+  ]
+ },
+ {
+  "name": "exp21_qwen15b_residual_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/21_metrics_benchmarks_phi_criticality.py",
+   "--model",
+   "Qwen/Qwen2.5-1.5B",
+   "--prefer",
+   "cuda",
+   "--conditions",
+   "intact",
+   "residual_a0.70",
+   "residual_a0.30",
+   "residual_a0.05",
+   "--gpu-dtype",
+   "bfloat16"
+  ]
+ },
+ {
+  "name": "exp21_qwen15b_scramble_heads_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/21_metrics_benchmarks_phi_criticality.py",
+   "--model",
+   "Qwen/Qwen2.5-1.5B",
+   "--prefer",
+   "cuda",
+   "--conditions",
+   "scramble_a0.05",
+   "heads_half_ablated",
+   "--gpu-dtype",
+   "bfloat16"
+  ]
+ }
+]

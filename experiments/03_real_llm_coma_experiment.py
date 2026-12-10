@@ -25,6 +25,13 @@ Key Methodological Advances (Grant-Ready & Peer-Reviewed Formulation):
    - Strict operational reporting: no overclaiming of consciousness or miraculous awakening.
 """
 
+
+# WARNING (2026-11-25, see experiments/17_paired_pci_reproduction.py and src/metrics/evoked.py):
+# the evoked response below subtracts the INTACT trajectory from the lesioned+pulsed one, so it
+# contains the lesion effect itself (PR #1). A zero-amplitude pulse yields a non-zero PCI here.
+# Kept unchanged so the historical results files remain reproducible; new work must use
+# src.metrics.evoked.paired_evoked_response.
+
 import os
 import sys
 import json

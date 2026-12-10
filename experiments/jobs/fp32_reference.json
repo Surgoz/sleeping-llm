@@ -1,0 +1,58 @@
+[
+  {
+    "name": "exp18_pythia160m_fp32gpu",
+    "device": "cuda",
+    "threads": 2,
+    "cmd": [
+      "experiments/18_comabench_core_scaling.py",
+      "--model",
+      "EleutherAI/pythia-160m",
+      "--prefer",
+      "cuda",
+      "--gpu-dtype",
+      "float32"
+    ]
+  },
+  {
+    "name": "exp21_pythia160m_fp32gpu",
+    "device": "cuda",
+    "threads": 2,
+    "cmd": [
+      "experiments/21_metrics_benchmarks_phi_criticality.py",
+      "--model",
+      "EleutherAI/pythia-160m",
+      "--prefer",
+      "cuda",
+      "--gpu-dtype",
+      "float32"
+    ]
+  },
+  {
+    "name": "exp18_gpt2_fp32gpu",
+    "device": "cuda",
+    "threads": 2,
+    "cmd": [
+      "experiments/18_comabench_core_scaling.py",
+      "--model",
+      "gpt2",
+      "--prefer",
+      "cuda",
+      "--gpu-dtype",
+      "float32"
+    ]
+  },
+  {
+    "name": "exp18_qwen05b_fp32gpu",
+    "device": "cuda",
+    "threads": 2,
+    "cmd": [
+      "experiments/18_comabench_core_scaling.py",
+      "--model",
+      "Qwen/Qwen2.5-0.5B",
+      "--prefer",
+      "cuda",
+      "--gpu-dtype",
+      "float32"
+    ]
+  }
+]

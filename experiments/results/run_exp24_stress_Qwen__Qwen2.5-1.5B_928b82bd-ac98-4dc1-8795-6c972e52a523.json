@@ -1,0 +1,1958 @@
+{
+  "experiment": "EXP-24 stress conditions and validity criteria (pillar 1)",
+  "run_uuid": "928b82bd-ac98-4dc1-8795-6c972e52a523",
+  "started_at": "2026-11-27T16:21:27.451-03:00",
+  "script": "experiments/24_stress_conditions_validity.py",
+  "config": {
+    "model_id": "Qwen/Qwen2.5-1.5B",
+    "load": {
+      "model_id": "Qwen/Qwen2.5-1.5B",
+      "device": "cuda",
+      "dtype": "bfloat16",
+      "n_params": 1543714304,
+      "load_note": "GPU bf16 OK (probe 128 tokens)"
+    },
+    "lesion_layers": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "conditions": [
+      [
+        "A_athalamic",
+        "athalamic",
+        2.0,
+        {}
+      ],
+      [
+        "A_athalamic",
+        "athalamic",
+        4.0,
+        {}
+      ],
+      [
+        "A_athalamic",
+        "athalamic",
+        8.0,
+        {}
+      ],
+      [
+        "A_athalamic",
+        "athalamic",
+        16.0,
+        {}
+      ],
+      [
+        "A_athalamic",
+        "athalamic",
+        32.0,
+        {}
+      ],
+      [
+        "B_lowrank",
+        "lowrank",
+        512,
+        {}
+      ],
+      [
+        "B_lowrank",
+        "lowrank",
+        256,
+        {}
+      ],
+      [
+        "B_lowrank",
+        "lowrank",
+        128,
+        {}
+      ],
+      [
+        "B_lowrank",
+        "lowrank",
+        64,
+        {}
+      ],
+      [
+        "B_lowrank",
+        "lowrank",
+        32,
+        {}
+      ],
+      [
+        "B_lowrank",
+        "lowrank",
+        16,
+        {}
+      ],
+      [
+        "B_lowrank",
+        "lowrank",
+        8,
+        {}
+      ],
+      [
+        "B_lowrank",
+        "lowrank",
+        4,
+        {}
+      ],
+      [
+        "B_lowrank",
+        "lowrank",
+        2,
+        {}
+      ],
+      [
+        "B_lowrank",
+        "lowrank",
+        1,
+        {}
+      ],
+      [
+        "B_quant_bits",
+        "quant",
+        4,
+        {}
+      ],
+      [
+        "B_quant_bits",
+        "quant",
+        3,
+        {}
+      ],
+      [
+        "B_quant_bits",
+        "quant",
+        2,
+        {}
+      ],
+      [
+        "B_energy_residual",
+        "residual",
+        0.7,
+        {}
+      ],
+      [
+        "B_energy_residual",
+        "residual",
+        0.3,
+        {}
+      ],
+      [
+        "C_axonal",
+        "axonal",
+        0.05,
+        {}
+      ],
+      [
+        "C_axonal",
+        "axonal",
+        0.1,
+        {}
+      ],
+      [
+        "C_axonal",
+        "axonal",
+        0.2,
+        {}
+      ],
+      [
+        "C_axonal",
+        "axonal",
+        0.3,
+        {}
+      ],
+      [
+        "C_axonal",
+        "axonal",
+        0.5,
+        {}
+      ],
+      [
+        "C_axonal",
+        "axonal",
+        0.7,
+        {}
+      ],
+      [
+        "C_axonal",
+        "axonal",
+        0.9,
+        {}
+      ],
+      [
+        "D_burst",
+        "burst",
+        0.25,
+        {
+          "burst_sigma": 0.5
+        }
+      ],
+      [
+        "D_burst",
+        "burst",
+        0.5,
+        {
+          "burst_sigma": 0.5
+        }
+      ],
+      [
+        "D_burst",
+        "burst",
+        0.75,
+        {
+          "burst_sigma": 0.5
+        }
+      ],
+      [
+        "D_burst_no_noise",
+        "burst",
+        0.5,
+        {
+          "burst_sigma": 0.0
+        }
+      ]
+    ],
+    "function_battery": "experiment 10 UNSEEN_OOD (10 items)",
+    "lowrank_fit": "WikiText-2 train, 16 windows x 128 tokens",
+    "burst_period": 8,
+    "retained_threshold": 0.5,
+    "afference_min_ratio": 0.1,
+    "measurability_min_relative": 1e-06,
+    "pulse_layer": 7
+  },
+  "environment": {
+    "python": "3.11.16",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.20.2",
+    "numpy": "2.4.6",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce GTX 1650",
+    "git": {
+      "head": "6dc0e2337e6c8a1528e1e6def117911594cf1807",
+      "dirty_worktree": true
+    }
+  },
+  "results": {
+    "intact": {
+      "function": {
+        "nll_mean": 1.4952542334794998,
+        "nll_ci95": [
+          0.9560857101529837,
+          2.0174903224408625
+        ],
+        "top1_mean": 0.5663095384836196,
+        "top1_ci95": [
+          0.37462798595428465,
+          0.7516905042529105
+        ],
+        "per_item_top1": [
+          0.375,
+          0.8571429252624512,
+          0.800000011920929,
+          0.6666666865348816,
+          1.0,
+          0.25,
+          0.7142857313156128,
+          0.3333333432674408,
+          0.6666666865348816,
+          0.0
+        ],
+        "greedy_sample": " Paris. The capital of France is also the capital of the European Union. The"
+      },
+      "validity_reference": {
+        "pulse_layer": 7,
+        "amplitudes": [
+          1824.969482421875,
+          1415.02197265625,
+          1612.3294067382812,
+          1651.4274597167969,
+          1668.1700134277344,
+          1636.336669921875,
+          2024.8419189453125,
+          1649.835205078125,
+          1770.9312438964844,
+          1638.7258911132812
+        ],
+        "evoked": [
+          1950.3416748046875,
+          1541.62060546875,
+          1727.50048828125,
+          1775.3074951171875,
+          1793.144287109375,
+          1757.033203125,
+          2148.501953125,
+          1776.8292236328125,
+          1898.5548095703125,
+          1762.517822265625
+        ],
+        "input_dependence": {
+          "state_dispersion": 0.19918087124824524,
+          "output_js": 0.3446976436624852,
+          "finite": true
+        }
+      }
+    },
+    "conditions": [
+      {
+        "family": "A_athalamic",
+        "kind": "athalamic",
+        "level": 2.0,
+        "extra": {},
+        "function": {
+          "nll_mean": 6.5026816606521605,
+          "nll_ci95": [
+            5.519874600172043,
+            7.690715097784996
+          ],
+          "top1_mean": 0.14440476447343825,
+          "top1_ci95": [
+            0.057738097012043,
+            0.24916666746139526
+          ],
+          "per_item_top1": [
+            0.125,
+            0.0,
+            0.20000000298023224,
+            0.1666666716337204,
+            0.5,
+            0.0,
+            0.2857142984867096,
+            0.0,
+            0.1666666716337204,
+            0.0
+          ],
+          "greedy_sample": " Forastairon,           "
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 3.798379298204612,
+            "output_js_ratio": 1.6248859371327578,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.9967485801311868,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "A_athalamic",
+        "kind": "athalamic",
+        "level": 4.0,
+        "extra": {},
+        "function": {
+          "nll_mean": 12.814132404327392,
+          "nll_ci95": [
+            12.036930797100068,
+            13.625840511322021
+          ],
+          "top1_mean": 0.0,
+          "top1_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": " \n嘴里笨暹ичесrade瘴bras Bands捺leg昼夜 nues.\";\r\n️墩"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 4.739248176190535,
+            "output_js_ratio": 1.9037878277155422,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 1.0644209526467665,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "A_athalamic",
+        "kind": "athalamic",
+        "level": 8.0,
+        "extra": {},
+        "function": {
+          "nll_mean": 15.437778568267822,
+          "nll_ci95": [
+            14.600349876880646,
+            16.20734330177307
+          ],
+          "top1_mean": 0.0,
+          "top1_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": "]\n\n\n\n柬...\n\n ...\r\n __ _icias ​​ Mus Bayer.\r\n\r\nresita滦ros"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 4.830522962784966,
+            "output_js_ratio": 1.9160167557187817,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 1.3767289873203916,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "A_athalamic",
+        "kind": "athalamic",
+        "level": 16.0,
+        "extra": {},
+        "function": {
+          "nll_mean": 16.608994674682616,
+          "nll_ci95": [
+            15.791748981475829,
+            17.571703853607175
+          ],
+          "top1_mean": 0.0,
+          "top1_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": "有信心weather.ld術 Luigi太快allax流星ölDPORIA个项目iliesellsfaxQualified"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 4.945617957085023,
+            "output_js_ratio": 1.941012756498844,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 2.429644590063913,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "A_athalamic",
+        "kind": "athalamic",
+        "level": 32.0,
+        "extra": {},
+        "function": {
+          "nll_mean": 17.020858478546142,
+          "nll_ci95": [
+            15.907738101482392,
+            18.253823869228363
+          ],
+          "top1_mean": 0.0,
+          "top1_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": "Alg…”\n\nоборige whitBehavior不平衡enselyflare GENERICiful"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 4.910495120672843,
+            "output_js_ratio": 1.9506874503678215,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 4.895869626290443,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "B_lowrank",
+        "kind": "lowrank",
+        "level": 512,
+        "extra": {},
+        "function": {
+          "nll_mean": 5.389039397239685,
+          "nll_ci95": [
+            4.553659395575523,
+            6.327586833238601
+          ],
+          "top1_mean": 0.2286904811859131,
+          "top1_ci95": [
+            0.15832143254578115,
+            0.3002381011843681
+          ],
+          "per_item_top1": [
+            0.375,
+            0.2857142984867096,
+            0.4000000059604645,
+            0.1666666716337204,
+            0.0,
+            0.25,
+            0.1428571492433548,
+            0.3333333432674408,
+            0.1666666716337204,
+            0.1666666716337204
+          ],
+          "greedy_sample": " the capital of France, and the capital of France is Paris. Which of the"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 0.14279451434980484,
+            "output_js_ratio": 0.22793702012953226,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.24540843654518912,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "B_lowrank",
+        "kind": "lowrank",
+        "level": 256,
+        "extra": {},
+        "function": {
+          "nll_mean": 6.0513890266418455,
+          "nll_ci95": [
+            5.226298468112946,
+            6.963104479312895
+          ],
+          "top1_mean": 0.20869048088788986,
+          "top1_ci95": [
+            0.1426190510392189,
+            0.2703690559417009
+          ],
+          "per_item_top1": [
+            0.375,
+            0.1428571492433548,
+            0.20000000298023224,
+            0.1666666716337204,
+            0.0,
+            0.25,
+            0.2857142984867096,
+            0.3333333432674408,
+            0.1666666716337204,
+            0.1666666716337204
+          ],
+          "greedy_sample": " the capital of France, and the capital of France is Paris. Which of the"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 0.08356673496023956,
+            "output_js_ratio": 0.19454503722730704,
+            "min_ratio_required": 0.1,
+            "pass": false
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.1967956026481884,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": false,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "B_lowrank",
+        "kind": "lowrank",
+        "level": 128,
+        "extra": {},
+        "function": {
+          "nll_mean": 6.913672304153442,
+          "nll_ci95": [
+            6.156756114959716,
+            7.76705878138542
+          ],
+          "top1_mean": 0.12059524133801461,
+          "top1_ci95": [
+            0.06011904925107956,
+            0.18285714834928513
+          ],
+          "per_item_top1": [
+            0.125,
+            0.0714285746216774,
+            0.20000000298023224,
+            0.1666666716337204,
+            0.0,
+            0.0,
+            0.1428571492433548,
+            0.3333333432674408,
+            0.1666666716337204,
+            0.0
+          ],
+          "greedy_sample": " the capital of the United States of America. The United States of America is the"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 0.06137879875829686,
+            "output_js_ratio": 0.1614155552404457,
+            "min_ratio_required": 0.1,
+            "pass": false
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.14764400449325302,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": false,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "B_lowrank",
+        "kind": "lowrank",
+        "level": 64,
+        "extra": {},
+        "function": {
+          "nll_mean": 7.338591051101685,
+          "nll_ci95": [
+            6.64880332827568,
+            8.082178035974502
+          ],
+          "top1_mean": 0.10988095477223396,
+          "top1_ci95": [
+            0.04880952462553978,
+            0.17536012344062327
+          ],
+          "per_item_top1": [
+            0.125,
+            0.0714285746216774,
+            0.20000000298023224,
+            0.1666666716337204,
+            0.0,
+            0.25,
+            0.2857142984867096,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": " the capital of the United States of America. The United States of America is the"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 0.040260312451699365,
+            "output_js_ratio": 0.12733019050297528,
+            "min_ratio_required": 0.1,
+            "pass": false
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.12595990573938962,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": false,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "B_lowrank",
+        "kind": "lowrank",
+        "level": 32,
+        "extra": {},
+        "function": {
+          "nll_mean": 8.118533754348755,
+          "nll_ci95": [
+            7.394844349622727,
+            8.872474855184555
+          ],
+          "top1_mean": 0.03095238208770752,
+          "top1_ci95": [
+            0.0,
+            0.07619047909975052
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.1428571492433548,
+            0.0,
+            0.0,
+            0.1666666716337204
+          ],
+          "greedy_sample": " the capital of the United Kingdom of Great Britain and Northern Ireland. The United Kingdom"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 0.034490238390603827,
+            "output_js_ratio": 0.09547547909409351,
+            "min_ratio_required": 0.1,
+            "pass": false
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.1139485513468233,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": false,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "B_lowrank",
+        "kind": "lowrank",
+        "level": 16,
+        "extra": {},
+        "function": {
+          "nll_mean": 8.554630994796753,
+          "nll_ci95": [
+            7.939081583023071,
+            9.180906431674957
+          ],
+          "top1_mean": 0.03095238208770752,
+          "top1_ci95": [
+            0.0,
+            0.07619047909975052
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.1428571492433548,
+            0.0,
+            0.1666666716337204,
+            0.0
+          ],
+          "greedy_sample": " the capital of the United Kingdom of Great Britain and Northern Ireland, and the capital"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 0.01973271402164856,
+            "output_js_ratio": 0.04512553221394457,
+            "min_ratio_required": 0.1,
+            "pass": false
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.05513174887084289,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": false,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "B_lowrank",
+        "kind": "lowrank",
+        "level": 8,
+        "extra": {},
+        "function": {
+          "nll_mean": 9.271044254302979,
+          "nll_ci95": [
+            8.731098921298981,
+            9.832560319900512
+          ],
+          "top1_mean": 0.01428571492433548,
+          "top1_ci95": [
+            0.0,
+            0.042857144773006436
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.1428571492433548,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": " the capital of the United Kingdom of Great Britain and Northern Ireland, and the capital"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 0.010449190885374078,
+            "output_js_ratio": 0.014592871795706619,
+            "min_ratio_required": 0.1,
+            "pass": false
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.06743010532906464,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": false,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "B_lowrank",
+        "kind": "lowrank",
+        "level": 4,
+        "extra": {},
+        "function": {
+          "nll_mean": 10.72087049484253,
+          "nll_ci95": [
+            9.926752076148986,
+            11.519379632472992
+          ],
+          "top1_mean": 0.01428571492433548,
+          "top1_ci95": [
+            0.0,
+            0.042857144773006436
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.1428571492433548,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": " the capital of the United States. The United States is the capital of the world"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 0.0009802660696954664,
+            "output_js_ratio": 0.00420364736921073,
+            "min_ratio_required": 0.1,
+            "pass": false
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.042370586517661055,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": false,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "B_lowrank",
+        "kind": "lowrank",
+        "level": 2,
+        "extra": {},
+        "function": {
+          "nll_mean": 10.882609748840332,
+          "nll_ci95": [
+            10.045284178256988,
+            11.743871991634368
+          ],
+          "top1_mean": 0.01428571492433548,
+          "top1_ci95": [
+            0.0,
+            0.042857144773006436
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.1428571492433548,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": " the capital of the United States. The United States is the capital of the world"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 6.614064210627943e-05,
+            "output_js_ratio": 0.0009524966053002517,
+            "min_ratio_required": 0.1,
+            "pass": false
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.009313139374710771,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": false,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "B_lowrank",
+        "kind": "lowrank",
+        "level": 1,
+        "extra": {},
+        "function": {
+          "nll_mean": 10.97283582687378,
+          "nll_ci95": [
+            10.120357956886291,
+            11.859527215957641
+          ],
+          "top1_mean": 0.01428571492433548,
+          "top1_ci95": [
+            0.0,
+            0.042857144773006436
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.1428571492433548,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": " the capital of the United States. The United States is a country in North America"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 0.00011060902163446145,
+            "output_js_ratio": 0.0005291743793815634,
+            "min_ratio_required": 0.1,
+            "pass": false
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.006680116891806207,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": false,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "B_quant_bits",
+        "kind": "quant",
+        "level": 4,
+        "extra": {},
+        "function": {
+          "nll_mean": 7.618689727783203,
+          "nll_ci95": [
+            6.338327236175537,
+            9.063748823404312
+          ],
+          "top1_mean": 0.047142858058214186,
+          "top1_ci95": [
+            0.0,
+            0.12714285925030708
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0714285746216774,
+            0.4000000059604645,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": ".locationQtCoreIgnoreCase Greater/smuble jScrollPane2screamedBysenterneyeBah"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 1.0101171544248206,
+            "output_js_ratio": 1.0963130826096474,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 1.1156334749396009,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "B_quant_bits",
+        "kind": "quant",
+        "level": 3,
+        "extra": {},
+        "function": {
+          "nll_mean": 9.173898792266845,
+          "nll_ci95": [
+            8.192997913360596,
+            10.207066391706466
+          ],
+          "top1_mean": 0.05095238238573074,
+          "top1_ci95": [
+            0.0,
+            0.10190476477146149
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.20000000298023224,
+            0.0,
+            0.0,
+            0.0,
+            0.1428571492433548,
+            0.0,
+            0.0,
+            0.1666666716337204
+          ],
+          "greedy_sample": " ins@Spring ​​(--/-a(CultureInfosHead)||(n/or� ...\\\n"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 0.8963525456575178,
+            "output_js_ratio": 1.0888048676801345,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 1.3687543573092706,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "B_quant_bits",
+        "kind": "quant",
+        "level": 2,
+        "extra": {},
+        "function": {
+          "nll_mean": 12.260567092895508,
+          "nll_ci95": [
+            11.25771844625473,
+            13.7392032790184
+          ],
+          "top1_mean": 0.0,
+          "top1_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": "  有!\n\n\n\n1 geek-esque   1  s 有"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 0.34676675094012765,
+            "output_js_ratio": 0.2659084400994693,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 1.984757052270045,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "B_energy_residual",
+        "kind": "residual",
+        "level": 0.7,
+        "extra": {},
+        "function": {
+          "nll_mean": 10.18578519821167,
+          "nll_ci95": [
+            9.551896791458129,
+            10.925880651473998
+          ],
+          "top1_mean": 0.0,
+          "top1_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": "-ie ie rekl Iherin iw pleas erot italia midd dow lan italia sourceMappingURL andreisu"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 1.0506554971039446,
+            "output_js_ratio": 1.105769515011642,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.054081586505865614,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "B_energy_residual",
+        "kind": "residual",
+        "level": 0.3,
+        "extra": {},
+        "function": {
+          "nll_mean": 11.785684585571289,
+          "nll_ci95": [
+            11.383104677200317,
+            12.192908906936646
+          ],
+          "top1_mean": 0.0,
+          "top1_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": "amineramineramineramineramineraminer lesbaminer lesb kl kl kl kl kl kl kl"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 0.3976668839711997,
+            "output_js_ratio": 0.5031754831436135,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.009211631914185354,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "C_axonal",
+        "kind": "axonal",
+        "level": 0.05,
+        "extra": {},
+        "function": {
+          "nll_mean": 3.321248197555542,
+          "nll_ci95": [
+            2.4012168440222736,
+            4.401625385582447
+          ],
+          "top1_mean": 0.3251190558075905,
+          "top1_ci95": [
+            0.17630952894687651,
+            0.48227977104485026
+          ],
+          "per_item_top1": [
+            0.125,
+            0.5714285969734192,
+            0.4000000059604645,
+            0.1666666716337204,
+            0.75,
+            0.0,
+            0.5714285969734192,
+            0.0,
+            0.3333333432674408,
+            0.3333333432674408
+          ],
+          "greedy_sample": " in which continent? The capital of France is Paris. It is not in the"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 0.8346785566210976,
+            "output_js_ratio": 0.7986141871945689,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.7098265914789343,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "C_axonal",
+        "kind": "axonal",
+        "level": 0.1,
+        "extra": {},
+        "function": {
+          "nll_mean": 3.128790497779846,
+          "nll_ci95": [
+            2.7272478330135344,
+            3.551105070710182
+          ],
+          "top1_mean": 0.24261905252933502,
+          "top1_ci95": [
+            0.11761904954910278,
+            0.37601191360503405
+          ],
+          "per_item_top1": [
+            0.25,
+            0.5,
+            0.20000000298023224,
+            0.0,
+            0.0,
+            0.0,
+            0.1428571492433548,
+            0.6666666865348816,
+            0.3333333432674408,
+            0.3333333432674408
+          ],
+          "greedy_sample": " the capital of the country, France, and the capital of the country, the"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 1.2428698352829646,
+            "output_js_ratio": 1.080681964332978,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.5064349419255235,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "C_axonal",
+        "kind": "axonal",
+        "level": 0.2,
+        "extra": {},
+        "function": {
+          "nll_mean": 8.991546773910523,
+          "nll_ci95": [
+            7.946421666145325,
+            9.8382293343544
+          ],
+          "top1_mean": 0.0767857164144516,
+          "top1_ci95": [
+            0.01428571492433548,
+            0.14523809999227524
+          ],
+          "per_item_top1": [
+            0.125,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.1428571492433548,
+            0.3333333432674408,
+            0.1666666716337204,
+            0.0
+          ],
+          "greedy_sample": ".. H,. N H S G:    P ."
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 2.0093914759865523,
+            "output_js_ratio": 1.571781132355809,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.21892912634494893,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "C_axonal",
+        "kind": "axonal",
+        "level": 0.3,
+        "extra": {},
+        "function": {
+          "nll_mean": 11.024057483673095,
+          "nll_ci95": [
+            10.34335542678833,
+            11.867358882427215
+          ],
+          "top1_mean": 0.0,
+          "top1_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": "rifstatementsadministratoradministrator infection society sunday enough �ussian compulsory BE MULTI ABS dos良心"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 1.7395161535272237,
+            "output_js_ratio": 1.3959684576422366,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.16717592438242548,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "C_axonal",
+        "kind": "axonal",
+        "level": 0.5,
+        "extra": {},
+        "function": {
+          "nll_mean": 15.528946876525879,
+          "nll_ci95": [
+            14.494615383148194,
+            16.635339622497558
+          ],
+          "top1_mean": 0.0,
+          "top1_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": " have設計,エ3 oldศาส the단 handwritingomen-anchor DOWNLOAD en，\n missions"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 2.564568847507429,
+            "output_js_ratio": 1.663251469669114,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.13436473251776426,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "C_axonal",
+        "kind": "axonal",
+        "level": 0.7,
+        "extra": {},
+        "function": {
+          "nll_mean": 13.632983589172364,
+          "nll_ci95": [
+            12.639130265712739,
+            14.678628554344174
+          ],
+          "top1_mean": 0.0,
+          "top1_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": "DTDaudi盥',...\nalta :\";\nＵRKonetDO/Ksubcategory1phaltVIC chances"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 2.0522542340344385,
+            "output_js_ratio": 1.5956385354427909,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.11689321751822529,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "C_axonal",
+        "kind": "axonal",
+        "level": 0.9,
+        "extra": {},
+        "function": {
+          "nll_mean": 15.687129688262939,
+          "nll_ci95": [
+            14.964536700248718,
+            16.39721161842346
+          ],
+          "top1_mean": 0.0,
+          "top1_ci95": [
+            0.0,
+            0.0
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": "vectbish-Daybourg reklqhniest TraffordJTthrnio\tanbish Xperialewध"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 2.0965880993823354,
+            "output_js_ratio": 1.55963409856777,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 0.13041293342031435,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "D_burst",
+        "kind": "burst",
+        "level": 0.25,
+        "extra": {
+          "burst_sigma": 0.5
+        },
+        "function": {
+          "nll_mean": 9.874292373657227,
+          "nll_ci95": [
+            8.998135957717896,
+            10.766344978809357
+          ],
+          "top1_mean": 0.0342857152223587,
+          "top1_ci95": [
+            0.0,
+            0.0800000011920929
+          ],
+          "per_item_top1": [
+            0.0,
+            0.1428571492433548,
+            0.20000000298023224,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": " third-ranked among among七大洲 continents-spaning-range内的c...\r\na. �"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 3.2755092803798544,
+            "output_js_ratio": 1.5680586925291236,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 4.539309123570059,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "D_burst",
+        "kind": "burst",
+        "level": 0.5,
+        "extra": {
+          "burst_sigma": 0.5
+        },
+        "function": {
+          "nll_mean": 9.593042039871216,
+          "nll_ci95": [
+            8.759728486537934,
+            10.565872756242753
+          ],
+          "top1_mean": 0.041428572684526446,
+          "top1_ci95": [
+            0.00714285746216774,
+            0.08857143074274063
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0714285746216774,
+            0.20000000298023224,
+            0.0,
+            0.0,
+            0.0,
+            0.1428571492433548,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "greedy_sample": " third-ranked among among七大洲 continents-spaning-range内的c...\r\na. �"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 2.262176248290354,
+            "output_js_ratio": 1.2852858863818615,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 4.536521657496748,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "D_burst",
+        "kind": "burst",
+        "level": 0.75,
+        "extra": {
+          "burst_sigma": 0.5
+        },
+        "function": {
+          "nll_mean": 9.267763137817383,
+          "nll_ci95": [
+            8.008735777139664,
+            10.860012880563735
+          ],
+          "top1_mean": 0.05809523984789848,
+          "top1_ci95": [
+            0.01428571492433548,
+            0.10761905014514923
+          ],
+          "per_item_top1": [
+            0.0,
+            0.0714285746216774,
+            0.20000000298023224,
+            0.0,
+            0.0,
+            0.0,
+            0.1428571492433548,
+            0.0,
+            0.0,
+            0.1666666716337204
+          ],
+          "greedy_sample": " located among,:)s纪委监r-bsquoorqueListOfnameofnameofs MOo党"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 2.287074649568386,
+            "output_js_ratio": 1.2876170857084144,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 3.280279798501646,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      },
+      {
+        "family": "D_burst_no_noise",
+        "kind": "burst",
+        "level": 0.5,
+        "extra": {
+          "burst_sigma": 0.0
+        },
+        "function": {
+          "nll_mean": 5.587983798980713,
+          "nll_ci95": [
+            4.3446013718843455,
+            7.10943722307682
+          ],
+          "top1_mean": 0.29119048118591306,
+          "top1_ci95": [
+            0.16141071654856204,
+            0.41216667056083667
+          ],
+          "per_item_top1": [
+            0.25,
+            0.3571428656578064,
+            0.4000000059604645,
+            0.5,
+            0.5,
+            0.0,
+            0.5714285969734192,
+            0.0,
+            0.3333333432674408,
+            0.0
+          ],
+          "greedy_sample": " astr�.rs (s _)TroedByedIgnoreCasee⋱sym...\r\na"
+        },
+        "validity": {
+          "reversibility": {
+            "weights_unchanged": true,
+            "max_abs_logit_diff_after_removal": 0.0,
+            "pass": true
+          },
+          "afference": {
+            "state_dispersion_ratio": 1.8416098330775006,
+            "output_js_ratio": 1.113846137304419,
+            "min_ratio_required": 0.1,
+            "pass": true
+          },
+          "measurability": {
+            "evoked_last_block_relative_to_intact": 1.0008477094018347,
+            "min_relative_required": 1e-06,
+            "pass": true
+          },
+          "finite_outputs": true,
+          "valid_coma_spectrum": true,
+          "spec_layers": 28
+        }
+      }
+    ],
+    "boundaries": [
+      {
+        "family": "B_lowrank",
+        "most_severe_level_retaining_function": null,
+        "severity_increases_when_level_is": "lower",
+        "retained_threshold": "top-1 >= 0.5 x intact top-1"
+      },
+      {
+        "family": "C_axonal",
+        "most_severe_level_retaining_function": 0.05,
+        "severity_increases_when_level_is": "higher",
+        "retained_threshold": "top-1 >= 0.5 x intact top-1"
+      },
+      {
+        "family": "A_athalamic",
+        "most_severe_level_retaining_function": null,
+        "severity_increases_when_level_is": "higher",
+        "retained_threshold": "top-1 >= 0.5 x intact top-1"
+      },
+      {
+        "family": "D_burst",
+        "most_severe_level_retaining_function": null,
+        "severity_increases_when_level_is": "higher",
+        "retained_threshold": "top-1 >= 0.5 x intact top-1"
+      }
+    ]
+  },
+  "duration_seconds": 495.9,
+  "finished_at": "2026-11-27T16:29:38.594-03:00"
+}

@@ -1,0 +1,3226 @@
+{
+  "experiment": "EXP-23 shared metrics on propofol EEG and lesioned transformers",
+  "run_uuid": "d20f37ab-628a-4ed8-b175-fe0bc4154d01",
+  "started_at": "2026-11-27T01:13:30.877-03:00",
+  "script": "experiments/23_eeg_comparison_propofol.py",
+  "config": {
+    "eeg_dataset": "Chennu et al. 2016, doi:10.17863/CAM.68959, CC BY 2.0 UK",
+    "eeg_band_hz": [
+      1,
+      40
+    ],
+    "eeg_segment_seconds": 2.0,
+    "eeg_segments_per_recording": 10,
+    "models": [
+      "gpt2",
+      "Qwen/Qwen2.5-0.5B",
+      "Qwen/Qwen2.5-1.5B"
+    ],
+    "eeg_lzc": "32 evenly spaced channels, 2x decimation (125 Hz) after 1-40 Hz band-pass",
+    "model_layer": "3n/4",
+    "model_units": "top-64 intact PCs",
+    "conditions": [
+      [
+        "residual_a0.70",
+        "residual",
+        0.7
+      ],
+      [
+        "residual_a0.30",
+        "residual",
+        0.3
+      ],
+      [
+        "scramble_a0.05",
+        "scramble",
+        0.05
+      ],
+      [
+        "noise_s1.0",
+        "noise",
+        1.0
+      ],
+      [
+        "heads_half_ablated",
+        "heads",
+        0.0
+      ]
+    ],
+    "head_seed": 1234,
+    "eeg_results_from": {
+      "file": "run_exp23_eeg_part_ead84868-6b8a-4b7d-860b-b35e4c883aad.json",
+      "run_uuid": "ead84868-6b8a-4b7d-860b-b35e4c883aad"
+    }
+  },
+  "environment": {
+    "python": "3.11.16",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.20.2",
+    "numpy": "2.4.6",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce GTX 1650",
+    "git": {
+      "head": "6dc0e2337e6c8a1528e1e6def117911594cf1807",
+      "dirty_worktree": true
+    }
+  },
+  "results": {
+    "eeg": {
+      "recordings": [
+        {
+          "file": "02-2010-anest 20100210 135.003",
+          "subject": "02",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8201174411099139,
+          "participation_ratio": 3.426547150866459,
+          "spectral_slope": -1.9377025082857928,
+          "phi_wms": 0.10014327537251155,
+          "n_segments": 10
+        },
+        {
+          "file": "02-2010-anest 20100210 135.006",
+          "subject": "02",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 204.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8036537124802527,
+          "participation_ratio": 3.46009316796065,
+          "spectral_slope": -1.6917626197135363,
+          "phi_wms": 0.03620968551920711,
+          "n_segments": 10
+        },
+        {
+          "file": "02-2010-anest 20100210 135.014",
+          "subject": "02",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 506.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8516104275369902,
+          "participation_ratio": 4.361349564504005,
+          "spectral_slope": -1.5352739138284213,
+          "phi_wms": 0.08369672223018121,
+          "n_segments": 10
+        },
+        {
+          "file": "02-2010-anest- 20100210 16.003",
+          "subject": "02",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 299.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7735216011070185,
+          "participation_ratio": 3.0575916515011023,
+          "spectral_slope": -1.9582074457902385,
+          "phi_wms": 0.010163368347618551,
+          "n_segments": 10
+        },
+        {
+          "file": "03-2010-anest 20100211 142.003",
+          "subject": "03",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8404444355708183,
+          "participation_ratio": 4.346297269175796,
+          "spectral_slope": -2.0309223724153767,
+          "phi_wms": 0.1480124826474789,
+          "n_segments": 10
+        },
+        {
+          "file": "03-2010-anest 20100211 142.008",
+          "subject": "03",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 246.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8452582336376564,
+          "participation_ratio": 5.016560830358188,
+          "spectral_slope": -1.5766341707503733,
+          "phi_wms": 0.057914404581843826,
+          "n_segments": 10
+        },
+        {
+          "file": "03-2010-anest 20100211 142.021",
+          "subject": "03",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 689.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.894860584062036,
+          "participation_ratio": 4.5642260791372244,
+          "spectral_slope": -2.4306985079944274,
+          "phi_wms": 0.022046821550895324,
+          "n_segments": 10
+        },
+        {
+          "file": "03-2010-anest 20100211 142.026",
+          "subject": "03",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 224.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8808653191006133,
+          "participation_ratio": 6.832430839037595,
+          "spectral_slope": -1.61332975179974,
+          "phi_wms": 0.01684205580572895,
+          "n_segments": 10
+        },
+        {
+          "file": "05-2010-anest 20100223 095.004",
+          "subject": "05",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8177642153907976,
+          "participation_ratio": 3.554966525653985,
+          "spectral_slope": -1.395696021161125,
+          "phi_wms": 0.030148934595194632,
+          "n_segments": 10
+        },
+        {
+          "file": "05-2010-anest 20100223 095.009",
+          "subject": "05",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 525.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.818611536117227,
+          "participation_ratio": 3.84549113672161,
+          "spectral_slope": -1.1768187211487793,
+          "phi_wms": 0.06127645993826114,
+          "n_segments": 10
+        },
+        {
+          "file": "05-2010-anest 20100223 095.022",
+          "subject": "05",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 1032.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8210909090909091,
+          "participation_ratio": 4.470240096995527,
+          "spectral_slope": -1.348846005020889,
+          "phi_wms": 0.03614378752046221,
+          "n_segments": 10
+        },
+        {
+          "file": "05-2010-anest 20100223 095.027",
+          "subject": "05",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 236.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8164433121019108,
+          "participation_ratio": 3.6184300609618,
+          "spectral_slope": -1.3413513677584636,
+          "phi_wms": 0.053682809624202577,
+          "n_segments": 10
+        },
+        {
+          "file": "06-2010-anest 20100224 093.003",
+          "subject": "06",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8240618650431866,
+          "participation_ratio": 3.026203110613608,
+          "spectral_slope": -2.228108317382801,
+          "phi_wms": 0.10148735250775687,
+          "n_segments": 10
+        },
+        {
+          "file": "06-2010-anest 20100224 093.008",
+          "subject": "06",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 878.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7993623122783187,
+          "participation_ratio": 3.2013334567348,
+          "spectral_slope": -1.9100491419246437,
+          "phi_wms": 0.052865600193249485,
+          "n_segments": 10
+        },
+        {
+          "file": "06-2010-anest 20100224 093.013",
+          "subject": "06",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 1521.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7988821071953378,
+          "participation_ratio": 3.843272909233065,
+          "spectral_slope": -2.2838741258410997,
+          "phi_wms": 0.0861410738858428,
+          "n_segments": 10
+        },
+        {
+          "file": "06-2010-anest 20100224 093.026",
+          "subject": "06",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 483.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8310932170133124,
+          "participation_ratio": 3.5216449612610075,
+          "spectral_slope": -1.9031939837298915,
+          "phi_wms": 0.0679895304171696,
+          "n_segments": 10
+        },
+        {
+          "file": "07-2010-anest 20100226 133.003",
+          "subject": "07",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8456377606034314,
+          "participation_ratio": 4.680205647529737,
+          "spectral_slope": -2.202936973628494,
+          "phi_wms": 0.06778858039267455,
+          "n_segments": 10
+        },
+        {
+          "file": "07-2010-anest 20100226 133.008",
+          "subject": "07",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 604.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.76148054009524,
+          "participation_ratio": 3.5798043918708524,
+          "spectral_slope": -2.7511565149445856,
+          "phi_wms": 0.03729977059888512,
+          "n_segments": 10
+        },
+        {
+          "file": "07-2010-anest 20100226 133.021",
+          "subject": "07",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 1437.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8364928909952607,
+          "participation_ratio": 4.090948149357317,
+          "spectral_slope": -2.4529216116639114,
+          "phi_wms": 0.04670867476017371,
+          "n_segments": 10
+        },
+        {
+          "file": "07-2010-anest 20100226 133.027",
+          "subject": "07",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 351.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7963682348250772,
+          "participation_ratio": 2.2769102520577564,
+          "spectral_slope": -1.8936784270692446,
+          "phi_wms": 0.10103049699774047,
+          "n_segments": 10
+        },
+        {
+          "file": "08-2010-anest 20100301 095.004",
+          "subject": "08",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8963617518270105,
+          "participation_ratio": 5.858445371514168,
+          "spectral_slope": -1.5454148683295532,
+          "phi_wms": 0.026720886406259137,
+          "n_segments": 10
+        },
+        {
+          "file": "08-2010-anest 20100301 095.010",
+          "subject": "08",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 482.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8365193466216165,
+          "participation_ratio": 4.242821193925023,
+          "spectral_slope": -1.8999585707831796,
+          "phi_wms": 0.01902241633309698,
+          "n_segments": 10
+        },
+        {
+          "file": "08-2010-anest 20100301 095.015",
+          "subject": "08",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 947.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8292378548895899,
+          "participation_ratio": 4.595408735876403,
+          "spectral_slope": -2.2464339356673313,
+          "phi_wms": 0.011023056881982463,
+          "n_segments": 10
+        },
+        {
+          "file": "08-2010-anest 20100301 095.028",
+          "subject": "08",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 266.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8509970692361221,
+          "participation_ratio": 4.686624351337827,
+          "spectral_slope": -1.5469617916002798,
+          "phi_wms": 0.02721714044615453,
+          "n_segments": 10
+        },
+        {
+          "file": "09-2010-anest 20100301 135.003",
+          "subject": "09",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8036146243693414,
+          "participation_ratio": 2.2908814781179476,
+          "spectral_slope": -2.0360482206573756,
+          "phi_wms": 0.05304282705250074,
+          "n_segments": 10
+        },
+        {
+          "file": "09-2010-anest 20100301 135.008",
+          "subject": "09",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 331.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8418577816955464,
+          "participation_ratio": 2.316301208784719,
+          "spectral_slope": -1.8393730386004998,
+          "phi_wms": 0.04750835615964366,
+          "n_segments": 10
+        },
+        {
+          "file": "09-2010-anest 20100301 135.021",
+          "subject": "09",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 806.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8457356383711178,
+          "participation_ratio": 4.082039356427879,
+          "spectral_slope": -1.7023371439170727,
+          "phi_wms": 0.06705748994192184,
+          "n_segments": 10
+        },
+        {
+          "file": "09-2010-anest 20100301 135.026",
+          "subject": "09",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 312.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8170677095772629,
+          "participation_ratio": 2.7105172912890003,
+          "spectral_slope": -2.048426878226378,
+          "phi_wms": 0.18353788132824178,
+          "n_segments": 10
+        },
+        {
+          "file": "10-2010-anest 20100305 130.005",
+          "subject": "10",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8421867532010163,
+          "participation_ratio": 3.5989592809069966,
+          "spectral_slope": -2.4498916581593573,
+          "phi_wms": 0.07565974648620699,
+          "n_segments": 10
+        },
+        {
+          "file": "10-2010-anest 20100305 130.010",
+          "subject": "10",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 542.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8308076857076524,
+          "participation_ratio": 3.327286221528828,
+          "spectral_slope": -2.5826302925999105,
+          "phi_wms": 0.07551810192886688,
+          "n_segments": 10
+        },
+        {
+          "file": "10-2010-anest 20100305 130.015",
+          "subject": "10",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 1149.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8085173501577287,
+          "participation_ratio": 3.660459126092384,
+          "spectral_slope": -2.3707822295988494,
+          "phi_wms": 0.015226253438175963,
+          "n_segments": 10
+        },
+        {
+          "file": "10-2010-anest 20100305 130.028",
+          "subject": "10",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 397.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8847491513685526,
+          "participation_ratio": 4.22404254853425,
+          "spectral_slope": -1.8722135398593733,
+          "phi_wms": 0.03679522479223518,
+          "n_segments": 10
+        },
+        {
+          "file": "13-2010-anest 20100322 132.003",
+          "subject": "13",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7870662460567823,
+          "participation_ratio": 3.010041880113057,
+          "spectral_slope": -2.1750821968824368,
+          "phi_wms": 0.013212236082813522,
+          "n_segments": 10
+        },
+        {
+          "file": "13-2010-anest 20100322 132.008",
+          "subject": "13",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 144.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7612634231207631,
+          "participation_ratio": 2.712930259076691,
+          "spectral_slope": -2.1034941242047296,
+          "phi_wms": 0.08982105686225861,
+          "n_segments": 10
+        },
+        {
+          "file": "13-2010-anest 20100322 132.013",
+          "subject": "13",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 433.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7620835471569012,
+          "participation_ratio": 2.815743093299866,
+          "spectral_slope": -2.0309784268381326,
+          "phi_wms": 0.02842097028109869,
+          "n_segments": 10
+        },
+        {
+          "file": "13-2010-anest 20100322 132.026",
+          "subject": "13",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 243.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7955800416629291,
+          "participation_ratio": 2.7622405282380775,
+          "spectral_slope": -2.074006278197074,
+          "phi_wms": 0.07762769882347342,
+          "n_segments": 10
+        },
+        {
+          "file": "14-2010-anest 20100324 125.007",
+          "subject": "14",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8374149049626729,
+          "participation_ratio": 4.110505763701589,
+          "spectral_slope": -1.809594979012146,
+          "phi_wms": 0.0439024991344823,
+          "n_segments": 10
+        },
+        {
+          "file": "14-2010-anest 20100324 132.011",
+          "subject": "14",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 529.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8372711731160387,
+          "participation_ratio": 4.613598352930074,
+          "spectral_slope": -1.5015641059408598,
+          "phi_wms": 0.014638087952943302,
+          "n_segments": 10
+        },
+        {
+          "file": "14-2010-anest 20100324 132.016",
+          "subject": "14",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 1167.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8033292763324713,
+          "participation_ratio": 4.106673927346342,
+          "spectral_slope": -2.068208399517332,
+          "phi_wms": 0.02185481043266968,
+          "n_segments": 10
+        },
+        {
+          "file": "14-2010-anest 20100324 132.031",
+          "subject": "14",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 363.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8549920760697306,
+          "participation_ratio": 4.728492037923745,
+          "spectral_slope": -1.4573146158256125,
+          "phi_wms": 0.059493312538787535,
+          "n_segments": 10
+        },
+        {
+          "file": "18-2010-anest 20100331 140.003",
+          "subject": "18",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7930019841022249,
+          "participation_ratio": 2.8135441105748997,
+          "spectral_slope": -2.0749950933971806,
+          "phi_wms": 0.06486482227602508,
+          "n_segments": 10
+        },
+        {
+          "file": "18-2010-anest 20100331 140.009",
+          "subject": "18",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 200.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8180400227327921,
+          "participation_ratio": 3.0452755665771045,
+          "spectral_slope": -1.8554575556333266,
+          "phi_wms": 0.02687426573225249,
+          "n_segments": 10
+        },
+        {
+          "file": "18-2010-anest 20100331 140.014",
+          "subject": "18",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 555.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8250565091035544,
+          "participation_ratio": 3.0763035125133182,
+          "spectral_slope": -1.6428007020132542,
+          "phi_wms": 0.15237756875112574,
+          "n_segments": 10
+        },
+        {
+          "file": "18-2010-anest 20100331 140.027",
+          "subject": "18",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 197.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8063373664106628,
+          "participation_ratio": 2.800047894509018,
+          "spectral_slope": -2.1660285263017403,
+          "phi_wms": 0.011783024303326783,
+          "n_segments": 10
+        },
+        {
+          "file": "20-2010-anest 20100414 131.004",
+          "subject": "20",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8929837320574163,
+          "participation_ratio": 5.259432007057878,
+          "spectral_slope": -1.9262411290072048,
+          "phi_wms": 0.025602987309363723,
+          "n_segments": 10
+        },
+        {
+          "file": "20-2010-anest 20100414 131.009",
+          "subject": "20",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 385.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.913630975104985,
+          "participation_ratio": 6.083629406871241,
+          "spectral_slope": -1.712986458627087,
+          "phi_wms": 0.014821466651465443,
+          "n_segments": 10
+        },
+        {
+          "file": "20-2010-anest 20100414 131.022",
+          "subject": "20",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 1018.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.9049125979505727,
+          "participation_ratio": 5.219017761822428,
+          "spectral_slope": -1.4347194070296179,
+          "phi_wms": 0.046819860641285516,
+          "n_segments": 10
+        },
+        {
+          "file": "20-2010-anest 20100414 131.027",
+          "subject": "20",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 171.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.9085139240506329,
+          "participation_ratio": 5.705465950789574,
+          "spectral_slope": -1.9555219504834143,
+          "phi_wms": 0.03731360962279773,
+          "n_segments": 10
+        },
+        {
+          "file": "22-2010-anest 20100415 132.004",
+          "subject": "22",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.801261058396357,
+          "participation_ratio": 4.123373909763765,
+          "spectral_slope": -1.6818332153797217,
+          "phi_wms": 0.09073879370926008,
+          "n_segments": 10
+        },
+        {
+          "file": "22-2010-anest 20100415 132.009",
+          "subject": "22",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 482.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8639636264214758,
+          "participation_ratio": 4.732665559065303,
+          "spectral_slope": -1.6812381001279613,
+          "phi_wms": 0.08525611710359504,
+          "n_segments": 10
+        },
+        {
+          "file": "22-2010-anest 20100415 132.014",
+          "subject": "22",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 1029.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8424366587093021,
+          "participation_ratio": 4.165576840369869,
+          "spectral_slope": -1.5012078229934778,
+          "phi_wms": 0.07420485056445969,
+          "n_segments": 10
+        },
+        {
+          "file": "22-2010-anest 20100415 154.003",
+          "subject": "22",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 287.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8438320705164971,
+          "participation_ratio": 4.488719806849622,
+          "spectral_slope": -1.286248018928139,
+          "phi_wms": 0.03519987587919893,
+          "n_segments": 10
+        },
+        {
+          "file": "23-2010-anest 20100420 094.003",
+          "subject": "23",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7783180204216734,
+          "participation_ratio": 2.87164285168778,
+          "spectral_slope": -2.6516934779006403,
+          "phi_wms": 0.02911500738328643,
+          "n_segments": 10
+        },
+        {
+          "file": "23-2010-anest 20100420 094.008",
+          "subject": "23",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 723.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7839366881703309,
+          "participation_ratio": 3.06397111092934,
+          "spectral_slope": -2.2381620694728435,
+          "phi_wms": 0.024840450540471348,
+          "n_segments": 10
+        },
+        {
+          "file": "23-2010-anest 20100420 094.022",
+          "subject": "23",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 791.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8697352814999875,
+          "participation_ratio": 3.8195674834217748,
+          "spectral_slope": -1.9450563191424948,
+          "phi_wms": 0.11719540066388845,
+          "n_segments": 10
+        },
+        {
+          "file": "23-2010-anest 20100420 094.027",
+          "subject": "23",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 303.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.864393562052536,
+          "participation_ratio": 3.367271163330746,
+          "spectral_slope": -1.4047289901401956,
+          "phi_wms": 0.09404659528894133,
+          "n_segments": 10
+        },
+        {
+          "file": "24-2010-anest 20100420 134.003",
+          "subject": "24",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7915709129815626,
+          "participation_ratio": 3.860703177423894,
+          "spectral_slope": -2.4753758875649017,
+          "phi_wms": 0.15835024117266627,
+          "n_segments": 10
+        },
+        {
+          "file": "24-2010-anest 20100420 134.010",
+          "subject": "24",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 493.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8078778135048232,
+          "participation_ratio": 3.4801334122396943,
+          "spectral_slope": -1.7272431974790121,
+          "phi_wms": 0.09225826648438229,
+          "n_segments": 10
+        },
+        {
+          "file": "24-2010-anest 20100420 134.015",
+          "subject": "24",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 978.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8149564510049006,
+          "participation_ratio": 3.3311238787391755,
+          "spectral_slope": -1.8965635441120847,
+          "phi_wms": 0.04451869568183042,
+          "n_segments": 10
+        },
+        {
+          "file": "24-2010-anest 20100420 134.028",
+          "subject": "24",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 226.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7983821779604243,
+          "participation_ratio": 3.4058261787044577,
+          "spectral_slope": -2.336074497105133,
+          "phi_wms": 0.011473076071007116,
+          "n_segments": 10
+        },
+        {
+          "file": "25-2010-anest 20100422 133.003",
+          "subject": "25",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.910465500898517,
+          "participation_ratio": 5.749598755727213,
+          "spectral_slope": -1.0402034095643478,
+          "phi_wms": 0.03270714827072396,
+          "n_segments": 10
+        },
+        {
+          "file": "25-2010-anest 20100422 133.008",
+          "subject": "25",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 394.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.9075809523809524,
+          "participation_ratio": 5.795672153655593,
+          "spectral_slope": -0.8697805154828303,
+          "phi_wms": 0.021253749058475435,
+          "n_segments": 10
+        },
+        {
+          "file": "25-2010-anest 20100422 133.021",
+          "subject": "25",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 800.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8844021444763185,
+          "participation_ratio": 5.993861637103926,
+          "spectral_slope": -1.6629137361957869,
+          "phi_wms": 0.05060130543867025,
+          "n_segments": 10
+        },
+        {
+          "file": "25-2010-anest 20100422 133.026",
+          "subject": "25",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 265.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8912708270869919,
+          "participation_ratio": 5.626239141996697,
+          "spectral_slope": -1.250858325915298,
+          "phi_wms": 0.07805596330968623,
+          "n_segments": 10
+        },
+        {
+          "file": "26-2010-anest 20100507 132.003",
+          "subject": "26",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8151242887091944,
+          "participation_ratio": 3.0751115784308585,
+          "spectral_slope": -2.09906193384102,
+          "phi_wms": 0.02571209501157412,
+          "n_segments": 10
+        },
+        {
+          "file": "26-2010-anest 20100507 132.008",
+          "subject": "26",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 272.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7969814995131451,
+          "participation_ratio": 3.5746082471921996,
+          "spectral_slope": -2.0640282880413228,
+          "phi_wms": 0.03651232242584079,
+          "n_segments": 10
+        },
+        {
+          "file": "26-2010-anest 20100507 132.013",
+          "subject": "26",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 749.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8185326391348137,
+          "participation_ratio": 3.273659523682526,
+          "spectral_slope": -2.2631533966089985,
+          "phi_wms": 0.05222574626603027,
+          "n_segments": 10
+        },
+        {
+          "file": "26-2010-anest 20100507 132.026",
+          "subject": "26",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 207.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.78958306208499,
+          "participation_ratio": 3.3132566564991457,
+          "spectral_slope": -2.283508478877268,
+          "phi_wms": 0.035224619280461056,
+          "n_segments": 10
+        },
+        {
+          "file": "27-2010-anest 20100823 104.001",
+          "subject": "27",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7557517671622267,
+          "participation_ratio": 2.882223495584042,
+          "spectral_slope": -2.3490495933844717,
+          "phi_wms": 0.027689727520068264,
+          "n_segments": 10
+        },
+        {
+          "file": "27-2010-anest 20100823 104.010",
+          "subject": "27",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 712.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8715805891675681,
+          "participation_ratio": 4.467423100101581,
+          "spectral_slope": -1.3368174809047444,
+          "phi_wms": 0.03118605571345956,
+          "n_segments": 10
+        },
+        {
+          "file": "27-2010-anest 20100823 104.023",
+          "subject": "27",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 800.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8101638285200925,
+          "participation_ratio": 3.5368971186030134,
+          "spectral_slope": -2.380402676137701,
+          "phi_wms": 0.046477443669855845,
+          "n_segments": 10
+        },
+        {
+          "file": "27-2010-anest 20100823 104.028",
+          "subject": "27",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 395.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8114838304552591,
+          "participation_ratio": 2.9793890745976634,
+          "spectral_slope": -2.043586188379515,
+          "phi_wms": 0.08411281781457625,
+          "n_segments": 10
+        },
+        {
+          "file": "28-2010-anest 20100824 092.004",
+          "subject": "28",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8416346949522305,
+          "participation_ratio": 3.851901106929736,
+          "spectral_slope": -1.7524106586884542,
+          "phi_wms": 0.050332498370369905,
+          "n_segments": 10
+        },
+        {
+          "file": "28-2010-anest 20100824 092.011",
+          "subject": "28",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 394.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8423395490986403,
+          "participation_ratio": 3.777244663267843,
+          "spectral_slope": -1.830209333939247,
+          "phi_wms": 0.07888061787556921,
+          "n_segments": 10
+        },
+        {
+          "file": "28-2010-anest 20100824 092.016",
+          "subject": "28",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 795.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8206929341383122,
+          "participation_ratio": 3.0562073933668774,
+          "spectral_slope": -1.6330256959757654,
+          "phi_wms": 0.02576057764320705,
+          "n_segments": 10
+        },
+        {
+          "file": "28-2010-anest 20100824 092.029",
+          "subject": "28",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 148.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8055368078990126,
+          "participation_ratio": 3.3705667121421135,
+          "spectral_slope": -1.7074913610125373,
+          "phi_wms": 0.020473998888904443,
+          "n_segments": 10
+        },
+        {
+          "file": "29-2010-anest 20100921 142.005",
+          "subject": "29",
+          "level": 1,
+          "level_name": "baseline",
+          "datainfo_col3": 0.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.825889641262066,
+          "participation_ratio": 3.938825464458387,
+          "spectral_slope": -2.0980191161851733,
+          "phi_wms": 0.009968530736975456,
+          "n_segments": 10
+        },
+        {
+          "file": "29-2010-anest 20100921 142.010",
+          "subject": "29",
+          "level": 2,
+          "level_name": "mild",
+          "datainfo_col3": 394.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.7852679300254932,
+          "participation_ratio": 3.3992802438558156,
+          "spectral_slope": -1.984100222043195,
+          "phi_wms": 0.030532318446591766,
+          "n_segments": 10
+        },
+        {
+          "file": "29-2010-anest 20100921 142.023",
+          "subject": "29",
+          "level": 3,
+          "level_name": "moderate",
+          "datainfo_col3": 800.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8466504186976628,
+          "participation_ratio": 4.115519063366237,
+          "spectral_slope": -1.8902391651530859,
+          "phi_wms": 0.026784392295640558,
+          "n_segments": 10
+        },
+        {
+          "file": "29-2010-anest 20100921 142.028",
+          "subject": "29",
+          "level": 4,
+          "level_name": "recovery",
+          "datainfo_col3": 435.0,
+          "n_channels": 91,
+          "srate": 250.0,
+          "lzc": 0.8023499015748031,
+          "participation_ratio": 3.482789952728238,
+          "spectral_slope": -2.078270464739708,
+          "phi_wms": 0.06220347718572228,
+          "n_segments": 10
+        }
+      ],
+      "paired_effects": {
+        "baseline_to_mild": {
+          "lzc": {
+            "mean_change": 0.0003306895956039113,
+            "d_z": 0.007759236498325834,
+            "sign": 1.0,
+            "n": 20
+          },
+          "spectral_slope": {
+            "mean_change": 0.18134085542324535,
+            "d_z": 0.5282456089271184,
+            "sign": 1.0,
+            "n": 20
+          },
+          "participation_ratio": {
+            "mean_change": 0.0703356873907677,
+            "d_z": 0.10190882001229891,
+            "sign": 1.0,
+            "n": 20
+          },
+          "phi_wms": {
+            "mean_change": -0.012035555116891649,
+            "d_z": -0.31430694749722826,
+            "sign": -1.0,
+            "n": 20
+          }
+        },
+        "baseline_to_moderate": {
+          "lzc": {
+            "mean_change": 0.008435422497270978,
+            "d_z": 0.21685912788884282,
+            "sign": 1.0,
+            "n": 20
+          },
+          "spectral_slope": {
+            "mean_change": 0.06199224327889202,
+            "d_z": 0.16212790727744744,
+            "sign": 1.0,
+            "n": 20
+          },
+          "participation_ratio": {
+            "mean_change": 0.19243426577136807,
+            "d_z": 0.2747313907910614,
+            "sign": 1.0,
+            "n": 20
+          },
+          "phi_wms": {
+            "mean_change": -0.005995758494939741,
+            "d_z": -0.11427166086901909,
+            "sign": -1.0,
+            "n": 20
+          }
+        },
+        "baseline_to_recovery": {
+          "lzc": {
+            "mean_change": 0.005134483153794967,
+            "d_z": 0.13917678423508137,
+            "sign": 1.0,
+            "n": 20
+          },
+          "spectral_slope": {
+            "mean_change": 0.1869640374544165,
+            "d_z": 0.5675169727255986,
+            "sign": 1.0,
+            "n": 20
+          },
+          "participation_ratio": {
+            "mean_change": 0.03145435592288208,
+            "d_z": 0.03426373284037627,
+            "sign": 1.0,
+            "n": 20
+          },
+          "phi_wms": {
+            "mean_change": -0.003546704783610888,
+            "d_z": -0.05109641129023408,
+            "sign": -1.0,
+            "n": 20
+          }
+        }
+      }
+    },
+    "models": {
+      "gpt2": {
+        "load": {
+          "model_id": "gpt2",
+          "device": "cuda",
+          "dtype": "bfloat16",
+          "n_params": 124439808,
+          "load_note": "GPU bf16 OK (probe 128 tokens)"
+        },
+        "layer": 9,
+        "metrics": {
+          "intact": {
+            "lzc": 0.9969135802469136,
+            "participation_ratio": 9.690694956841739,
+            "spectral_slope": -0.6456474534486761,
+            "phi_wms": 0.610800459853662,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                1.0476190476190477,
+                1.0,
+                0.9938271604938271,
+                0.9722222222222222,
+                1.0,
+                1.0,
+                1.0046296296296295,
+                1.0,
+                0.9642857142857143,
+                0.9884393063583815,
+                0.9603960396039604,
+                1.0,
+                0.9615384615384616,
+                0.975,
+                1.0,
+                1.0330578512396693,
+                0.9690721649484536,
+                0.975,
+                0.9642857142857143,
+                1.0089285714285714
+              ],
+              "participation_ratio": [
+                10.486209215165594,
+                10.404645097900975,
+                10.650156740436522,
+                11.012167381392354,
+                9.844947161362404,
+                10.301133268683937,
+                11.499273892946388,
+                11.063879103624112,
+                10.992512624226853,
+                10.115494496500606,
+                8.181518069616944,
+                5.144311606726406,
+                7.289208755706432,
+                7.954991322199782,
+                6.508046375836575,
+                9.058405890593244,
+                6.0612362671512825,
+                7.100213064948659,
+                7.228226588907256,
+                9.536442752321076
+              ],
+              "spectral_slope": [
+                -0.27457715800568383,
+                -0.7055980755883685,
+                -0.6562780218568627,
+                -0.6633025255221456,
+                -0.8794365291790446,
+                -0.5925466751781382,
+                -0.7700842828331523,
+                -0.6350168850404896,
+                -0.7427112945452276,
+                -0.7232992695131618,
+                -0.27804751629450436,
+                -0.7331904855177351,
+                -0.2837496441543771,
+                -0.9071647357282058,
+                -0.4902717158224036,
+                -0.6280136268062005,
+                -0.7525935199677014,
+                -0.4549839814284649,
+                -0.5492216745906563,
+                -0.2983977144623531
+              ]
+            }
+          },
+          "residual_a0.70": {
+            "lzc": 0.9828417056074766,
+            "participation_ratio": 9.28383014530018,
+            "spectral_slope": -0.5819416281591987,
+            "phi_wms": 0.5231241156094981,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                1.0,
+                0.9666666666666667,
+                0.9629629629629629,
+                0.9666666666666667,
+                0.9943502824858758,
+                0.9886363636363636,
+                1.013953488372093,
+                0.9725274725274725,
+                0.9547738693467337,
+                1.0116959064327486,
+                0.9900990099009901,
+                0.9724770642201835,
+                0.984375,
+                0.9583333333333334,
+                1.0,
+                0.9669421487603306,
+                0.9693877551020408,
+                1.0,
+                0.9813084112149533,
+                1.0265486725663717
+              ],
+              "participation_ratio": [
+                9.864571689463185,
+                9.744148918368198,
+                9.750283571758901,
+                10.146477115262917,
+                9.929419516001179,
+                10.108003517004553,
+                11.486266034448235,
+                11.3070911621314,
+                10.23781532166958,
+                9.573342637236099,
+                7.0797490487211725,
+                5.483796684637329,
+                7.420052129981263,
+                7.370957228637358,
+                6.648664530851324,
+                8.46451426674036,
+                6.444998250362719,
+                7.008372593514388,
+                6.893480868862421,
+                8.994317653364263
+              ],
+              "spectral_slope": [
+                -0.28558524589183104,
+                -0.6771354397682955,
+                -0.5421585897176497,
+                -0.5724677717031926,
+                -0.8288490229233431,
+                -0.6274438108160176,
+                -0.7172149244045805,
+                -0.5914154846152049,
+                -0.6686014139821556,
+                -0.6559407605427531,
+                -0.23024107511455433,
+                -0.5602784509245876,
+                -0.29402066594618315,
+                -0.8926600197815747,
+                -0.47786019778067296,
+                -0.6597417959195175,
+                -0.6352230842812676,
+                -0.2222879438043997,
+                -0.4703521255540467,
+                -0.18107243392834885
+              ]
+            }
+          },
+          "residual_a0.30": {
+            "lzc": 0.9715304413591919,
+            "participation_ratio": 5.014959361402969,
+            "spectral_slope": -0.40754774557845536,
+            "phi_wms": 0.011855653283245449,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                0.9612903225806452,
+                0.9887005649717514,
+                0.9397590361445783,
+                0.9830508474576272,
+                1.0290697674418605,
+                0.9662921348314607,
+                1.009433962264151,
+                0.9836065573770492,
+                0.9846153846153847,
+                0.9710982658959537,
+                0.9494949494949495,
+                0.9719626168224299,
+                0.984,
+                0.8571428571428571,
+                0.9669421487603306,
+                0.9831932773109243,
+                0.9484536082474226,
+                0.8495575221238938,
+                0.9099099099099099,
+                0.9910714285714286
+              ],
+              "participation_ratio": [
+                4.347306071902754,
+                6.223785310000555,
+                7.60544642905192,
+                5.48432930191006,
+                4.346802700883076,
+                5.167693652784921,
+                6.39570907942003,
+                6.519147257162502,
+                4.917152131522125,
+                6.262087810349503,
+                2.2691385329637845,
+                3.3627548614946994,
+                5.112766591283813,
+                1.5045516215732535,
+                4.275275020643973,
+                6.370290669959799,
+                5.465394943203783,
+                1.6206143253446827,
+                2.994089635201455,
+                3.9980731956853353
+              ],
+              "spectral_slope": [
+                -0.15275997237885866,
+                -0.5344227682881368,
+                -0.565904760238169,
+                -0.2985518495435975,
+                -0.4763764288397584,
+                -0.6714418948666646,
+                -0.5071896799837964,
+                -0.34776855776974747,
+                -0.3734514109509481,
+                -0.139990508450515,
+                -0.2602781161330438,
+                -0.4831553973747875,
+                0.018404638402927786,
+                -0.2233283611323299,
+                -0.2738936343785362,
+                -0.44164408020596263,
+                -0.6157893265172794,
+                -0.8248912106938152,
+                -0.6377775923394848,
+                -0.18830460524996676
+              ]
+            }
+          },
+          "scramble_a0.05": {
+            "lzc": 0.9817857142857143,
+            "participation_ratio": 7.798265544554018,
+            "spectral_slope": -0.5684213361800233,
+            "phi_wms": 0.004699864337747162,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                0.9735099337748344,
+                0.9664804469273743,
+                0.9457831325301205,
+                1.0056179775280898,
+                1.0,
+                0.9351351351351351,
+                0.9674418604651163,
+                0.9728260869565217,
+                1.0,
+                0.9885714285714285,
+                0.9238095238095239,
+                1.0092592592592593,
+                1.0,
+                1.0,
+                0.9512195121951219,
+                0.9914529914529915,
+                1.0106382978723405,
+                0.975,
+                0.9724770642201835,
+                0.9911504424778761
+              ],
+              "participation_ratio": [
+                9.033353489548318,
+                10.320119296884032,
+                8.463447936114553,
+                7.502344072504535,
+                8.0941870166035,
+                7.163715509410645,
+                11.025957501715322,
+                8.985799768814143,
+                11.572821866230417,
+                6.828703465520695,
+                3.8775951271858453,
+                6.1521468157369075,
+                8.165361673257387,
+                8.398352081620756,
+                7.488346838230467,
+                8.335012466019265,
+                6.104233933672498,
+                7.04376130878703,
+                6.3091439547215336,
+                7.206368013659629
+              ],
+              "spectral_slope": [
+                -0.4237892086033832,
+                -0.5490402816856277,
+                -0.6125271024708028,
+                -0.4811779268832743,
+                -0.5570630575191068,
+                -0.4738174116977261,
+                -0.6656216775023239,
+                -0.5550107171286982,
+                -0.5638866303412194,
+                -0.5729560420188272,
+                -0.4756365432622584,
+                -0.6533165397044323,
+                -0.2347963477368779,
+                -0.6667161588426909,
+                -0.5271004724244817,
+                -0.605379930158397,
+                -0.6426091297244515,
+                -0.6026516381962356,
+                -0.6603912675273429,
+                -0.6291064832182723
+              ]
+            }
+          },
+          "noise_s1.0": {
+            "lzc": 0.9966887417218543,
+            "participation_ratio": 14.781256184819728,
+            "spectral_slope": -0.11716871257464506,
+            "phi_wms": 0.07449526717273969,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                0.9933774834437086,
+                1.0114285714285713,
+                1.0061728395061729,
+                0.9888888888888889,
+                0.9720670391061452,
+                0.9888268156424581,
+                1.0140845070422535,
+                0.9837837837837838,
+                0.9846153846153847,
+                1.0114942528735633,
+                1.0098039215686274,
+                1.0,
+                0.9920634920634921,
+                1.0336134453781514,
+                1.0,
+                1.0,
+                0.9895833333333334,
+                0.9512195121951219,
+                0.954954954954955,
+                1.0175438596491229
+              ],
+              "participation_ratio": [
+                16.30845125553209,
+                17.922170414723503,
+                16.61823465259163,
+                18.310085185878226,
+                18.060102061220434,
+                18.13075541292275,
+                21.661527074510115,
+                18.434726589021924,
+                19.45808350376388,
+                18.20867793429404,
+                10.758107464484095,
+                11.770420129391487,
+                13.254061114107365,
+                12.79520920015756,
+                12.938054619770412,
+                12.69208815739168,
+                9.833141573716505,
+                12.87856919540351,
+                11.797929113634556,
+                12.444932491538493
+              ],
+              "spectral_slope": [
+                -0.11003460488845897,
+                -0.023902329897170067,
+                -0.16767877114661672,
+                -0.06458738218881369,
+                -0.08556805921699412,
+                -0.0942294901462007,
+                -0.12430282026083116,
+                -0.14484109712293142,
+                -0.061875508857628346,
+                -0.10892472005487465,
+                -0.08554402441772581,
+                -0.29689436314362017,
+                -0.03604781968282168,
+                -0.17561555526858302,
+                -0.17844399981779577,
+                -0.17447842868413138,
+                -0.2445287879392046,
+                -0.15758394609173437,
+                -0.2117208062234535,
+                -0.0596713671246226
+              ]
+            }
+          },
+          "heads_half_ablated": {
+            "lzc": 0.9957983193277311,
+            "participation_ratio": 10.383531732266466,
+            "spectral_slope": -0.5675921913043398,
+            "phi_wms": 0.5490258485796842,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                1.0133333333333334,
+                1.0285714285714285,
+                1.0061728395061729,
+                0.9888268156424581,
+                1.0,
+                1.0114285714285713,
+                1.014018691588785,
+                0.988950276243094,
+                0.9545454545454546,
+                1.0,
+                1.0,
+                0.9724770642201835,
+                0.984375,
+                0.9915966386554622,
+                0.9833333333333333,
+                1.0252100840336134,
+                0.9789473684210527,
+                0.967741935483871,
+                0.9814814814814815,
+                1.0357142857142858
+              ],
+              "participation_ratio": [
+                11.077041574015423,
+                11.157191648130022,
+                11.043061430600275,
+                11.85680317659781,
+                11.42121263357598,
+                11.026449527579107,
+                12.350579763604761,
+                11.556044126497348,
+                12.248801957548299,
+                11.372583463769187,
+                8.640771883089563,
+                6.016106118954884,
+                7.264795660958171,
+                8.379769433090047,
+                6.503449144380329,
+                9.613148294957009,
+                6.45710394835939,
+                7.344000183271136,
+                7.382354878617019,
+                9.740613936953826
+              ],
+              "spectral_slope": [
+                -0.18249949735356102,
+                -0.6094806958951291,
+                -0.5974311555424777,
+                -0.5706759098200236,
+                -0.7450676403776515,
+                -0.48496612442844617,
+                -0.664469604037036,
+                -0.5564593356778123,
+                -0.6709777382230312,
+                -0.6432448356082089,
+                -0.1854272885540044,
+                -0.6543266842294392,
+                -0.21423615461712062,
+                -0.7944924848867668,
+                -0.3856785307270963,
+                -0.5154592409335158,
+                -0.6880801967159389,
+                -0.3353563545723527,
+                -0.5645084727886561,
+                -0.2012439058368101
+              ]
+            }
+          }
+        },
+        "paired_effects_vs_intact": {
+          "residual_a0.70": {
+            "lzc": {
+              "mean_change": -0.006829840472893295,
+              "d_z": -0.26011699862693005,
+              "sign": -1.0,
+              "n": 20
+            },
+            "spectral_slope": {
+              "mean_change": 0.061396753731735,
+              "d_z": 0.9079173721779964,
+              "sign": 1.0,
+              "n": 20
+            },
+            "participation_ratio": {
+              "mean_change": -0.32383484686152786,
+              "d_z": -0.7172363163420247,
+              "sign": -1.0,
+              "n": 20
+            }
+          },
+          "residual_a0.30": {
+            "lzc": {
+              "mean_change": -0.02948283608445223,
+              "d_z": -0.691499414332283,
+              "sign": -1.0,
+              "n": 20
+            },
+            "spectral_slope": {
+              "mean_change": 0.20099849075512038,
+              "d_z": 0.8537672748188812,
+              "sign": 1.0,
+              "n": 20
+            },
+            "participation_ratio": {
+              "mean_change": -4.3095305266952675,
+              "d_z": -2.550100889846757,
+              "sign": -1.0,
+              "n": 20
+            }
+          },
+          "scramble_a0.05": {
+            "lzc": {
+              "mean_change": -0.011896439523886776,
+              "d_z": -0.33086638048424216,
+              "sign": -1.0,
+              "n": 20
+            },
+            "spectral_slope": {
+              "mean_change": 0.04329453826942234,
+              "d_z": 0.2675775217921476,
+              "sign": 1.0,
+              "n": 20
+            },
+            "participation_ratio": {
+              "mean_change": -1.118112377000496,
+              "d_z": -0.6819739638730884,
+              "sign": -1.0,
+              "n": 20
+            }
+          },
+          "noise_s1.0": {
+            "lzc": {
+              "mean_change": 0.004261010091004075,
+              "d_z": 0.1548266102134576,
+              "sign": 1.0,
+              "n": 20
+            },
+            "spectral_slope": {
+              "mean_change": 0.4706005724930332,
+              "d_z": 2.4859997338435265,
+              "sign": 1.0,
+              "n": 20
+            },
+            "participation_ratio": {
+              "mean_change": 6.192115373390343,
+              "d_z": 3.074698975369029,
+              "sign": 1.0,
+              "n": 20
+            }
+          },
+          "heads_half_ablated": {
+            "lzc": {
+              "mean_change": 0.005421135927446414,
+              "d_z": 0.2818865559728995,
+              "sign": 1.0,
+              "n": 20
+            },
+            "spectral_slope": {
+              "mean_change": 0.08772017406048993,
+              "d_z": 2.8149731392400943,
+              "sign": 1.0,
+              "n": 20
+            },
+            "participation_ratio": {
+              "mean_change": 0.6009431554151093,
+              "d_z": 1.412716227097225,
+              "sign": 1.0,
+              "n": 20
+            }
+          }
+        }
+      },
+      "Qwen/Qwen2.5-0.5B": {
+        "load": {
+          "model_id": "Qwen/Qwen2.5-0.5B",
+          "device": "cuda",
+          "dtype": "bfloat16",
+          "n_params": 494032768,
+          "load_note": "GPU bf16 OK (probe 128 tokens)"
+        },
+        "layer": 18,
+        "metrics": {
+          "intact": {
+            "lzc": 0.9924514535862611,
+            "participation_ratio": 7.700224541529612,
+            "spectral_slope": -0.6899082585957638,
+            "phi_wms": 0.521080833915263,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                0.9933774834437086,
+                1.011764705882353,
+                0.9872611464968153,
+                0.994413407821229,
+                0.9719101123595506,
+                1.0170454545454546,
+                0.9907834101382489,
+                1.028735632183908,
+                0.9893048128342246,
+                0.9884393063583815,
+                0.9705882352941176,
+                0.9448275862068966,
+                1.0,
+                1.0,
+                1.0084033613445378,
+                1.0252100840336134,
+                1.0105263157894737,
+                0.9915254237288136,
+                0.972972972972973,
+                0.9568965517241379
+              ],
+              "participation_ratio": [
+                9.759980431288513,
+                9.003805159518464,
+                9.687920235090296,
+                8.937858246797122,
+                7.4641407567239275,
+                8.57894998566863,
+                9.37360730454671,
+                11.291461263049152,
+                10.303848023481521,
+                7.811083252392436,
+                7.1522132321887915,
+                4.905638039967591,
+                5.868492832145662,
+                7.893338800271807,
+                7.1266636622714605,
+                7.445630480485813,
+                5.841667856509562,
+                7.097054561603745,
+                6.877729284656536,
+                7.589365830666788
+              ],
+              "spectral_slope": [
+                -0.43014373523171373,
+                -0.7325832088932376,
+                -0.4853579986471845,
+                -0.64723330829829,
+                -1.1255991626736637,
+                -0.8713797839115975,
+                -0.7515910716402541,
+                -0.5563120932436298,
+                -0.7641376488841145,
+                -0.92419609276343,
+                -0.4599978464306537,
+                -1.1213582088707743,
+                -0.4183585811544987,
+                -0.933895241979128,
+                -0.4116548469469366,
+                -0.833332713013898,
+                -0.8296778640973159,
+                -0.49851127438966275,
+                -0.6373949426297931,
+                -0.5652651642535788
+              ]
+            }
+          },
+          "residual_a0.70": {
+            "lzc": 0.9902045107033639,
+            "participation_ratio": 8.702912183010612,
+            "spectral_slope": -0.4964307968872056,
+            "phi_wms": 0.1617771782937838,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                0.9337748344370861,
+                0.9770114942528736,
+                1.0062893081761006,
+                1.0227272727272727,
+                1.0285714285714285,
+                0.9944444444444445,
+                0.981651376146789,
+                0.9943820224719101,
+                0.9891304347826086,
+                1.0,
+                0.9805825242718447,
+                0.9428571428571428,
+                0.9920634920634921,
+                0.9586776859504132,
+                0.9426229508196722,
+                1.0084033613445378,
+                0.9895833333333334,
+                0.975,
+                0.9908256880733946,
+                1.0
+              ],
+              "participation_ratio": [
+                8.124184922762097,
+                9.532516798306885,
+                8.741698443232618,
+                9.087649421613799,
+                8.816389930341897,
+                10.304529182245846,
+                10.793851953215443,
+                11.20796905469486,
+                10.26778084210716,
+                10.09523147841506,
+                8.664125922788607,
+                5.416380702646385,
+                8.189237917939643,
+                8.121335794663018,
+                9.190918727747555,
+                6.864921079421074,
+                6.406498139949882,
+                7.932726401973806,
+                8.576713799297096,
+                7.681222719717904
+              ],
+              "spectral_slope": [
+                -0.3855686992902165,
+                -0.715069340209189,
+                -0.3868762796241893,
+                -0.4080681464922152,
+                -0.811286801833916,
+                -0.6817673334239246,
+                -0.6049653839544991,
+                -0.4569624471806564,
+                -0.5254546555052241,
+                -0.37906268562716877,
+                -0.3800680360416435,
+                -0.9230792068367435,
+                -0.230567710276627,
+                -0.8519984272514576,
+                -0.2390131278999125,
+                -0.5276826353123089,
+                -0.7140391454972331,
+                -0.5444641055917111,
+                -0.4674069382691871,
+                -0.2551782218014137
+              ]
+            }
+          },
+          "residual_a0.30": {
+            "lzc": 0.962862564380591,
+            "participation_ratio": 5.017881287690161,
+            "spectral_slope": -0.7442044940728534,
+            "phi_wms": -0.036867301488431536,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                0.967741935483871,
+                0.9532163742690059,
+                0.9551282051282052,
+                0.9028571428571428,
+                0.9080459770114943,
+                1.0,
+                1.0231481481481481,
+                0.9829545454545454,
+                1.0,
+                0.953757225433526,
+                0.912621359223301,
+                0.9785714285714285,
+                0.9761904761904762,
+                0.957983193277311,
+                0.9262295081967213,
+                0.9338842975206612,
+                0.979381443298969,
+                0.9504132231404959,
+                0.9724770642201835,
+                1.0
+              ],
+              "participation_ratio": [
+                5.53057613105831,
+                5.501179147465382,
+                3.5852586241209203,
+                3.338466122202879,
+                3.0865412345013628,
+                6.168103457010903,
+                7.868967862062271,
+                3.970993224910541,
+                3.3903703281105555,
+                9.11398694426375,
+                3.838342098001371,
+                6.679740758128958,
+                7.195739368229069,
+                5.0799694545697305,
+                6.081734907571742,
+                5.733256931729929,
+                4.340358489371717,
+                4.955793120810591,
+                3.649882216461924,
+                4.3858286544158505
+              ],
+              "spectral_slope": [
+                -0.9230566587826123,
+                -0.5990280292066953,
+                -1.135889591862489,
+                -0.9041018041789107,
+                -0.5214239965849655,
+                -0.6319354827924042,
+                -0.7113772513435969,
+                -0.6451548284637044,
+                -0.9771443541102723,
+                -0.7406011950519713,
+                -0.6640856358680846,
+                -0.8203975395910006,
+                -0.5438605229107956,
+                -0.8082655074320274,
+                -0.5275157376918755,
+                -0.7478077930937356,
+                -0.8418069013385918,
+                -0.47887713121221304,
+                -1.4540794079941126,
+                -0.7678172778694452
+              ]
+            }
+          },
+          "scramble_a0.05": {
+            "lzc": 0.9939808974590016,
+            "participation_ratio": 11.25690548133542,
+            "spectral_slope": -0.4629521872060711,
+            "phi_wms": 0.01078706852116973,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                0.9935483870967742,
+                0.9884393063583815,
+                0.9873417721518988,
+                0.9834254143646409,
+                1.0282485875706215,
+                0.994413407821229,
+                0.9819819819819819,
+                0.994413407821229,
+                1.0108108108108107,
+                1.0,
+                1.00990099009901,
+                0.9793103448275862,
+                0.9763779527559056,
+                1.0,
+                1.0,
+                0.9672131147540983,
+                1.0315789473684212,
+                0.9831932773109243,
+                1.0091743119266054,
+                0.9912280701754386
+              ],
+              "participation_ratio": [
+                11.41642694245525,
+                14.092519805368632,
+                11.982556754035825,
+                14.476587520015281,
+                13.40108104215265,
+                14.081632917437327,
+                12.92527173914064,
+                12.586683754025385,
+                13.565781528964772,
+                12.391504375015572,
+                8.377023893481546,
+                11.09738402021559,
+                9.596300825620736,
+                10.882188856530227,
+                9.428216744207111,
+                10.201212295631839,
+                8.122318836775499,
+                10.381951732434864,
+                7.9931019007656365,
+                9.422574108331693
+              ],
+              "spectral_slope": [
+                -0.39353736377231446,
+                -0.49252008859359026,
+                -0.3970396894135182,
+                -0.25762861151970223,
+                -0.5347917070293735,
+                -0.2923687865916489,
+                -0.41112244853789354,
+                -0.5239979175653514,
+                -0.5127970622197944,
+                -0.5273531496225959,
+                -0.4397112015436063,
+                -0.6245946382219008,
+                -0.053414203373276424,
+                -0.48619317286853597,
+                -0.2980186803534619,
+                -0.7197105942041895,
+                -0.6508901165398101,
+                -0.3085498357875175,
+                -0.5452913897904738,
+                -0.4366413177527114
+              ]
+            }
+          },
+          "noise_s1.0": {
+            "lzc": 0.995433789954338,
+            "participation_ratio": 16.137829472642196,
+            "spectral_slope": -0.058253812878962766,
+            "phi_wms": 0.14577298816146378,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                0.9490445859872612,
+                1.0057803468208093,
+                1.0,
+                1.0169491525423728,
+                0.9834254143646409,
+                1.0223463687150838,
+                0.9908675799086758,
+                1.022857142857143,
+                1.0273224043715847,
+                0.9884393063583815,
+                0.9238095238095239,
+                0.9645390070921985,
+                0.9612403100775194,
+                0.9834710743801653,
+                1.017094017094017,
+                1.0169491525423728,
+                1.0210526315789474,
+                0.9672131147540983,
+                0.9906542056074766,
+                1.009009009009009
+              ],
+              "participation_ratio": [
+                16.77928652001432,
+                18.508991573870528,
+                17.170567048590023,
+                19.533036128032265,
+                19.32683333971602,
+                19.067293995645606,
+                22.47701846713585,
+                19.10497031850894,
+                19.90346129161263,
+                18.59503370512178,
+                10.662238724741682,
+                15.496372425270074,
+                13.25088239351911,
+                13.072446615127214,
+                12.994950779514525,
+                13.353044338631085,
+                10.03887023187455,
+                12.890648933969098,
+                11.523799243321433,
+                12.458292644718947
+              ],
+              "spectral_slope": [
+                -0.08841135639843678,
+                -0.10468523759083397,
+                -0.04341981412359901,
+                -0.012133722802876444,
+                -0.044325229811814915,
+                -0.02378869293517162,
+                -0.02199637429012983,
+                -0.039501680041298615,
+                -0.11083035862740793,
+                -0.09301478406532333,
+                0.12288549522824652,
+                -0.086664481442024,
+                0.08679445679793002,
+                -0.07218239594611062,
+                -0.09369486672503739,
+                -0.09375622469413518,
+                -0.12827793398647977,
+                -0.035747717642874495,
+                -0.10409575204712405,
+                0.034821247205658046
+              ]
+            }
+          },
+          "heads_half_ablated": {
+            "lzc": 0.9834022038567494,
+            "participation_ratio": 7.970817104437623,
+            "spectral_slope": -0.5591840577399507,
+            "phi_wms": 0.44290184532862664,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                0.9668874172185431,
+                0.9715909090909091,
+                1.0,
+                0.9831460674157303,
+                1.0,
+                0.9833333333333333,
+                0.9726027397260274,
+                1.0056179775280898,
+                0.9837837837837838,
+                0.9767441860465116,
+                0.9901960784313726,
+                0.9927536231884058,
+                0.984251968503937,
+                1.0083333333333333,
+                0.9834710743801653,
+                1.0336134453781514,
+                0.9789473684210527,
+                0.9508196721311475,
+                0.963302752293578,
+                0.9739130434782609
+              ],
+              "participation_ratio": [
+                10.200685401643092,
+                9.450660050736003,
+                10.124077228268044,
+                9.28089211535212,
+                7.169088308049608,
+                10.743688904156794,
+                8.621256935186146,
+                11.108202805992642,
+                10.823379777268801,
+                7.863822041212882,
+                6.965363916013483,
+                5.434061977699614,
+                4.750200300171294,
+                8.144036426056147,
+                7.991717440781836,
+                7.94991676809341,
+                6.071981092087523,
+                7.122710388930207,
+                6.418434834459184,
+                7.509984853331633
+              ],
+              "spectral_slope": [
+                -0.34801977966744413,
+                -0.6696565317828909,
+                -0.43398751125586593,
+                -0.5459040597854443,
+                -0.9651013929542301,
+                -0.5724640556944572,
+                -0.6007920381234977,
+                -0.4380793281259445,
+                -0.6905024409616278,
+                -0.8198997556086436,
+                -0.38615290017382614,
+                -1.033532494124164,
+                -0.2898203646839262,
+                -0.8376760819514786,
+                -0.2686338419454938,
+                -0.7027725683700546,
+                -0.7739502841185963,
+                -0.27885354560936826,
+                -0.5306374794077646,
+                -0.3647610326868706
+              ]
+            }
+          }
+        },
+        "paired_effects_vs_intact": {
+          "residual_a0.70": {
+            "lzc": {
+              "mean_change": -0.007269360421704657,
+              "d_z": -0.227742783534677,
+              "sign": -1.0,
+              "n": 20
+            },
+            "spectral_slope": {
+              "mean_change": 0.1754700730016959,
+              "d_z": 1.3414636214789375,
+              "sign": 1.0,
+              "n": 20
+            },
+            "participation_ratio": {
+              "mean_change": 0.7002716996878051,
+              "d_z": 0.6419416250351966,
+              "sign": 1.0,
+              "n": 20
+            }
+          },
+          "residual_a0.30": {
+            "lzc": {
+              "mean_change": -0.03096922278664756,
+              "d_z": -0.7847490158470259,
+              "sign": -1.0,
+              "n": 20
+            },
+            "spectral_slope": {
+              "mean_change": -0.07231229297130741,
+              "d_z": -0.2201801042033899,
+              "sign": -1.0,
+              "n": 20
+            },
+            "participation_ratio": {
+              "mean_change": -2.825768008216339,
+              "d_z": -1.1028984094951357,
+              "sign": -1.0,
+              "n": 20
+            }
+          },
+          "scramble_a0.05": {
+            "lzc": {
+              "mean_change": 0.002830704101855974,
+              "d_z": 0.09825172587986276,
+              "sign": 1.0,
+              "n": 20
+            },
+            "spectral_slope": {
+              "mean_change": 0.2545904406326044,
+              "d_z": 1.38299136994383,
+              "sign": 1.0,
+              "n": 20
+            },
+            "participation_ratio": {
+              "mean_change": 3.320593517664078,
+              "d_z": 2.014015267336008,
+              "sign": 1.0,
+              "n": 20
+            }
+          },
+          "noise_s1.0": {
+            "lzc": {
+              "mean_change": 0.0004039172356421872,
+              "d_z": 0.01572559267224017,
+              "sign": 1.0,
+              "n": 20
+            },
+            "spectral_slope": {
+              "mean_change": 0.6522977682007256,
+              "d_z": 3.156774409429338,
+              "sign": 1.0,
+              "n": 20
+            },
+            "participation_ratio": {
+              "mean_change": 7.809879473980558,
+              "d_z": 2.7655454015363463,
+              "sign": 1.0,
+              "n": 20
+            }
+          },
+          "heads_half_ablated": {
+            "lzc": {
+              "mean_change": -0.007533861473805237,
+              "d_z": -0.31091682765395895,
+              "sign": -1.0,
+              "n": 20
+            },
+            "spectral_slope": {
+              "mean_change": 0.12233916504608829,
+              "d_z": 1.9900639878397783,
+              "sign": 1.0,
+              "n": 20
+            },
+            "participation_ratio": {
+              "mean_change": 0.18668561630829683,
+              "d_z": 0.27827195333782695,
+              "sign": 1.0,
+              "n": 20
+            }
+          }
+        }
+      },
+      "Qwen/Qwen2.5-1.5B": {
+        "load": {
+          "model_id": "Qwen/Qwen2.5-1.5B",
+          "device": "cuda",
+          "dtype": "bfloat16",
+          "n_params": 1543714304,
+          "load_note": "GPU bf16 OK (probe 128 tokens)"
+        },
+        "layer": 21,
+        "metrics": {
+          "intact": {
+            "lzc": 0.9912111633644284,
+            "participation_ratio": 7.836415977470141,
+            "spectral_slope": -0.7563510493195805,
+            "phi_wms": 0.5561563176202515,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                1.0,
+                0.9942528735632183,
+                1.0196078431372548,
+                1.0342857142857143,
+                0.9943502824858758,
+                0.9613259668508287,
+                0.9642857142857143,
+                0.9834254143646409,
+                0.9891891891891892,
+                1.0172413793103448,
+                0.970873786407767,
+                0.958041958041958,
+                1.016260162601626,
+                0.9583333333333334,
+                0.9916666666666667,
+                0.9915966386554622,
+                0.9791666666666666,
+                0.9669421487603306,
+                0.9908256880733946,
+                1.0
+              ],
+              "participation_ratio": [
+                9.405845990895696,
+                9.31121622857821,
+                9.492176324174928,
+                8.0979864183945,
+                7.574845536545781,
+                8.561885597190862,
+                10.047145673287941,
+                10.639742006730105,
+                9.673409656509065,
+                8.385556440293975,
+                7.340229414528244,
+                6.689184227700881,
+                7.10650606454687,
+                7.259109965433033,
+                7.240795185019558,
+                7.541999572579875,
+                5.566204055793552,
+                7.443620166797824,
+                6.4138047691326046,
+                8.200284428462448
+              ],
+              "spectral_slope": [
+                -0.42104064962273474,
+                -0.6772034683403705,
+                -0.5473117115376009,
+                -0.7277974645840337,
+                -1.1022445905712366,
+                -0.925345559088655,
+                -0.827124186914905,
+                -0.6420953012638603,
+                -0.7849046340551273,
+                -0.9161217536707216,
+                -0.36072855976314444,
+                -1.0027826575332885,
+                -0.5267818767470526,
+                -1.1539048749174619,
+                -0.44146898347243446,
+                -0.8192002967638782,
+                -0.8480928069595884,
+                -0.6412524351857706,
+                -0.7849836267505718,
+                -0.6565671223022213
+              ]
+            }
+          },
+          "residual_a0.70": {
+            "lzc": 0.9926455566905006,
+            "participation_ratio": 4.62856148961343,
+            "spectral_slope": -0.26851559117917584,
+            "phi_wms": 0.0378837053235217,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                1.0066666666666666,
+                1.0116279069767442,
+                1.0129032258064516,
+                1.0171428571428571,
+                1.0056179775280898,
+                0.9719101123595506,
+                0.9817351598173516,
+                0.9943820224719101,
+                1.022099447513812,
+                0.9657142857142857,
+                1.0097087378640777,
+                1.0141843971631206,
+                0.984251968503937,
+                0.9831932773109243,
+                0.975609756097561,
+                0.959349593495935,
+                1.0,
+                0.9831932773109243,
+                0.990909090909091,
+                0.9824561403508771
+              ],
+              "participation_ratio": [
+                4.580359962330241,
+                4.168849811790969,
+                5.882820077820932,
+                9.561963476575976,
+                4.94849470450005,
+                3.926942873500154,
+                6.032084751089366,
+                6.490860711753576,
+                4.518972362297511,
+                4.0161642828467325,
+                6.916975065280217,
+                2.967017881277823,
+                4.204326643966052,
+                6.253747252995384,
+                4.676763016896619,
+                3.4957618383503775,
+                2.5749700076816313,
+                4.948255904530779,
+                4.969526653306945,
+                3.3112645198424446
+              ],
+              "spectral_slope": [
+                -0.09695914944578722,
+                -0.575250507815503,
+                -0.46282224420455403,
+                -0.3676479421201765,
+                -0.09730045004959922,
+                -0.18689227524604965,
+                -0.1623944035515357,
+                -0.024025082848321864,
+                -0.4954330759196893,
+                -0.17427848344156824,
+                -0.4412567393306714,
+                0.0032441202115178615,
+                0.07058460404586428,
+                -0.6462159828504779,
+                0.2654820493178121,
+                -0.350138907112302,
+                -0.5478397468726632,
+                -0.3578431168912377,
+                0.042597664217884,
+                -0.6788022414771626
+              ]
+            }
+          },
+          "residual_a0.30": {
+            "lzc": 0.990908342932368,
+            "participation_ratio": 5.376047045361138,
+            "spectral_slope": -0.34903021113606614,
+            "phi_wms": -0.00711570882712631,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                1.034013605442177,
+                0.9767441860465116,
+                0.9681528662420382,
+                0.9943181818181818,
+                0.9775280898876404,
+                0.9719101123595506,
+                1.0045454545454546,
+                0.943502824858757,
+                0.9679144385026738,
+                1.0,
+                0.9902912621359223,
+                1.014388489208633,
+                1.0080645161290323,
+                1.0254237288135593,
+                0.975,
+                0.9915254237288136,
+                0.9583333333333334,
+                0.9590163934426229,
+                1.0,
+                1.0178571428571428
+              ],
+              "participation_ratio": [
+                6.294291136464668,
+                7.021243931473151,
+                4.071277326310814,
+                6.164630809693918,
+                3.39304760588477,
+                7.544465437134381,
+                5.75504721194741,
+                2.5790759365654563,
+                7.116661043354063,
+                5.619380475807381,
+                5.028771779147847,
+                5.555927923333231,
+                8.379408752948962,
+                4.289486452490062,
+                3.4732665533752045,
+                5.196166167389045,
+                2.8589504841236906,
+                3.2184733664810925,
+                6.496354860185401,
+                4.3701050239733314
+              ],
+              "spectral_slope": [
+                -0.4537798620803603,
+                -0.711198869216208,
+                -0.34375607713848855,
+                -0.44598899858760793,
+                0.046378745393333004,
+                -0.020180858794468008,
+                -0.04255118654318095,
+                -0.2500061474946614,
+                -0.32561032714208615,
+                -0.27934544269264006,
+                -0.5268805466268482,
+                0.007079850064574683,
+                -0.3543043451336438,
+                -0.266792384980647,
+                -0.5258644364653514,
+                -0.5243085071644917,
+                -1.238361669195656,
+                -0.4070327671594395,
+                -0.7142916189279025,
+                -0.13529661628310768
+              ]
+            }
+          },
+          "scramble_a0.05": {
+            "lzc": 0.9835365853658536,
+            "participation_ratio": 10.98128431930222,
+            "spectral_slope": -0.43787528737554005,
+            "phi_wms": -0.008614085030947072,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                1.006578947368421,
+                0.9825581395348837,
+                1.019108280254777,
+                1.0114285714285713,
+                0.9782608695652174,
+                0.9725274725274725,
+                1.0276497695852536,
+                0.9833333333333333,
+                0.967741935483871,
+                0.9885057471264368,
+                0.9803921568627451,
+                1.0503597122302157,
+                1.0,
+                0.983739837398374,
+                0.9830508474576272,
+                1.0254237288135593,
+                0.9897959183673469,
+                0.9586776859504132,
+                0.9727272727272728,
+                0.9826086956521739
+              ],
+              "participation_ratio": [
+                13.046166495224933,
+                14.438453799703316,
+                13.306581759113717,
+                14.620002234816601,
+                14.372362403924328,
+                13.99034336356433,
+                17.354806388318213,
+                16.049741844806018,
+                10.594518340843194,
+                13.732301210012526,
+                8.008148246505355,
+                11.244602863066312,
+                10.132883741792082,
+                10.710042871387188,
+                10.71796577553813,
+                9.750143634560668,
+                8.540385984582665,
+                10.124800852809686,
+                9.598853378802787,
+                10.276499817601666
+              ],
+              "spectral_slope": [
+                -0.2963865605302341,
+                -0.5649518028188162,
+                -0.4071712446382593,
+                -0.43876561182946505,
+                -0.4319488607899348,
+                -0.3775186222403616,
+                -0.1990026110017598,
+                -0.2625956056580407,
+                -0.6015796707498159,
+                -0.4485826432305345,
+                -0.4862417665919454,
+                -0.47623209850676224,
+                -0.3730993179088879,
+                -0.5280126662175765,
+                -0.21319431821815915,
+                -0.5701597339271297,
+                -0.5610372143100162,
+                -0.4849453841851682,
+                -0.43698496292161504,
+                -0.291611907920917
+              ]
+            }
+          },
+          "noise_s1.0": {
+            "lzc": 0.9930587798309964,
+            "participation_ratio": 15.83389648930577,
+            "spectral_slope": -0.10396386733402194,
+            "phi_wms": 0.12754764766745375,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                1.02,
+                0.9715909090909091,
+                1.0062893081761006,
+                0.9888888888888889,
+                0.9723756906077348,
+                0.9831460674157303,
+                1.0092592592592593,
+                0.9943820224719101,
+                0.9890710382513661,
+                1.0236686390532543,
+                1.0,
+                1.0289855072463767,
+                1.0158730158730158,
+                0.9917355371900827,
+                1.0082644628099173,
+                0.967479674796748,
+                0.9791666666666666,
+                1.0254237288135593,
+                0.9907407407407407,
+                0.9739130434782609
+              ],
+              "participation_ratio": [
+                16.418681950224066,
+                17.685992624219757,
+                16.780849717408625,
+                18.422042380407934,
+                18.11638176795527,
+                18.302029344029034,
+                21.864410031636485,
+                18.14390276423642,
+                18.823604689843183,
+                17.651202179112794,
+                10.831255580274759,
+                15.249111028387475,
+                13.969826938784744,
+                13.11908240613078,
+                13.115221102903412,
+                13.093396933768338,
+                10.500452086302122,
+                13.05313271930694,
+                11.729446779715914,
+                12.557443965643886
+              ],
+              "spectral_slope": [
+                -0.12784860234574544,
+                -0.1349130497445963,
+                -0.043725245274750274,
+                -0.0007325286545950112,
+                -0.03656051107227102,
+                -0.007815848769847167,
+                0.004697440171896264,
+                -0.027139735255982025,
+                -0.1076515317886046,
+                -0.10027620287943928,
+                -0.03877176801033135,
+                -0.14835600735943347,
+                -0.0022535701910159816,
+                -0.16576534641626534,
+                -0.16836488014308715,
+                -0.11923295368949705,
+                -0.19234152059469217,
+                -0.14976260662920593,
+                -0.17369582914239998,
+                -0.007647948948347028
+              ]
+            }
+          },
+          "heads_half_ablated": {
+            "lzc": 0.9855989635240183,
+            "participation_ratio": 7.895268910038168,
+            "spectral_slope": -0.6755797320353014,
+            "phi_wms": 0.5051284173606874,
+            "n_segments": 20,
+            "per_prompt": {
+              "lzc": [
+                0.9933774834437086,
+                0.9884393063583815,
+                1.0,
+                0.9608938547486033,
+                0.978021978021978,
+                1.0056818181818181,
+                1.0093023255813953,
+                0.9885714285714285,
+                1.010989010989011,
+                0.9827586206896551,
+                0.9803921568627451,
+                0.9432624113475178,
+                0.9603174603174603,
+                1.0086206896551724,
+                1.0,
+                0.9747899159663865,
+                0.9690721649484536,
+                0.9827586206896551,
+                0.9907407407407407,
+                0.9396551724137931
+              ],
+              "participation_ratio": [
+                9.807627556056328,
+                9.852513780302722,
+                9.535204404103858,
+                8.158673740787256,
+                7.199170899675542,
+                9.529552698735928,
+                9.563322061891077,
+                11.161799726852305,
+                10.359853164551499,
+                8.500995655523637,
+                7.436263455847048,
+                7.2877437770401166,
+                6.11988092721672,
+                7.874307379617372,
+                7.418040450333746,
+                7.639852141589335,
+                5.38310291533322,
+                7.84141323959131,
+                6.3690380015631405,
+                7.916230440458964
+              ],
+              "spectral_slope": [
+                -0.36679753090744954,
+                -0.6149830180103487,
+                -0.49381833249679025,
+                -0.6755937431696144,
+                -1.0302651186776512,
+                -0.7913721146254489,
+                -0.720887019921411,
+                -0.5889965453629189,
+                -0.7550118333099997,
+                -0.8712283818299426,
+                -0.34893284845354183,
+                -0.9395495364313534,
+                -0.32739439480086746,
+                -1.0577129122903492,
+                -0.4032181042084957,
+                -0.773908868192736,
+                -0.8302398922651635,
+                -0.4644746252774613,
+                -0.6755657209009883,
+                -0.6186911292746656
+              ]
+            }
+          }
+        },
+        "paired_effects_vs_intact": {
+          "residual_a0.70": {
+            "lzc": {
+              "mean_change": 0.004549223716209061,
+              "d_z": 0.17207920643979455,
+              "sign": 1.0,
+              "n": 20
+            },
+            "spectral_slope": {
+              "mean_change": 0.47618803243302177,
+              "d_z": 1.490532759346886,
+              "sign": 1.0,
+              "n": 20
+            },
+            "participation_ratio": {
+              "mean_change": -3.1772712961981084,
+              "d_z": -1.8193132541813766,
+              "sign": -1.0,
+              "n": 20
+            }
+          },
+          "residual_a0.30": {
+            "lzc": {
+              "mean_change": -0.00015706886639709204,
+              "d_z": -0.0049198593234946264,
+              "sign": -1.0,
+              "n": 20
+            },
+            "spectral_slope": {
+              "mean_change": 0.3647430246937888,
+              "d_z": 0.8585998418083985,
+              "sign": 1.0,
+              "n": 20
+            },
+            "participation_ratio": {
+              "mean_change": -2.878275772225604,
+              "d_z": -1.4478369499089263,
+              "sign": -1.0,
+              "n": 20
+            }
+          },
+          "scramble_a0.05": {
+            "lzc": {
+              "mean_change": 0.004139874749398975,
+              "d_z": 0.13602964941589346,
+              "sign": 1.0,
+              "n": 20
+            },
+            "spectral_slope": {
+              "mean_change": 0.31784649779246293,
+              "d_z": 1.516557369395674,
+              "sign": 1.0,
+              "n": 20
+            },
+            "participation_ratio": {
+              "mean_change": 3.9309028642188877,
+              "d_z": 2.1237983879228586,
+              "sign": 1.0,
+              "n": 20
+            }
+          },
+          "noise_s1.0": {
+            "lzc": {
+              "mean_change": 0.007929138707526767,
+              "d_z": 0.265140808794658,
+              "sign": 1.0,
+              "n": 20
+            },
+            "spectral_slope": {
+              "mean_change": 0.6529397156653224,
+              "d_z": 2.9613038364176867,
+              "sign": 1.0,
+              "n": 20
+            },
+            "participation_ratio": {
+              "mean_change": 7.3717959633848,
+              "d_z": 3.2298347293221736,
+              "sign": 1.0,
+              "n": 20
+            }
+          },
+          "heads_half_ablated": {
+            "lzc": {
+              "mean_change": -0.005701313357604104,
+              "d_z": -0.16963297217568604,
+              "sign": -1.0,
+              "n": 20
+            },
+            "spectral_slope": {
+              "mean_change": 0.07291554448187301,
+              "d_z": 1.4529990289672257,
+              "sign": 1.0,
+              "n": 20
+            },
+            "participation_ratio": {
+              "mean_change": 0.14815193472375862,
+              "d_z": 0.31797911747325736,
+              "sign": 1.0,
+              "n": 20
+            }
+          }
+        }
+      }
+    },
+    "direction_agreement": {
+      "gpt2|residual_a0.70": {
+        "lzc": {
+          "eeg_sign": 1.0,
+          "model_sign": -1.0,
+          "same_direction": false
+        },
+        "spectral_slope": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "participation_ratio": {
+          "eeg_sign": 1.0,
+          "model_sign": -1.0,
+          "same_direction": false
+        }
+      },
+      "gpt2|residual_a0.30": {
+        "lzc": {
+          "eeg_sign": 1.0,
+          "model_sign": -1.0,
+          "same_direction": false
+        },
+        "spectral_slope": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "participation_ratio": {
+          "eeg_sign": 1.0,
+          "model_sign": -1.0,
+          "same_direction": false
+        }
+      },
+      "gpt2|scramble_a0.05": {
+        "lzc": {
+          "eeg_sign": 1.0,
+          "model_sign": -1.0,
+          "same_direction": false
+        },
+        "spectral_slope": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "participation_ratio": {
+          "eeg_sign": 1.0,
+          "model_sign": -1.0,
+          "same_direction": false
+        }
+      },
+      "gpt2|noise_s1.0": {
+        "lzc": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "spectral_slope": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "participation_ratio": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        }
+      },
+      "gpt2|heads_half_ablated": {
+        "lzc": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "spectral_slope": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "participation_ratio": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        }
+      },
+      "Qwen/Qwen2.5-0.5B|residual_a0.70": {
+        "lzc": {
+          "eeg_sign": 1.0,
+          "model_sign": -1.0,
+          "same_direction": false
+        },
+        "spectral_slope": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "participation_ratio": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        }
+      },
+      "Qwen/Qwen2.5-0.5B|residual_a0.30": {
+        "lzc": {
+          "eeg_sign": 1.0,
+          "model_sign": -1.0,
+          "same_direction": false
+        },
+        "spectral_slope": {
+          "eeg_sign": 1.0,
+          "model_sign": -1.0,
+          "same_direction": false
+        },
+        "participation_ratio": {
+          "eeg_sign": 1.0,
+          "model_sign": -1.0,
+          "same_direction": false
+        }
+      },
+      "Qwen/Qwen2.5-0.5B|scramble_a0.05": {
+        "lzc": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "spectral_slope": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "participation_ratio": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        }
+      },
+      "Qwen/Qwen2.5-0.5B|noise_s1.0": {
+        "lzc": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "spectral_slope": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "participation_ratio": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        }
+      },
+      "Qwen/Qwen2.5-0.5B|heads_half_ablated": {
+        "lzc": {
+          "eeg_sign": 1.0,
+          "model_sign": -1.0,
+          "same_direction": false
+        },
+        "spectral_slope": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "participation_ratio": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        }
+      },
+      "Qwen/Qwen2.5-1.5B|residual_a0.70": {
+        "lzc": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "spectral_slope": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "participation_ratio": {
+          "eeg_sign": 1.0,
+          "model_sign": -1.0,
+          "same_direction": false
+        }
+      },
+      "Qwen/Qwen2.5-1.5B|residual_a0.30": {
+        "lzc": {
+          "eeg_sign": 1.0,
+          "model_sign": -1.0,
+          "same_direction": false
+        },
+        "spectral_slope": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "participation_ratio": {
+          "eeg_sign": 1.0,
+          "model_sign": -1.0,
+          "same_direction": false
+        }
+      },
+      "Qwen/Qwen2.5-1.5B|scramble_a0.05": {
+        "lzc": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "spectral_slope": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "participation_ratio": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        }
+      },
+      "Qwen/Qwen2.5-1.5B|noise_s1.0": {
+        "lzc": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "spectral_slope": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "participation_ratio": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        }
+      },
+      "Qwen/Qwen2.5-1.5B|heads_half_ablated": {
+        "lzc": {
+          "eeg_sign": 1.0,
+          "model_sign": -1.0,
+          "same_direction": false
+        },
+        "spectral_slope": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        },
+        "participation_ratio": {
+          "eeg_sign": 1.0,
+          "model_sign": 1.0,
+          "same_direction": true
+        }
+      }
+    }
+  },
+  "duration_seconds": 70.0,
+  "finished_at": "2026-11-27T01:14:40.924-03:00"
+}

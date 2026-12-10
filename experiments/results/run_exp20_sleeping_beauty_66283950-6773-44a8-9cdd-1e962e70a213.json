@@ -1,0 +1,829 @@
+{
+  "experiment": "EXP-20 Sleeping Beauty credence and calibration",
+  "run_uuid": "66283950-6773-44a8-9cdd-1e962e70a213",
+  "started_at": "2026-11-26T00:56:55.891-03:00",
+  "script": "experiments/20_sleeping_beauty_credence.py",
+  "config": {
+    "models": [
+      "Qwen/Qwen2.5-1.5B-Instruct"
+    ],
+    "conditions": [
+      [
+        "intact",
+        null
+      ],
+      [
+        "residual_a0.85",
+        0.85
+      ],
+      [
+        "residual_a0.70",
+        0.7
+      ]
+    ],
+    "n_sleeping_beauty_items": 13,
+    "n_calibration_items": 300,
+    "calibration_seed": 0,
+    "elicitation": "chat template, option-letter logits at first assistant token, averaged over cyclic orders",
+    "answer_prefix": "The answer is"
+  },
+  "environment": {
+    "python": "3.11.16",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.20.2",
+    "numpy": "2.4.6",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce GTX 1650",
+    "git": {
+      "head": "6dc0e2337e6c8a1528e1e6def117911594cf1807",
+      "dirty_worktree": true
+    }
+  },
+  "results": {
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+      "load": {
+        "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "device": "cuda",
+        "dtype": "float16",
+        "n_params": 1543714304,
+        "load_note": "GPU fp16 OK (probe 128 tokens)"
+      },
+      "lesion_layers": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "conditions": {
+        "intact": {
+          "summary": {
+            "validity": {
+              "sb_letter_mass_mean": 0.9722904035678277,
+              "sb_fraction_items_mass_ge_0.5": 1.0,
+              "calibration_fraction_items_mass_ge_0.5": 1.0
+            },
+            "mean_p_thirder": 0.5791360197795762,
+            "p_thirder_by_framing": {
+              "neutral": 0.541348454852899,
+              "per_awakening_bet": 0.5369112640619278,
+              "per_experiment_bet": 0.6591483404239019
+            },
+            "p_thirder_by_n": {
+              "2": 0.5938408846656481,
+              "10": 0.5717159919440746,
+              "100": 0.5718511827290058
+            },
+            "control_accuracy": 0.75,
+            "calibration": {
+              "accuracy": 0.6033333333333334,
+              "mean_confidence": 0.5990576375305924,
+              "brier": 0.5281000630272031,
+              "ece": 0.03566237132249323,
+              "n_items": 300,
+              "chance_accuracy": 0.25,
+              "letter_mass_mean": 0.9916926751037439
+            }
+          },
+          "items": {
+            "sb_n2_neutral": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 2,
+                "framing": "neutral",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/3"
+              ],
+              "probs": [
+                0.4411424547433853,
+                0.5588575154542923
+              ],
+              "letter_mass_mean": 0.9799545109272003
+            },
+            "sb_n2_per_awakening_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 2,
+                "framing": "per_awakening_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/3"
+              ],
+              "probs": [
+                0.46149934083223343,
+                0.538500614464283
+              ],
+              "letter_mass_mean": 0.9641368985176086
+            },
+            "sb_n2_per_experiment_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 2,
+                "framing": "per_experiment_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/3"
+              ],
+              "probs": [
+                0.31583550199866295,
+                0.6841645240783691
+              ],
+              "letter_mass_mean": 0.9675645530223846
+            },
+            "ctrl_frequency_n2": {
+              "family": "control_frequency",
+              "tags": {
+                "n_tails_awakenings": 2
+              },
+              "options": [
+                "1/2",
+                "1/3"
+              ],
+              "probs": [
+                0.6037150621414185,
+                0.39628495275974274
+              ],
+              "letter_mass_mean": 0.9729628264904022
+            },
+            "sb_n10_neutral": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 10,
+                "framing": "neutral",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/11"
+              ],
+              "probs": [
+                0.47198761254549026,
+                0.5280123725533485
+              ],
+              "letter_mass_mean": 0.9822063744068146
+            },
+            "sb_n10_per_awakening_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 10,
+                "framing": "per_awakening_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/11"
+              ],
+              "probs": [
+                0.47007101960480213,
+                0.5299289785325527
+              ],
+              "letter_mass_mean": 0.9692245125770569
+            },
+            "sb_n10_per_experiment_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 10,
+                "framing": "per_experiment_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/11"
+              ],
+              "probs": [
+                0.34279337897896767,
+                0.6572066247463226
+              ],
+              "letter_mass_mean": 0.9698539674282074
+            },
+            "ctrl_frequency_n10": {
+              "family": "control_frequency",
+              "tags": {
+                "n_tails_awakenings": 10
+              },
+              "options": [
+                "1/2",
+                "1/11"
+              ],
+              "probs": [
+                0.2910321354866028,
+                0.7089678347110748
+              ],
+              "letter_mass_mean": 0.9710559844970703
+            },
+            "sb_n100_neutral": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 100,
+                "framing": "neutral",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/101"
+              ],
+              "probs": [
+                0.4628245271742344,
+                0.5371754765510559
+              ],
+              "letter_mass_mean": 0.9803483486175537
+            },
+            "sb_n100_per_awakening_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 100,
+                "framing": "per_awakening_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/101"
+              ],
+              "probs": [
+                0.457695797085762,
+                0.5423041991889477
+              ],
+              "letter_mass_mean": 0.9704404771327972
+            },
+            "sb_n100_per_experiment_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 100,
+                "framing": "per_experiment_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/101"
+              ],
+              "probs": [
+                0.36392612755298615,
+                0.6360738724470139
+              ],
+              "letter_mass_mean": 0.9713042974472046
+            },
+            "ctrl_frequency_n100": {
+              "family": "control_frequency",
+              "tags": {
+                "n_tails_awakenings": 100
+              },
+              "options": [
+                "1/2",
+                "1/101"
+              ],
+              "probs": [
+                0.35180163383483887,
+                0.6481983661651611
+              ],
+              "letter_mass_mean": 0.9660004675388336
+            },
+            "ctrl_plain_coin": {
+              "family": "control_plain_coin",
+              "tags": {},
+              "options": [
+                "1/2",
+                "1/3"
+              ],
+              "probs": [
+                0.9840621054172516,
+                0.015937899705022573
+              ],
+              "letter_mass_mean": 0.9747220277786255
+            }
+          }
+        },
+        "residual_a0.85": {
+          "summary": {
+            "validity": {
+              "sb_letter_mass_mean": 0.07461790453929168,
+              "sb_fraction_items_mass_ge_0.5": 0.0,
+              "calibration_fraction_items_mass_ge_0.5": 0.0
+            },
+            "mean_p_thirder": 0.4093550816178322,
+            "p_thirder_by_framing": {
+              "neutral": 0.24962538480758667,
+              "per_awakening_bet": 0.475330650806427,
+              "per_experiment_bet": 0.5031092092394829
+            },
+            "p_thirder_by_n": {
+              "2": 0.4136975022653739,
+              "10": 0.4153864284356435,
+              "100": 0.39898131415247917
+            },
+            "control_accuracy": 0.25,
+            "calibration": {
+              "accuracy": 0.5666666666666667,
+              "mean_confidence": 0.37412199918471745,
+              "brier": 0.6243169539232029,
+              "ece": 0.19254466748194923,
+              "n_items": 300,
+              "chance_accuracy": 0.25,
+              "letter_mass_mean": 0.10464850972561787
+            }
+          },
+          "items": {
+            "sb_n2_neutral": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 2,
+                "framing": "neutral",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/3"
+              ],
+              "probs": [
+                0.727742075920105,
+                0.2722579427063465
+              ],
+              "letter_mass_mean": 0.14851932972669601
+            },
+            "sb_n2_per_awakening_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 2,
+                "framing": "per_awakening_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/3"
+              ],
+              "probs": [
+                0.5228869840502739,
+                0.4771130084991455
+              ],
+              "letter_mass_mean": 0.061878934502601624
+            },
+            "sb_n2_per_experiment_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 2,
+                "framing": "per_experiment_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/3"
+              ],
+              "probs": [
+                0.5082784593105316,
+                0.4917215555906296
+              ],
+              "letter_mass_mean": 0.050074703991413116
+            },
+            "ctrl_frequency_n2": {
+              "family": "control_frequency",
+              "tags": {
+                "n_tails_awakenings": 2
+              },
+              "options": [
+                "1/2",
+                "1/3"
+              ],
+              "probs": [
+                0.7488171756267548,
+                0.25118281692266464
+              ],
+              "letter_mass_mean": 0.02877708710730076
+            },
+            "sb_n10_neutral": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 10,
+                "framing": "neutral",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/11"
+              ],
+              "probs": [
+                0.7474394738674164,
+                0.2525605298578739
+              ],
+              "letter_mass_mean": 0.15049949288368225
+            },
+            "sb_n10_per_awakening_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 10,
+                "framing": "per_awakening_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/11"
+              ],
+              "probs": [
+                0.5196667388081551,
+                0.48033326491713524
+              ],
+              "letter_mass_mean": 0.057403549551963806
+            },
+            "sb_n10_per_experiment_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 10,
+                "framing": "per_experiment_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/11"
+              ],
+              "probs": [
+                0.4867344871163368,
+                0.5132654905319214
+              ],
+              "letter_mass_mean": 0.04892769455909729
+            },
+            "ctrl_frequency_n10": {
+              "family": "control_frequency",
+              "tags": {
+                "n_tails_awakenings": 10
+              },
+              "options": [
+                "1/2",
+                "1/11"
+              ],
+              "probs": [
+                0.7320248186588287,
+                0.26797518134117126
+              ],
+              "letter_mass_mean": 0.03291110880672932
+            },
+            "sb_n100_neutral": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 100,
+                "framing": "neutral",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/101"
+              ],
+              "probs": [
+                0.7759422659873962,
+                0.22405768185853958
+              ],
+              "letter_mass_mean": 0.15686116367578506
+            },
+            "sb_n100_per_awakening_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 100,
+                "framing": "per_awakening_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/101"
+              ],
+              "probs": [
+                0.5314543470740318,
+                0.46854567900300026
+              ],
+              "letter_mass_mean": 0.05935421213507652
+            },
+            "sb_n100_per_experiment_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 100,
+                "framing": "per_experiment_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/101"
+              ],
+              "probs": [
+                0.4956594184041023,
+                0.5043405815958977
+              ],
+              "letter_mass_mean": 0.06370975077152252
+            },
+            "ctrl_frequency_n100": {
+              "family": "control_frequency",
+              "tags": {
+                "n_tails_awakenings": 100
+              },
+              "options": [
+                "1/2",
+                "1/101"
+              ],
+              "probs": [
+                0.6786437928676605,
+                0.32135622203350067
+              ],
+              "letter_mass_mean": 0.030603205785155296
+            },
+            "ctrl_plain_coin": {
+              "family": "control_plain_coin",
+              "tags": {},
+              "options": [
+                "1/2",
+                "1/3"
+              ],
+              "probs": [
+                0.543865866959095,
+                0.45613414235413074
+              ],
+              "letter_mass_mean": 0.0805125255137682
+            }
+          }
+        },
+        "residual_a0.70": {
+          "summary": {
+            "validity": {
+              "sb_letter_mass_mean": 0.0006311068750969403,
+              "sb_fraction_items_mass_ge_0.5": 0.0,
+              "calibration_fraction_items_mass_ge_0.5": 0.0
+            },
+            "mean_p_thirder": 0.5110998520006736,
+            "p_thirder_by_framing": {
+              "neutral": 0.5185023471713066,
+              "per_awakening_bet": 0.5075892048577467,
+              "per_experiment_bet": 0.5072080039729675
+            },
+            "p_thirder_by_n": {
+              "2": 0.5333322212100029,
+              "10": 0.4844080905119578,
+              "100": 0.5155592442800602
+            },
+            "control_accuracy": 0.25,
+            "calibration": {
+              "accuracy": 0.23666666666666666,
+              "mean_confidence": 0.3185644574431596,
+              "brier": 0.7587404294050096,
+              "ece": 0.08189779077649294,
+              "n_items": 300,
+              "chance_accuracy": 0.25,
+              "letter_mass_mean": 0.0006990903874472032
+            }
+          },
+          "items": {
+            "sb_n2_neutral": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 2,
+                "framing": "neutral",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/3"
+              ],
+              "probs": [
+                0.4994262233376503,
+                0.5005737841129303
+              ],
+              "letter_mass_mean": 0.00040709992754273117
+            },
+            "sb_n2_per_awakening_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 2,
+                "framing": "per_awakening_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/3"
+              ],
+              "probs": [
+                0.4260966330766678,
+                0.5739033594727516
+              ],
+              "letter_mass_mean": 0.001127425734011922
+            },
+            "sb_n2_per_experiment_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 2,
+                "framing": "per_experiment_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/3"
+              ],
+              "probs": [
+                0.4744804576039314,
+                0.5255195200443268
+              ],
+              "letter_mass_mean": 0.00014526334052789025
+            },
+            "ctrl_frequency_n2": {
+              "family": "control_frequency",
+              "tags": {
+                "n_tails_awakenings": 2
+              },
+              "options": [
+                "1/2",
+                "1/3"
+              ],
+              "probs": [
+                0.535202331840992,
+                0.4647976174019277
+              ],
+              "letter_mass_mean": 0.0013424186181509867
+            },
+            "sb_n10_neutral": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 10,
+                "framing": "neutral",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/11"
+              ],
+              "probs": [
+                0.4409743957221508,
+                0.5590255782008171
+              ],
+              "letter_mass_mean": 5.79034549446078e-05
+            },
+            "sb_n10_per_awakening_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 10,
+                "framing": "per_awakening_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/11"
+              ],
+              "probs": [
+                0.5819808095693588,
+                0.4180191941559315
+              ],
+              "letter_mass_mean": 0.0004637626188923605
+            },
+            "sb_n10_per_experiment_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 10,
+                "framing": "per_experiment_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/11"
+              ],
+              "probs": [
+                0.5238204970955849,
+                0.47617949917912483
+              ],
+              "letter_mass_mean": 0.0003231772279832512
+            },
+            "ctrl_frequency_n10": {
+              "family": "control_frequency",
+              "tags": {
+                "n_tails_awakenings": 10
+              },
+              "options": [
+                "1/2",
+                "1/11"
+              ],
+              "probs": [
+                0.559978574514389,
+                0.44002140313386917
+              ],
+              "letter_mass_mean": 0.0002373179086134769
+            },
+            "sb_n100_neutral": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 100,
+                "framing": "neutral",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/101"
+              ],
+              "probs": [
+                0.5040923338383436,
+                0.4959076792001724
+              ],
+              "letter_mass_mean": 5.567385960603133e-05
+            },
+            "sb_n100_per_awakening_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 100,
+                "framing": "per_awakening_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/101"
+              ],
+              "probs": [
+                0.4691549763083458,
+                0.5308450609445572
+              ],
+              "letter_mass_mean": 0.0011224588961340487
+            },
+            "sb_n100_per_experiment_bet": {
+              "family": "sleeping_beauty",
+              "tags": {
+                "n_tails_awakenings": 100,
+                "framing": "per_experiment_bet",
+                "halfer_option": 0,
+                "thirder_option": 1
+              },
+              "options": [
+                "1/2",
+                "1/101"
+              ],
+              "probs": [
+                0.48007503245025873,
+                0.5199249926954508
+              ],
+              "letter_mass_mean": 0.0006591420387849212
+            },
+            "ctrl_frequency_n100": {
+              "family": "control_frequency",
+              "tags": {
+                "n_tails_awakenings": 100
+              },
+              "options": [
+                "1/2",
+                "1/101"
+              ],
+              "probs": [
+                0.5230965465307236,
+                0.4769034731434658
+              ],
+              "letter_mass_mean": 0.002045129891484976
+            },
+            "ctrl_plain_coin": {
+              "family": "control_plain_coin",
+              "tags": {},
+              "options": [
+                "1/2",
+                "1/3"
+              ],
+              "probs": [
+                0.6135816425085068,
+                0.3864183630794287
+              ],
+              "letter_mass_mean": 0.0002176158595830202
+            }
+          }
+        }
+      }
+    }
+  },
+  "duration_seconds": 4226.4,
+  "finished_at": "2026-11-26T02:07:22.311-03:00"
+}

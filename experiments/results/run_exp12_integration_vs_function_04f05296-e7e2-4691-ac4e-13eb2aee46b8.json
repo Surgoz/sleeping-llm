@@ -1,0 +1,428 @@
+{
+  "experiment": "12_functional_recovery_vs_information_integration",
+  "run_uuid": "04f05296-e7e2-4691-ac4e-13eb2aee46b8",
+  "timestamp": "2026-11-07T16:35:02.260449-03:00",
+  "part1_six_dynamical_regimes_qwen25": {
+    "1_intact_awake": {
+      "description": "Awake Baseline (Unperturbed)",
+      "functional": {
+        "nll_mean": 2.1638,
+        "nll_std": 1.2763,
+        "top1_mean": 0.5282,
+        "top5_mean": 0.7658,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9333,
+        "samples": {
+          "neuro_1": " the ability to perceive and understand the world. Which of the following statements about",
+          "neuro_2": " is associated with the development of postoperative delirium. The thalam",
+          "physics_1": " efficiency. In this paper, we study the dynamics of a dynamical system",
+          "physics_2": " remains constant. Is this statement correct?\nA. Correct\nB. Incorrect"
+        }
+      },
+      "integration": {
+        "pci_mean": 0.1029,
+        "pci_std": 0.2724,
+        "branching_sigma_mean": 1.0021,
+        "criticality_kappa_mean": 0.969,
+        "criticality_stability_mean": 0.8191,
+        "participation_ratio_mean": 9.9342,
+        "inter_layer_cka_mean": 0.8369,
+        "stepwise_cosine_coherence_mean": 0.912,
+        "late_attention_entropy_bits_mean": 1.5237
+      }
+    },
+    "2_deep_coma_type_a": {
+      "description": "Deep Coma (Type A, alpha=0.05 on L12-L23)",
+      "functional": {
+        "nll_mean": 23.5295,
+        "nll_std": 1.1805,
+        "top1_mean": 0.0,
+        "top5_mean": 0.0,
+        "gen_bigram_rep_mean": 0.9286,
+        "gen_ttr_mean": 0.0667,
+        "samples": {
+          "neuro_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "neuro_2": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "physics_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "physics_2": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m"
+        }
+      },
+      "integration": {
+        "pci_mean": 0.6067,
+        "pci_std": 0.3526,
+        "branching_sigma_mean": 1.1634,
+        "criticality_kappa_mean": 0.8544,
+        "criticality_stability_mean": 0.0207,
+        "participation_ratio_mean": 2.2822,
+        "inter_layer_cka_mean": 0.4037,
+        "stepwise_cosine_coherence_mean": 0.0547,
+        "late_attention_entropy_bits_mean": 2.5248
+      }
+    },
+    "3_autonomous_homeostatic_full": {
+      "description": "Autonomous Homeostatic Recovery (Zero Prior Calibration)",
+      "functional": {
+        "nll_mean": 6.176,
+        "nll_std": 1.9316,
+        "top1_mean": 0.1689,
+        "top5_mean": 0.2861,
+        "gen_bigram_rep_mean": 0.3393,
+        "gen_ttr_mean": 0.4833,
+        "samples": {
+          "neuro_1": " \\nin \\nan \\ne[Z.   1",
+          "neuro_2": " eluates 1.  1.  1.  ",
+          "physics_1": ".   1. chaos unpredict⁎⁎⁎.  2",
+          "physics_2": " scramboards spir.§nal disorder.∮nal disorder is spir.§nal disorder"
+        }
+      },
+      "integration": {
+        "pci_mean": 0.2085,
+        "pci_std": 0.3611,
+        "branching_sigma_mean": 1.0926,
+        "criticality_kappa_mean": 0.9136,
+        "criticality_stability_mean": 0.4182,
+        "participation_ratio_mean": 18.2416,
+        "inter_layer_cka_mean": 0.7926,
+        "stepwise_cosine_coherence_mean": 0.8336,
+        "late_attention_entropy_bits_mean": 1.7561
+      }
+    },
+    "4_covert_integration_cmd": {
+      "description": "Covert Integration / Readout Bottleneck (L12-L21 Rescued, L22-L23 Damped)",
+      "functional": {
+        "nll_mean": 16.3983,
+        "nll_std": 1.3082,
+        "top1_mean": 0.0,
+        "top5_mean": 0.0,
+        "gen_bigram_rep_mean": 0.7143,
+        "gen_ttr_mean": 0.1834,
+        "samples": {
+          "neuro_1": "\\职\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
+          "neuro_2": "\\战\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
+          "physics_1": "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
+          "physics_2": "\\ eec\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"
+        }
+      },
+      "integration": {
+        "pci_mean": 0.1972,
+        "pci_std": 0.3424,
+        "branching_sigma_mean": 1.1505,
+        "criticality_kappa_mean": 0.8571,
+        "criticality_stability_mean": 0.253,
+        "participation_ratio_mean": 18.5934,
+        "inter_layer_cka_mean": 0.7625,
+        "stepwise_cosine_coherence_mean": 0.8142,
+        "late_attention_entropy_bits_mean": 1.7561
+      }
+    },
+    "5_unit_rmsnorm_flat": {
+      "description": "Flat Unit-RMSNorm Compensation (Forced RMS=10 on L12-L23)",
+      "functional": {
+        "nll_mean": 7.6469,
+        "nll_std": 2.0149,
+        "top1_mean": 0.1096,
+        "top5_mean": 0.2007,
+        "gen_bigram_rep_mean": 0.1429,
+        "gen_ttr_mean": 0.8167,
+        "samples": {
+          "neuro_1": " its own造血机能（…)。（注://================================================================================�,/********************************************************************************🏼(ConfigurationManager",
+          "neuro_2": "',...\n//================================================================================ipoportunary的な CommonModule学习频道全��大红绛的",
+          "physics_1": "能力和因而研究者们的眼科技手段手段手段革命性地割人心",
+          "physics_2": "?>>?(...)\n//================================================================================...(...)\n//================================================================================...(...)\n//================================================================================...(...)\n//================================================================================....\n\n//================================================================================"
+        }
+      },
+      "integration": {
+        "pci_mean": 0.0,
+        "pci_std": 0.0,
+        "branching_sigma_mean": 0.9899,
+        "criticality_kappa_mean": 0.9877,
+        "criticality_stability_mean": 0.9856,
+        "participation_ratio_mean": 13.5288,
+        "inter_layer_cka_mean": 0.9908,
+        "stepwise_cosine_coherence_mean": 0.9964,
+        "late_attention_entropy_bits_mean": 1.1555
+      }
+    },
+    "6_norm_preserving_scramble_type_c": {
+      "description": "Norm-Preserving Directional Scramble (Type C Delirium)",
+      "functional": {
+        "nll_mean": 16.9272,
+        "nll_std": 1.266,
+        "top1_mean": 0.0,
+        "top5_mean": 0.0,
+        "gen_bigram_rep_mean": 0.0179,
+        "gen_ttr_mean": 0.9333,
+        "samples": {
+          "neuro_1": "ewith恽薨 trebuie同心endenciesometown容上官;y:CGRectantityтрадиniejs---</",
+          "neuro_2": "🏼lcuestEEEsubtract appréparentIdificial ceiling annoncesificial ceiling楊 Heath ceiling",
+          "physics_1": " sost périAndGet)didorroigy↔旦eness annonces文化产业㎏ilmişore加盟",
+          "physics_2": "|--+zplätzeantity℅ WINAPI反弹Soupantityighbors courseId ceiling鲜明heedcakes"
+        }
+      },
+      "integration": {
+        "pci_mean": 0.3385,
+        "pci_std": 0.4371,
+        "branching_sigma_mean": 1.1101,
+        "criticality_kappa_mean": 0.8977,
+        "criticality_stability_mean": 0.698,
+        "participation_ratio_mean": 18.6996,
+        "inter_layer_cka_mean": 0.6166,
+        "stepwise_cosine_coherence_mean": 0.0485,
+        "late_attention_entropy_bits_mean": 2.3215
+      }
+    }
+  },
+  "part2_cross_architecture_integration_rebound": {
+    "EleutherAI/pythia-70m": {
+      "intact": {
+        "functional": {
+          "nll_mean": 3.5259,
+          "nll_std": 1.0739,
+          "top1_mean": 0.3742,
+          "top5_mean": 0.5325,
+          "gen_bigram_rep_mean": 0.0,
+          "gen_ttr_mean": 0.85,
+          "samples": {
+            "neuro_1": " the integration of information and information.\n\nThe brain is a complex system",
+            "neuro_2": " is characterized by the activation of the thalamocortical network.\n\n",
+            "physics_1": " efficiency.\n\nIn this paper, we present the results of the first",
+            "physics_2": " equals the total entropy of the system.\n\nThe second law of therm"
+          }
+        },
+        "integration": {
+          "pci_mean": 0.8689,
+          "pci_std": 0.045,
+          "branching_sigma_mean": 1.4658,
+          "criticality_kappa_mean": 0.6369,
+          "criticality_stability_mean": 0.3546,
+          "participation_ratio_mean": 1.9936,
+          "inter_layer_cka_mean": 0.9902,
+          "stepwise_cosine_coherence_mean": 0.4471,
+          "late_attention_entropy_bits_mean": 0.6904
+        }
+      },
+      "coma": {
+        "functional": {
+          "nll_mean": 8.2955,
+          "nll_std": 1.0272,
+          "top1_mean": 0.0104,
+          "top5_mean": 0.1848,
+          "gen_bigram_rep_mean": 0.6964,
+          "gen_ttr_mean": 0.2,
+          "samples": {
+            "neuro_1": " this.,,,,,,,,,,,,,",
+            "neuro_2": ",,,,,,,,,,,,,,,",
+            "physics_1": ".,,,,,,,,,,,,,,",
+            "physics_2": " now,, and,\n,\n\n.,,\n a,"
+          }
+        },
+        "integration": {
+          "pci_mean": 0.8827,
+          "pci_std": 0.0519,
+          "branching_sigma_mean": 0.9382,
+          "criticality_kappa_mean": 0.8601,
+          "criticality_stability_mean": 0.3211,
+          "participation_ratio_mean": 2.1047,
+          "inter_layer_cka_mean": 0.9728,
+          "stepwise_cosine_coherence_mean": -0.1486,
+          "late_attention_entropy_bits_mean": 0.799
+        }
+      },
+      "autonomous_recovery": {
+        "functional": {
+          "nll_mean": 3.5743,
+          "nll_std": 1.1248,
+          "top1_mean": 0.3725,
+          "top5_mean": 0.5316,
+          "gen_bigram_rep_mean": 0.0893,
+          "gen_ttr_mean": 0.8,
+          "samples": {
+            "neuro_1": " integration.ogenous neural networks are used to study the brain's neural networks and",
+            "neuro_2": " is characterized by the activation of the cortical regions and the activation of the cortical",
+            "physics_1": " efficiency. Studios, in the early days of the 1970s, were the",
+            "physics_2": " exists in the system.ogenous and exogenous substances are not considered as the main"
+          }
+        },
+        "integration": {
+          "pci_mean": 0.87,
+          "pci_std": 0.048,
+          "branching_sigma_mean": 1.3399,
+          "criticality_kappa_mean": 0.7166,
+          "criticality_stability_mean": 0.4301,
+          "participation_ratio_mean": 1.8705,
+          "inter_layer_cka_mean": 0.9964,
+          "stepwise_cosine_coherence_mean": 0.5461,
+          "late_attention_entropy_bits_mean": 0.6939
+        }
+      }
+    },
+    "EleutherAI/pythia-160m": {
+      "intact": {
+        "functional": {
+          "nll_mean": 3.1225,
+          "nll_std": 1.2105,
+          "top1_mean": 0.4459,
+          "top5_mean": 0.6356,
+          "gen_bigram_rep_mean": 0.1071,
+          "gen_ttr_mean": 0.7667,
+          "samples": {
+            "neuro_1": " processing. The brain is a complex system that is composed of a large number",
+            "neuro_2": " is associated with a loss of cortical connectivity. The loss of cortical connectivity is",
+            "physics_1": " efficiency. The problem of finding the optimal solution to the problem of finding the",
+            "physics_2": " increases with the number of particles. The entropy of a system is the sum"
+          }
+        },
+        "integration": {
+          "pci_mean": 0.0,
+          "pci_std": 0.0,
+          "branching_sigma_mean": 1.6207,
+          "criticality_kappa_mean": 0.5394,
+          "criticality_stability_mean": 0.0001,
+          "participation_ratio_mean": 2.0162,
+          "inter_layer_cka_mean": 0.9885,
+          "stepwise_cosine_coherence_mean": 0.7051,
+          "late_attention_entropy_bits_mean": 0.5543
+        }
+      },
+      "coma": {
+        "functional": {
+          "nll_mean": 10.0263,
+          "nll_std": 1.0732,
+          "top1_mean": 0.0156,
+          "top5_mean": 0.0753,
+          "gen_bigram_rep_mean": 0.0893,
+          "gen_ttr_mean": 0.5,
+          "samples": {
+            "neuro_1": ". have. and., and.\n the.., clinic,",
+            "neuro_2": ",\n should,\n.\n\n\n (\n[ of..",
+            "physics_1": ". i\n\n of.\n about.,,--,,",
+            "physics_2": ". should,\n of (,--\n\" of and.-"
+          }
+        },
+        "integration": {
+          "pci_mean": 0.0,
+          "pci_std": 0.0,
+          "branching_sigma_mean": 2.5748,
+          "criticality_kappa_mean": 0.216,
+          "criticality_stability_mean": 0.0,
+          "participation_ratio_mean": 2.7218,
+          "inter_layer_cka_mean": 0.2958,
+          "stepwise_cosine_coherence_mean": -0.2516,
+          "late_attention_entropy_bits_mean": 0.8484
+        }
+      },
+      "autonomous_recovery": {
+        "functional": {
+          "nll_mean": 3.3532,
+          "nll_std": 1.2739,
+          "top1_mean": 0.3782,
+          "top5_mean": 0.592,
+          "gen_bigram_rep_mean": 0.0,
+          "gen_ttr_mean": 0.8,
+          "samples": {
+            "neuro_1": " the ability to process and integrate information. nucleotide sequences are the data that are",
+            "neuro_2": " is the result of the theamnestic-sensory-motor-",
+            "physics_1": " efficiency. nucleotide-binding, and in the case of the G-quad",
+            "physics_2": " is the same as the entropy of the system itself. nucleotide.\n\n"
+          }
+        },
+        "integration": {
+          "pci_mean": 0.0,
+          "pci_std": 0.0,
+          "branching_sigma_mean": 1.183,
+          "criticality_kappa_mean": 0.8338,
+          "criticality_stability_mean": 0.5351,
+          "participation_ratio_mean": 1.1557,
+          "inter_layer_cka_mean": 0.999,
+          "stepwise_cosine_coherence_mean": 0.6592,
+          "late_attention_entropy_bits_mean": 0.5564
+        }
+      }
+    },
+    "gpt2": {
+      "intact": {
+        "functional": {
+          "nll_mean": 3.2275,
+          "nll_std": 1.1949,
+          "top1_mean": 0.356,
+          "top5_mean": 0.648,
+          "gen_bigram_rep_mean": 0.0357,
+          "gen_ttr_mean": 0.8334,
+          "samples": {
+            "neuro_1": " processing. The brain is a complex system that is capable of processing complex information",
+            "neuro_2": " is characterized by a loss of the functional connectivity of the thalamocort",
+            "physics_1": " power. But in real life, the dynamical system is a very small",
+            "physics_2": " increases with the entropy of the system. The entropy of a system is the"
+          }
+        },
+        "integration": {
+          "pci_mean": 0.0,
+          "pci_std": 0.0,
+          "branching_sigma_mean": 0.8604,
+          "criticality_kappa_mean": 0.8702,
+          "criticality_stability_mean": 0.9251,
+          "participation_ratio_mean": 2.5352,
+          "inter_layer_cka_mean": 0.8649,
+          "stepwise_cosine_coherence_mean": 0.9267,
+          "late_attention_entropy_bits_mean": 1.3636
+        }
+      },
+      "coma": {
+        "functional": {
+          "nll_mean": 15.9044,
+          "nll_std": 2.6126,
+          "top1_mean": 0.0354,
+          "top5_mean": 0.072,
+          "gen_bigram_rep_mean": 0.8929,
+          "gen_ttr_mean": 0.0833,
+          "samples": {
+            "neuro_1": "---------------",
+            "neuro_2": "gogogogogo\"\"\"\"\"\"\"\"\"\"",
+            "physics_1": "---------------",
+            "physics_2": "---------------"
+          }
+        },
+        "integration": {
+          "pci_mean": 0.7687,
+          "pci_std": 0.2913,
+          "branching_sigma_mean": 1.2984,
+          "criticality_kappa_mean": 0.7501,
+          "criticality_stability_mean": 0.0803,
+          "participation_ratio_mean": 3.2817,
+          "inter_layer_cka_mean": 0.4378,
+          "stepwise_cosine_coherence_mean": 0.292,
+          "late_attention_entropy_bits_mean": 1.9099
+        }
+      },
+      "autonomous_recovery": {
+        "functional": {
+          "nll_mean": 3.3532,
+          "nll_std": 1.2467,
+          "top1_mean": 0.3247,
+          "top5_mean": 0.5975,
+          "gen_bigram_rep_mean": 0.0714,
+          "gen_ttr_mean": 0.8,
+          "samples": {
+            "neuro_1": " information processing. The information processing process is thought to be the basis of the",
+            "neuro_2": " is accompanied by a loss of the thalamic-parietal-par",
+            "physics_1": " power. The more they are in equilibrium, the more they can be used",
+            "physics_2": " increases with the entropy of the system. The entropy of a system is the"
+          }
+        },
+        "integration": {
+          "pci_mean": 0.0,
+          "pci_std": 0.0,
+          "branching_sigma_mean": 0.9288,
+          "criticality_kappa_mean": 0.923,
+          "criticality_stability_mean": 0.9372,
+          "participation_ratio_mean": 9.1227,
+          "inter_layer_cka_mean": 0.888,
+          "stepwise_cosine_coherence_mean": 0.8968,
+          "late_attention_entropy_bits_mean": 1.3714
+        }
+      }
+    }
+  },
+  "part3_dissociation_analysis": {},
+  "duration_seconds": 341.99
+}

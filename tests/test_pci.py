@@ -38,5 +38,17 @@ class TestCasaliPCI(unittest.TestCase):
         self.assertLessEqual(pci, 1.0)
 
 
+class TestLempelZivFast(unittest.TestCase):
+    def test_fast_matches_reference_on_random_and_structured_strings(self):
+        import numpy as np
+        from src.metrics.pci import lempel_ziv_76, lempel_ziv_76_fast
+        rng = np.random.default_rng(0)
+        cases = ["0", "1", "01", "0001101001000101", "0" * 50, "01" * 40, "1" * 7 + "0"]
+        cases += ["".join(rng.integers(0, 2, n).astype(str)) for n in (10, 57, 300, 1000)]
+        cases += ["".join((rng.random(800) < p).astype(int).astype(str)) for p in (0.05, 0.3)]
+        for s in cases:
+            self.assertEqual(lempel_ziv_76_fast(s), lempel_ziv_76(s), msg=s[:30])
+
+
 if __name__ == "__main__":
     unittest.main()

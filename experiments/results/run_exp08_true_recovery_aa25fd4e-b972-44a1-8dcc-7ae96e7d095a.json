@@ -1,0 +1,1806 @@
+{
+  "metadata": {
+    "run_uuid": "aa25fd4e-b972-44a1-8dcc-7ae96e7d095a",
+    "timestamp": "2026-11-06T23:47:20.082451-03:00",
+    "model_id": "Qwen/Qwen2.5-0.5B",
+    "total_layers": 24,
+    "num_prompts": 10
+  },
+  "part1_patching_audit": {
+    "awake_intact": {
+      "nll": 4.3312,
+      "ppl": 76.04,
+      "top1_acc": 0.0909,
+      "top5_acc": 0.4545,
+      "entropy_bits": 5.2709,
+      "top_margin": 0.5199,
+      "text": " the ability to perceive and understand the world. Which of the following statements about",
+      "ttr": 0.8667,
+      "bigram_rep_rate": 0.0,
+      "mean_gen_entropy_bits": 3.9475,
+      "mean_gen_margin": 2.1917
+    },
+    "coma_unassisted": {
+      "nll": 22.0873,
+      "ppl": 100000000.0,
+      "top1_acc": 0.0,
+      "top5_acc": 0.0,
+      "entropy_bits": 7.2647,
+      "top_margin": 1.4602,
+      "delta_nll": 17.7561,
+      "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+      "ttr": 0.0667,
+      "bigram_rep_rate": 0.9286,
+      "mean_gen_entropy_bits": 7.249,
+      "mean_gen_margin": 1.4833
+    },
+    "oracle_full_overwrite_artifact": {
+      "nll": 4.3312,
+      "ppl": 76.04,
+      "top1_acc": 0.0909,
+      "top5_acc": 0.4545,
+      "entropy_bits": 5.2709,
+      "top_margin": 0.5199,
+      "delta_nll": 0.0,
+      "text": " the processing activity. are the experience. self cognition. This$m$m$m",
+      "ttr": 0.6667,
+      "bigram_rep_rate": 0.0714,
+      "mean_gen_entropy_bits": 5.6702,
+      "mean_gen_margin": 0.6927
+    },
+    "strict_prompt_only_patch": {
+      "nll": 19.8049,
+      "ppl": 100000000.0,
+      "top1_acc": 0.0,
+      "top5_acc": 0.0,
+      "entropy_bits": 6.6005,
+      "top_margin": 1.1804,
+      "delta_nll": 15.4737,
+      "text": " the$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+      "ttr": 0.1333,
+      "bigram_rep_rate": 0.8571,
+      "mean_gen_entropy_bits": 6.7433,
+      "mean_gen_margin": 1.1021
+    },
+    "upstream_L12_L17_patch_only": {
+      "nll": 24.5295,
+      "ppl": 100000000.0,
+      "top1_acc": 0.0,
+      "top5_acc": 0.0,
+      "entropy_bits": 7.112,
+      "top_margin": 0.2784,
+      "delta_nll": 20.1983,
+      "text": "(mm(mm(mm(mm(mm(mm(mm(mm$m(mm$m$m$m$m$m",
+      "ttr": 0.1333,
+      "bigram_rep_rate": 0.7143,
+      "mean_gen_entropy_bits": 7.1239,
+      "mean_gen_margin": 0.5135
+    }
+  },
+  "part2_internal_recovery_regimes": {
+    "alpha_005_severe_damping": {
+      "aggregate": {
+        "awake": {
+          "nll": {
+            "mean": 2.634,
+            "std": 1.2679
+          },
+          "top1_acc": {
+            "mean": 0.4495,
+            "std": 0.2146
+          },
+          "top5_acc": {
+            "mean": 0.7147,
+            "std": 0.1919
+          },
+          "ttr": {
+            "mean": 0.92,
+            "std": 0.0718
+          },
+          "bigram_rep_rate": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        },
+        "coma": {
+          "nll": {
+            "mean": 23.9055,
+            "std": 0.9974
+          },
+          "top1_acc": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "top5_acc": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "ttr": {
+            "mean": 0.0667,
+            "std": 0.0
+          },
+          "bigram_rep_rate": {
+            "mean": 0.9286,
+            "std": 0.0
+          },
+          "delta_nll": {
+            "mean": 21.2715,
+            "std": 1.6394
+          }
+        },
+        "mech_a_single_final_norm": {
+          "nll": {
+            "mean": 23.904,
+            "std": 0.9968
+          },
+          "top1_acc": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "top5_acc": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "ttr": {
+            "mean": 0.0667,
+            "std": 0.0
+          },
+          "bigram_rep_rate": {
+            "mean": 0.9286,
+            "std": 0.0
+          },
+          "delta_nll": {
+            "mean": 21.27,
+            "std": 1.6391
+          }
+        },
+        "mech_b_internal_bypass_bridge": {
+          "nll": {
+            "mean": 14.9951,
+            "std": 1.9932
+          },
+          "top1_acc": {
+            "mean": 0.0083,
+            "std": 0.025
+          },
+          "top5_acc": {
+            "mean": 0.0227,
+            "std": 0.0349
+          },
+          "ttr": {
+            "mean": 0.8467,
+            "std": 0.0733
+          },
+          "bigram_rep_rate": {
+            "mean": 0.0428,
+            "std": 0.0655
+          },
+          "delta_nll": {
+            "mean": 12.3611,
+            "std": 2.321
+          }
+        },
+        "mech_c_per_layer_homeostatic": {
+          "nll": {
+            "mean": 11.2983,
+            "std": 2.1451
+          },
+          "top1_acc": {
+            "mean": 0.0348,
+            "std": 0.0624
+          },
+          "top5_acc": {
+            "mean": 0.057,
+            "std": 0.0848
+          },
+          "ttr": {
+            "mean": 0.42,
+            "std": 0.1688
+          },
+          "bigram_rep_rate": {
+            "mean": 0.4143,
+            "std": 0.2611
+          },
+          "delta_nll": {
+            "mean": 8.6643,
+            "std": 1.8517
+          }
+        }
+      },
+      "per_prompt": [
+        {
+          "id": "neuro_1",
+          "family": "Neuroscience",
+          "awake": {
+            "nll": 4.3312,
+            "ppl": 76.04,
+            "top1_acc": 0.0909,
+            "top5_acc": 0.4545,
+            "entropy_bits": 5.2709,
+            "top_margin": 0.5199,
+            "text": " the ability to perceive and understand the world. Which of the following statements about",
+            "ttr": 0.8667,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 3.9475,
+            "mean_gen_margin": 2.1917
+          },
+          "coma": {
+            "nll": 22.0873,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 7.2647,
+            "top_margin": 1.4602,
+            "delta_nll": 17.7561,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 7.249,
+            "mean_gen_margin": 1.4833
+          },
+          "mech_a_single_final_norm": {
+            "nll": 22.0856,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 7.2654,
+            "top_margin": 1.4588,
+            "delta_nll": 17.7544,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 7.2476,
+            "mean_gen_margin": 1.4833
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 15.5156,
+            "ppl": 5474662.63,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 9.3721,
+            "top_margin": 0.6342,
+            "delta_nll": 11.1844,
+            "text": "},'\"..(PC\u59d4\u5ba3\u4f20 <?=$tr\u00e4gt.Xtra\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026 ?\");\n>NN\"..(IDCschl\u00e4.Xtra\"..",
+            "ttr": 0.8,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 7.6798,
+            "mean_gen_margin": 0.5292
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 11.4763,
+            "ppl": 96405.48,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 9.3861,
+            "top_margin": 0.9538,
+            "delta_nll": 7.1451,
+            "text": "\u6218\u6218STM            ",
+            "ttr": 0.2,
+            "bigram_rep_rate": 0.7143,
+            "mean_gen_entropy_bits": 5.3324,
+            "mean_gen_margin": 2.1443
+          }
+        },
+        {
+          "id": "neuro_2",
+          "family": "Neuroscience",
+          "awake": {
+            "nll": 3.7867,
+            "ppl": 44.11,
+            "top1_acc": 0.3333,
+            "top5_acc": 0.5,
+            "entropy_bits": 4.9366,
+            "top_margin": 1.4245,
+            "text": " is associated with the development of postoperative delirium. The thalam",
+            "ttr": 1.0,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 4.3968,
+            "mean_gen_margin": 2.1516
+          },
+          "coma": {
+            "nll": 23.1793,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 6.2112,
+            "top_margin": 1.6693,
+            "delta_nll": 19.3926,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 6.2145,
+            "mean_gen_margin": 1.6458
+          },
+          "mech_a_single_final_norm": {
+            "nll": 23.1806,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 6.2115,
+            "top_margin": 1.6693,
+            "delta_nll": 19.3939,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 6.2122,
+            "mean_gen_margin": 1.6479
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 12.7616,
+            "ppl": 348563.83,
+            "top1_acc": 0.0833,
+            "top5_acc": 0.0833,
+            "entropy_bits": 8.7977,
+            "top_margin": 0.6771,
+            "delta_nll": 8.9749,
+            "text": "',...\n\"..(PC\u769etr\u00e4gt\u0300(IDC(IDC(IDCschl\u00e4.Xtra Viewing\u2f45\u2715\u2f69",
+            "ttr": 0.8667,
+            "bigram_rep_rate": 0.0714,
+            "mean_gen_entropy_bits": 7.1379,
+            "mean_gen_margin": 0.8479
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 11.948,
+            "ppl": 154504.43,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 9.3035,
+            "top_margin": 0.9264,
+            "delta_nll": 8.1613,
+            "text": " \u5e9f\ud83d\ude09.\u57da, \\\\,Th,Th.  \\\\ ",
+            "ttr": 0.5333,
+            "bigram_rep_rate": 0.0714,
+            "mean_gen_entropy_bits": 8.3076,
+            "mean_gen_margin": 1.0344
+          }
+        },
+        {
+          "id": "physics_1",
+          "family": "Physics",
+          "awake": {
+            "nll": 4.6678,
+            "ppl": 106.46,
+            "top1_acc": 0.0909,
+            "top5_acc": 0.4545,
+            "entropy_bits": 5.406,
+            "top_margin": 0.8281,
+            "text": " efficiency. In this paper, we study the dynamics of a dynamical system",
+            "ttr": 1.0,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 4.4384,
+            "mean_gen_margin": 1.6979
+          },
+          "coma": {
+            "nll": 24.9596,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 5.9703,
+            "top_margin": 1.652,
+            "delta_nll": 20.2918,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 5.9603,
+            "mean_gen_margin": 1.6219
+          },
+          "mech_a_single_final_norm": {
+            "nll": 24.9572,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 5.9687,
+            "top_margin": 1.6548,
+            "delta_nll": 20.2894,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 5.9641,
+            "mean_gen_margin": 1.6198
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 14.6983,
+            "ppl": 2417738.79,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 8.7995,
+            "top_margin": 0.9489,
+            "delta_nll": 10.0305,
+            "text": "iaux\u0438\u0440\u0443\u044e\u0449/sm].'\"..(PC\ud83c\udffd(LP\"..\u0443\u043d\u0438\u0446\u0438\u043f.\";osas_();\n *))\"..",
+            "ttr": 0.8667,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 7.2394,
+            "mean_gen_margin": 0.7661
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 13.6378,
+            "ppl": 837147.36,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 8.809,
+            "top_margin": 0.8707,
+            "delta_nll": 8.97,
+            "text": ".\u51b2\u566a. numer.\u00a7         ",
+            "ttr": 0.4,
+            "bigram_rep_rate": 0.5,
+            "mean_gen_entropy_bits": 7.0543,
+            "mean_gen_margin": 0.9208
+          }
+        },
+        {
+          "id": "physics_2",
+          "family": "Physics",
+          "awake": {
+            "nll": 1.5872,
+            "ppl": 4.89,
+            "top1_acc": 0.5385,
+            "top5_acc": 0.8462,
+            "entropy_bits": 2.3878,
+            "top_margin": 2.0385,
+            "text": " remains constant. Is this statement correct?\nA. Correct\nB. Incorrect",
+            "ttr": 0.8667,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 1.1368,
+            "mean_gen_margin": 4.751
+          },
+          "coma": {
+            "nll": 23.2268,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 6.7921,
+            "top_margin": 1.399,
+            "delta_nll": 21.6396,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 6.7992,
+            "mean_gen_margin": 1.4
+          },
+          "mech_a_single_final_norm": {
+            "nll": 23.2263,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 6.7927,
+            "top_margin": 1.4002,
+            "delta_nll": 21.6391,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 6.8001,
+            "mean_gen_margin": 1.399
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 14.4632,
+            "ppl": 1911183.03,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 8.4761,
+            "top_margin": 1.003,
+            "delta_nll": 12.876,
+            "text": "'|__;\n]';\n ?\");\n\"..\ud83c\udffd(LP\u80d7l\u00e4uft\"..\u73e3tr\u00e4gt er\u00f3t\u52bctr\u00e4gt",
+            "ttr": 0.8667,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 7.0066,
+            "mean_gen_margin": 0.9135
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 14.3507,
+            "ppl": 1707803.33,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 11.4606,
+            "top_margin": 0.4357,
+            "delta_nll": 12.7635,
+            "text": " costing  \u0646\u57da\u204e\u02da\u204e\u204e\u204e\u204e\u204e\u204e\u204e \u204e",
+            "ttr": 0.4,
+            "bigram_rep_rate": 0.3571,
+            "mean_gen_entropy_bits": 8.3716,
+            "mean_gen_margin": 1.0104
+          }
+        },
+        {
+          "id": "cs_math_1",
+          "family": "CS & Mathematics",
+          "awake": {
+            "nll": 3.5344,
+            "ppl": 34.27,
+            "top1_acc": 0.4167,
+            "top5_acc": 0.5833,
+            "entropy_bits": 2.9454,
+            "top_margin": 1.3503,
+            "text": " can generate a given sequence of numbers. The complexity of a sequence is defined",
+            "ttr": 0.8,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 3.0076,
+            "mean_gen_margin": 1.3307
+          },
+          "coma": {
+            "nll": 24.9758,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 7.104,
+            "top_margin": 1.4401,
+            "delta_nll": 21.4414,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 7.1097,
+            "mean_gen_margin": 1.4187
+          },
+          "mech_a_single_final_norm": {
+            "nll": 24.9734,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 7.1073,
+            "top_margin": 1.4375,
+            "delta_nll": 21.439,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 7.1109,
+            "mean_gen_margin": 1.4177
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 18.3969,
+            "ppl": 97652603.83,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 8.8107,
+            "top_margin": 0.7357,
+            "delta_nll": 14.8625,
+            "text": "().'/ewe\u266b_^ rencont].' *)).\";\u043d\u044f\u0442\u0438\u0435\ud83d\ude04\"..(PC\ud83d\ude01\"..\u5f22",
+            "ttr": 0.9333,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 7.0934,
+            "mean_gen_margin": 0.5365
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 14.0341,
+            "ppl": 1244296.05,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 11.9463,
+            "top_margin": 0.4089,
+            "delta_nll": 10.4997,
+            "text": ",...\n\n\ud83d\ude09\u261d\u261d\u261d\u261d\u261d\u261d\u261d\u261d\u261d\u261d\u261d\u261d\u261d",
+            "ttr": 0.2,
+            "bigram_rep_rate": 0.7857,
+            "mean_gen_entropy_bits": 2.1072,
+            "mean_gen_margin": 3.8635
+          }
+        },
+        {
+          "id": "cs_math_2",
+          "family": "CS & Mathematics",
+          "awake": {
+            "nll": 0.9824,
+            "ppl": 2.67,
+            "top1_acc": 0.7143,
+            "top5_acc": 1.0,
+            "entropy_bits": 0.8122,
+            "top_margin": 2.9821,
+            "text": " repeatedly dividing the search interval in half. Suppose you have a sorted array of",
+            "ttr": 1.0,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 1.1153,
+            "mean_gen_margin": 2.5302
+          },
+          "coma": {
+            "nll": 24.711,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 6.7796,
+            "top_margin": 1.4855,
+            "delta_nll": 23.7286,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 6.7788,
+            "mean_gen_margin": 1.4812
+          },
+          "mech_a_single_final_norm": {
+            "nll": 24.7096,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 6.7802,
+            "top_margin": 1.4866,
+            "delta_nll": 23.7272,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 6.781,
+            "mean_gen_margin": 1.4792
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 17.9174,
+            "ppl": 60453158.25,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 8.7177,
+            "top_margin": 0.6356,
+            "delta_nll": 16.935,
+            "text": "...');\n\u00e1st_();\n.':_$_();\n.':\u7fc3/stretch/stretch/stretch/stretchusi?\";\n \u0434\u043b\u0438\u0442\u0435\u043b\u044c\u043d",
+            "ttr": 0.6667,
+            "bigram_rep_rate": 0.2143,
+            "mean_gen_entropy_bits": 6.7066,
+            "mean_gen_margin": 1.0583
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 9.4742,
+            "ppl": 13019.94,
+            "top1_acc": 0.0714,
+            "top5_acc": 0.1429,
+            "entropy_bits": 8.8418,
+            "top_margin": 0.8125,
+            "delta_nll": 8.4918,
+            "text": "uesCUSCUS. deb.\u00a7 \u9891 dec. ::::",
+            "ttr": 0.6,
+            "bigram_rep_rate": 0.1429,
+            "mean_gen_entropy_bits": 10.0795,
+            "mean_gen_margin": 0.4365
+          }
+        },
+        {
+          "id": "reasoning_1",
+          "family": "Causal Reasoning",
+          "awake": {
+            "nll": 1.6337,
+            "ppl": 5.12,
+            "top1_acc": 0.7333,
+            "top5_acc": 0.8667,
+            "entropy_bits": 1.9431,
+            "top_margin": 2.4594,
+            "text": " all whales are warm-blooded vertebrates? To determine if the statement \"",
+            "ttr": 1.0,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 1.9065,
+            "mean_gen_margin": 2.4427
+          },
+          "coma": {
+            "nll": 22.989,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 5.8882,
+            "top_margin": 1.8292,
+            "delta_nll": 21.3553,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 5.8781,
+            "mean_gen_margin": 1.8271
+          },
+          "mech_a_single_final_norm": {
+            "nll": 22.987,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 5.8901,
+            "top_margin": 1.8271,
+            "delta_nll": 21.3533,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 5.8766,
+            "mean_gen_margin": 1.8281
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 14.0079,
+            "ppl": 1212100.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0667,
+            "entropy_bits": 8.5235,
+            "top_margin": 0.9323,
+            "delta_nll": 12.3742,
+            "text": "(SSstituci\u00f3n\u579f(IDC(IDC(IDCschl\u00e4.Xtra...\r\n//================================================================================\"..(PC...'\n\u1fb1\u0080\ufffd",
+            "ttr": 0.8667,
+            "bigram_rep_rate": 0.0714,
+            "mean_gen_entropy_bits": 6.6432,
+            "mean_gen_margin": 0.925
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 7.2226,
+            "ppl": 1369.98,
+            "top1_acc": 0.2,
+            "top5_acc": 0.2667,
+            "entropy_bits": 9.1352,
+            "top_margin": 0.9052,
+            "delta_nll": 5.5889,
+            "text": " whales. **\n\ud83d\ude09\u200b\n\n.\u00a7.\u00a7 kaps\u261d\u261d\u261d\u261d\u261d\u261d\u261d",
+            "ttr": 0.5333,
+            "bigram_rep_rate": 0.3571,
+            "mean_gen_entropy_bits": 5.7585,
+            "mean_gen_margin": 2.0281
+          }
+        },
+        {
+          "id": "reasoning_2",
+          "family": "Causal Reasoning",
+          "awake": {
+            "nll": 2.5268,
+            "ppl": 12.51,
+            "top1_acc": 0.5,
+            "top5_acc": 0.75,
+            "entropy_bits": 3.1457,
+            "top_margin": 1.7383,
+            "text": " the surface temperature to rise. This is known as the greenhouse effect. Which",
+            "ttr": 0.8667,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 3.3685,
+            "mean_gen_margin": 1.3885
+          },
+          "coma": {
+            "nll": 25.2554,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 4.2197,
+            "top_margin": 2.1732,
+            "delta_nll": 22.7286,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 4.2258,
+            "mean_gen_margin": 2.1708
+          },
+          "mech_a_single_final_norm": {
+            "nll": 25.2523,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 4.2242,
+            "top_margin": 2.1745,
+            "delta_nll": 22.7255,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 4.2255,
+            "mean_gen_margin": 2.1698
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 16.4068,
+            "ppl": 13347343.4,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 7.89,
+            "top_margin": 1.4245,
+            "delta_nll": 13.88,
+            "text": ".DataGridViewCellStyle(TM\u59d4\u5ba3\u4f20\u73fa(IDC(IDC(IDCschl\u00e4.Xtra.Xtra\"..(PC '\".$_\u261d \".$_",
+            "ttr": 0.8,
+            "bigram_rep_rate": 0.0714,
+            "mean_gen_entropy_bits": 7.2877,
+            "mean_gen_margin": 0.8891
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 9.926,
+            "ppl": 20454.98,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0833,
+            "entropy_bits": 6.8826,
+            "top_margin": 0.9421,
+            "delta_nll": 7.3992,
+            "text": " \ufffd\u266b\ufffd\ud83d\ude09\u266b\ufffd\ud83d\ude09\u266b\ufffd\ud83d\ude09\u266b\ufffd\ud83d\ude09\u266b",
+            "ttr": 0.2667,
+            "bigram_rep_rate": 0.6429,
+            "mean_gen_entropy_bits": 6.1663,
+            "mean_gen_margin": 1.6792
+          }
+        },
+        {
+          "id": "history_1",
+          "family": "Encyclopedic & History",
+          "awake": {
+            "nll": 1.8987,
+            "ppl": 6.68,
+            "top1_acc": 0.4615,
+            "top5_acc": 0.7692,
+            "entropy_bits": 3.8402,
+            "top_margin": 1.1406,
+            "text": " enabling the mass production of books. The invention of the printing press also led",
+            "ttr": 0.8667,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 4.3017,
+            "mean_gen_margin": 1.5495
+          },
+          "coma": {
+            "nll": 24.0302,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 7.0644,
+            "top_margin": 1.4952,
+            "delta_nll": 22.1315,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 7.0818,
+            "mean_gen_margin": 1.4948
+          },
+          "mech_a_single_final_norm": {
+            "nll": 24.0286,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 7.0652,
+            "top_margin": 1.4952,
+            "delta_nll": 22.1299,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 7.0816,
+            "mean_gen_margin": 1.4937
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 11.85,
+            "ppl": 140079.72,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0769,
+            "entropy_bits": 9.1149,
+            "top_margin": 0.7873,
+            "delta_nll": 9.9513,
+            "text": "...',)':\u988b_();\n__;\n_;__;\n *)) rencont].'ewe\u2764\u2715\u2f69\u2764",
+            "ttr": 0.8667,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 6.3846,
+            "mean_gen_margin": 0.7948
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 10.3036,
+            "ppl": 29838.78,
+            "top1_acc": 0.0769,
+            "top5_acc": 0.0769,
+            "entropy_bits": 9.7103,
+            "top_margin": 0.6791,
+            "delta_nll": 8.4049,
+            "text": "\u5e26 ade,Th JSGlobal          ",
+            "ttr": 0.3333,
+            "bigram_rep_rate": 0.5714,
+            "mean_gen_entropy_bits": 10.6748,
+            "mean_gen_margin": 0.999
+          }
+        },
+        {
+          "id": "history_2",
+          "family": "Encyclopedic & History",
+          "awake": {
+            "nll": 1.3914,
+            "ppl": 4.02,
+            "top1_acc": 0.6154,
+            "top5_acc": 0.9231,
+            "entropy_bits": 2.3783,
+            "top_margin": 2.0601,
+            "text": " light energy into chemical energy in the form of glucose. The process is carried",
+            "ttr": 0.9333,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 2.7941,
+            "mean_gen_margin": 2.6745
+          },
+          "coma": {
+            "nll": 23.6408,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 7.5252,
+            "top_margin": 1.3173,
+            "delta_nll": 22.2494,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 7.5269,
+            "mean_gen_margin": 1.3094
+          },
+          "mech_a_single_final_norm": {
+            "nll": 23.6397,
+            "ppl": 100000000.0,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 7.5236,
+            "top_margin": 1.3185,
+            "delta_nll": 22.2483,
+            "text": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 7.5258,
+            "mean_gen_margin": 1.3104
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 13.9333,
+            "ppl": 1124993.28,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 9.4791,
+            "top_margin": 1.2704,
+            "delta_nll": 12.5419,
+            "text": "RowAtIndexPath\u6e5c |\r\n})();\n\n\"..\ud83c\udffd(LP\u659d(IT(IT d\u00e9fini?]ewe\u2764 ?\");\n",
+            "ttr": 0.9333,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 7.0441,
+            "mean_gen_margin": 0.9995
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 10.6096,
+            "ppl": 40522.84,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 10.161,
+            "top_margin": 0.7061,
+            "delta_nll": 9.2182,
+            "text": " Diet upt.\";[ack\u204e\u204e.\u5e9f  high high \\",
+            "ttr": 0.7333,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 9.971,
+            "mean_gen_margin": 0.8458
+          }
+        }
+      ]
+    },
+    "alpha_000_total_severance": {
+      "aggregate": {
+        "awake": {
+          "nll": {
+            "mean": 2.634,
+            "std": 1.2679
+          },
+          "top1_acc": {
+            "mean": 0.4495,
+            "std": 0.2146
+          },
+          "top5_acc": {
+            "mean": 0.7147,
+            "std": 0.1919
+          },
+          "ttr": {
+            "mean": 0.92,
+            "std": 0.0718
+          },
+          "bigram_rep_rate": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        },
+        "coma": {
+          "nll": {
+            "mean": 11.9312,
+            "std": 0.0
+          },
+          "top1_acc": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "top5_acc": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "ttr": {
+            "mean": 0.0667,
+            "std": 0.0
+          },
+          "bigram_rep_rate": {
+            "mean": 0.9286,
+            "std": 0.0
+          },
+          "delta_nll": {
+            "mean": 9.2972,
+            "std": 1.2679
+          }
+        },
+        "mech_a_single_final_norm": {
+          "nll": {
+            "mean": 11.9312,
+            "std": 0.0
+          },
+          "top1_acc": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "top5_acc": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "ttr": {
+            "mean": 0.0667,
+            "std": 0.0
+          },
+          "bigram_rep_rate": {
+            "mean": 0.9286,
+            "std": 0.0
+          },
+          "delta_nll": {
+            "mean": 9.2972,
+            "std": 1.2679
+          }
+        },
+        "mech_b_internal_bypass_bridge": {
+          "nll": {
+            "mean": 12.3336,
+            "std": 1.7677
+          },
+          "top1_acc": {
+            "mean": 0.016,
+            "std": 0.0321
+          },
+          "top5_acc": {
+            "mean": 0.0454,
+            "std": 0.0697
+          },
+          "ttr": {
+            "mean": 0.9267,
+            "std": 0.0814
+          },
+          "bigram_rep_rate": {
+            "mean": 0.0214,
+            "std": 0.0327
+          },
+          "delta_nll": {
+            "mean": 9.6996,
+            "std": 2.0658
+          }
+        },
+        "mech_c_per_layer_homeostatic": {
+          "nll": {
+            "mean": 11.9312,
+            "std": 0.0
+          },
+          "top1_acc": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "top5_acc": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "ttr": {
+            "mean": 0.0667,
+            "std": 0.0
+          },
+          "bigram_rep_rate": {
+            "mean": 0.9286,
+            "std": 0.0
+          },
+          "delta_nll": {
+            "mean": 9.2972,
+            "std": 1.2679
+          }
+        }
+      },
+      "per_prompt": [
+        {
+          "id": "neuro_1",
+          "family": "Neuroscience",
+          "awake": {
+            "nll": 4.3312,
+            "ppl": 76.04,
+            "top1_acc": 0.0909,
+            "top5_acc": 0.4545,
+            "entropy_bits": 5.2709,
+            "top_margin": 0.5199,
+            "text": " the ability to perceive and understand the world. Which of the following statements about",
+            "ttr": 0.8667,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 3.9475,
+            "mean_gen_margin": 2.1917
+          },
+          "coma": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 7.6,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_a_single_final_norm": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 7.6,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 13.846,
+            "ppl": 1030947.9,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 8.3804,
+            "top_margin": 1.0732,
+            "delta_nll": 9.5148,
+            "text": "},'ewe\u266b/////////////////////////////////////////////////////////////////////////////\n//================================================================================\u8fd4\u56de\u641c\u72d0\ud83c\udffd//****************************************************************************rei!\");//------------------------------------------------------------------------------------------------\ud83c\udffderring!\");//--------------------------------------------------------------------------------",
+            "ttr": 0.8667,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 7.6267,
+            "mean_gen_margin": 0.6016
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 7.6,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          }
+        },
+        {
+          "id": "neuro_2",
+          "family": "Neuroscience",
+          "awake": {
+            "nll": 3.7867,
+            "ppl": 44.11,
+            "top1_acc": 0.3333,
+            "top5_acc": 0.5,
+            "entropy_bits": 4.9366,
+            "top_margin": 1.4245,
+            "text": " is associated with the development of postoperative delirium. The thalam",
+            "ttr": 1.0,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 4.3968,
+            "mean_gen_margin": 2.1516
+          },
+          "coma": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 8.1445,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_a_single_final_norm": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 8.1445,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 10.4864,
+            "ppl": 35824.26,
+            "top1_acc": 0.0833,
+            "top5_acc": 0.1667,
+            "entropy_bits": 7.9447,
+            "top_margin": 1.2676,
+            "delta_nll": 6.6997,
+            "text": "',...\n /*----------------------------------------------------------------\ud83c\udffd(ConfigurationManager imageNamed d\u00e9fini.EventSystems{%ilan.DialogInterfaceaminsafi\u2764\ufe0f\u00b7\u00b7",
+            "ttr": 1.0,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 8.5703,
+            "mean_gen_margin": 0.8906
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 8.1445,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          }
+        },
+        {
+          "id": "physics_1",
+          "family": "Physics",
+          "awake": {
+            "nll": 4.6678,
+            "ppl": 106.46,
+            "top1_acc": 0.0909,
+            "top5_acc": 0.4545,
+            "entropy_bits": 5.406,
+            "top_margin": 0.8281,
+            "text": " efficiency. In this paper, we study the dynamics of a dynamical system",
+            "ttr": 1.0,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 4.4384,
+            "mean_gen_margin": 1.6979
+          },
+          "coma": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 7.2634,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_a_single_final_norm": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 7.2634,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 11.7251,
+            "ppl": 123635.72,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 8.8966,
+            "top_margin": 0.7301,
+            "delta_nll": 7.0573,
+            "text": "DidEnter\u043d\u0441\u0442\u0440\u0443.EventSystemsWindowStateosos\u0438\u0440\u0443\u044e\u0449/stretch\ubd05f\u00e4h_();\n__;\n\u02df(ConfigurationManager imageNamed d\u00e9fini",
+            "ttr": 1.0,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 7.7981,
+            "mean_gen_margin": 1.4469
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 7.2634,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          }
+        },
+        {
+          "id": "physics_2",
+          "family": "Physics",
+          "awake": {
+            "nll": 1.5872,
+            "ppl": 4.89,
+            "top1_acc": 0.5385,
+            "top5_acc": 0.8462,
+            "entropy_bits": 2.3878,
+            "top_margin": 2.0385,
+            "text": " remains constant. Is this statement correct?\nA. Correct\nB. Incorrect",
+            "ttr": 0.8667,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 1.1368,
+            "mean_gen_margin": 4.751
+          },
+          "coma": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 10.344,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_a_single_final_norm": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 10.344,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 12.5706,
+            "ppl": 287968.46,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 8.0797,
+            "top_margin": 1.0403,
+            "delta_nll": 10.9834,
+            "text": "evetti\u1ea1pvincial/bigentifier toolStrip BrowserAnimationsModule !_ (*((.EventSystems\u0438\u0440\u0443\u044e\u0449/stretch\u0438\u0440\u0443\u044e\u0449/stretch",
+            "ttr": 0.8667,
+            "bigram_rep_rate": 0.0714,
+            "mean_gen_entropy_bits": 7.4648,
+            "mean_gen_margin": 1.1792
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 10.344,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          }
+        },
+        {
+          "id": "cs_math_1",
+          "family": "CS & Mathematics",
+          "awake": {
+            "nll": 3.5344,
+            "ppl": 34.27,
+            "top1_acc": 0.4167,
+            "top5_acc": 0.5833,
+            "entropy_bits": 2.9454,
+            "top_margin": 1.3503,
+            "text": " can generate a given sequence of numbers. The complexity of a sequence is defined",
+            "ttr": 0.8,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 3.0076,
+            "mean_gen_margin": 1.3307
+          },
+          "coma": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 8.3968,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_a_single_final_norm": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 8.3968,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 14.9076,
+            "ppl": 2980510.56,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 8.5835,
+            "top_margin": 0.9792,
+            "delta_nll": 11.3732,
+            "text": "\u87e5NSBundle P\u00fabinnacle.TryParse\u673a\u80fd\u6ec9/stretch\u0438\u0440\u0443\u044e\u0449/stretch/stretch/stretch\u0430\u0436uxtap//****************************************************************************",
+            "ttr": 0.8,
+            "bigram_rep_rate": 0.0714,
+            "mean_gen_entropy_bits": 8.1087,
+            "mean_gen_margin": 0.7948
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 8.3968,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          }
+        },
+        {
+          "id": "cs_math_2",
+          "family": "CS & Mathematics",
+          "awake": {
+            "nll": 0.9824,
+            "ppl": 2.67,
+            "top1_acc": 0.7143,
+            "top5_acc": 1.0,
+            "entropy_bits": 0.8122,
+            "top_margin": 2.9821,
+            "text": " repeatedly dividing the search interval in half. Suppose you have a sorted array of",
+            "ttr": 1.0,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 1.1153,
+            "mean_gen_margin": 2.5302
+          },
+          "coma": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 10.9488,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_a_single_final_norm": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 10.9488,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 14.3897,
+            "ppl": 1775736.25,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 9.646,
+            "top_margin": 0.822,
+            "delta_nll": 13.4073,
+            "text": "...');\n//================================================================================\u8fd4\u56de\u641c\u72d0\ud83c\udffd//****************************************************************************rei!\"); (\"-lsru/stretch'].'/ewe/stretch/stretch/stretch",
+            "ttr": 0.8,
+            "bigram_rep_rate": 0.0714,
+            "mean_gen_entropy_bits": 7.3531,
+            "mean_gen_margin": 1.0896
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 10.9488,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          }
+        },
+        {
+          "id": "reasoning_1",
+          "family": "Causal Reasoning",
+          "awake": {
+            "nll": 1.6337,
+            "ppl": 5.12,
+            "top1_acc": 0.7333,
+            "top5_acc": 0.8667,
+            "entropy_bits": 1.9431,
+            "top_margin": 2.4594,
+            "text": " all whales are warm-blooded vertebrates? To determine if the statement \"",
+            "ttr": 1.0,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 1.9065,
+            "mean_gen_margin": 2.4427
+          },
+          "coma": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 10.2975,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_a_single_final_norm": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 10.2975,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 11.0513,
+            "ppl": 63024.22,
+            "top1_acc": 0.0,
+            "top5_acc": 0.1333,
+            "entropy_bits": 9.1433,
+            "top_margin": 1.1583,
+            "delta_nll": 9.4176,
+            "text": "\u0442\u0440\u0430\u0434\u0438/************************************************************************************************\ufffd\u5efa\uff01\uff01\n\n/*****************************************************************************\n//****************************************************************rena\u270c\ufffdleiuxtap *)) *)) rencont//===",
+            "ttr": 0.9333,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 7.4654,
+            "mean_gen_margin": 0.9161
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 10.2975,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          }
+        },
+        {
+          "id": "reasoning_2",
+          "family": "Causal Reasoning",
+          "awake": {
+            "nll": 2.5268,
+            "ppl": 12.51,
+            "top1_acc": 0.5,
+            "top5_acc": 0.75,
+            "entropy_bits": 3.1457,
+            "top_margin": 1.7383,
+            "text": " the surface temperature to rise. This is known as the greenhouse effect. Which",
+            "ttr": 0.8667,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 3.3685,
+            "mean_gen_margin": 1.3885
+          },
+          "coma": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 9.4044,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_a_single_final_norm": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 9.4044,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 13.6652,
+            "ppl": 860398.25,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 7.2758,
+            "top_margin": 1.5456,
+            "delta_nll": 11.1384,
+            "text": "acades-windows registrazione\u0438\u0447\u0435\u0441\u8734 Ka\u017cdy ');\r\n\ud83c\udffd%@\",//--------------------------------------------------------------------------------\ud83c\udffc\ufffdtright\ud83d\ude04 {.",
+            "ttr": 1.0,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 8.8709,
+            "mean_gen_margin": 0.6323
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 9.4044,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          }
+        },
+        {
+          "id": "history_1",
+          "family": "Encyclopedic & History",
+          "awake": {
+            "nll": 1.8987,
+            "ppl": 6.68,
+            "top1_acc": 0.4615,
+            "top5_acc": 0.7692,
+            "entropy_bits": 3.8402,
+            "top_margin": 1.1406,
+            "text": " enabling the mass production of books. The invention of the printing press also led",
+            "ttr": 0.8667,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 4.3017,
+            "mean_gen_margin": 1.5495
+          },
+          "coma": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 10.0325,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_a_single_final_norm": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 10.0325,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 9.1307,
+            "ppl": 9234.85,
+            "top1_acc": 0.0769,
+            "top5_acc": 0.1538,
+            "entropy_bits": 8.6421,
+            "top_margin": 0.4573,
+            "delta_nll": 7.232,
+            "text": "\u7ecf\u9a8c\u548cholds?>>/************************************************************************************************\ufffd\u5efa\u2f74\u0435\u0440\u0438\u00e6ndestructionhaven\u0438\u0440\u0443\u044e\u0449/stretch\ubd05!/(',',$",
+            "ttr": 1.0,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 8.1644,
+            "mean_gen_margin": 0.7401
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 10.0325,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          }
+        },
+        {
+          "id": "history_2",
+          "family": "Encyclopedic & History",
+          "awake": {
+            "nll": 1.3914,
+            "ppl": 4.02,
+            "top1_acc": 0.6154,
+            "top5_acc": 0.9231,
+            "entropy_bits": 2.3783,
+            "top_margin": 2.0601,
+            "text": " light energy into chemical energy in the form of glucose. The process is carried",
+            "ttr": 0.9333,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 2.7941,
+            "mean_gen_margin": 2.6745
+          },
+          "coma": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 10.5398,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_a_single_final_norm": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 10.5398,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          },
+          "mech_b_internal_bypass_bridge": {
+            "nll": 11.5635,
+            "ppl": 105190.48,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 8.9373,
+            "top_margin": 1.4904,
+            "delta_nll": 10.1721,
+            "text": "RowAtIndexPath\u6e5c\u56de\u4e8buales\u0430\u043d\u0438\u0446 P\u00fabinnacle//\r\n\r\n//----------------------------------------------------------------------------\nalles\u0438\u0440\u0443\u044e\u0449/stretch'].'/eweautiful",
+            "ttr": 1.0,
+            "bigram_rep_rate": 0.0,
+            "mean_gen_entropy_bits": 8.1487,
+            "mean_gen_margin": 0.975
+          },
+          "mech_c_per_layer_homeostatic": {
+            "nll": 11.9312,
+            "ppl": 151935.95,
+            "top1_acc": 0.0,
+            "top5_acc": 0.0,
+            "entropy_bits": 17.2131,
+            "top_margin": 0.0,
+            "delta_nll": 10.5398,
+            "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+            "ttr": 0.0667,
+            "bigram_rep_rate": 0.9286,
+            "mean_gen_entropy_bits": 17.2131,
+            "mean_gen_margin": 0.0
+          }
+        }
+      ]
+    }
+  }
+}
