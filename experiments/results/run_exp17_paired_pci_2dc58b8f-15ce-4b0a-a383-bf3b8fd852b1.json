@@ -1,0 +1,4181 @@
+{
+  "experiment": "EXP-17 paired PCI reproduction of PR #1",
+  "run_uuid": "2dc58b8f-15ce-4b0a-a383-bf3b8fd852b1",
+  "started_at": "2026-11-25T18:51:17.906-03:00",
+  "script": "experiments/17_paired_pci_reproduction.py",
+  "config": {
+    "models": [
+      "gpt2",
+      "Qwen/Qwen2.5-0.5B"
+    ],
+    "prompts": [
+      "domain_a_consciousness",
+      "domain_b_neurobiology",
+      "domain_c_logic"
+    ],
+    "alphas": [
+      1.0,
+      0.85,
+      0.7,
+      0.55,
+      0.4,
+      0.3,
+      0.2,
+      0.1,
+      0.05,
+      0.0
+    ],
+    "seeds": [
+      42,
+      123,
+      999
+    ],
+    "pulse_layer": 3,
+    "amplitude_factor": 2.5,
+    "lesion": "residual damping, latter half of blocks",
+    "jitter_rel": 0.01,
+    "significance_percentile": 99.0
+  },
+  "environment": {
+    "python": "3.11.16",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.20.2",
+    "numpy": "2.4.6",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce GTX 1650",
+    "git": {
+      "head": "6dc0e2337e6c8a1528e1e6def117911594cf1807",
+      "dirty_worktree": true
+    }
+  },
+  "results": {
+    "gpt2": {
+      "model": {
+        "model_id": "gpt2",
+        "dtype": "torch.float32",
+        "device": "cuda",
+        "n_layers": 12,
+        "lesion_layers": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "summary": [
+        {
+          "alpha": 1.0,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.0,
+          "legacy_zero_nonzero_fraction": 0.0,
+          "legacy_pulse_pci_mean": 0.2655630657695211,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.3037423480542915,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.3037423480542915,
+          "paired_pulse_pci_state_threshold_mean": 0.3037423480542915,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.3037423480542915,
+          "nll_mean": 3.924825112024943,
+          "top1_mean": 0.29900839924812317
+        },
+        {
+          "alpha": 0.85,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.2323161144452492,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.33053052287369356,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.3241390721398647,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.3241390721398647,
+          "paired_pulse_pci_state_threshold_mean": 0.2593499646063305,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.2593499646063305,
+          "nll_mean": 4.137703100840251,
+          "top1_mean": 0.284515639146169
+        },
+        {
+          "alpha": 0.7,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.16768670677912625,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.2907940919373362,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.38066151335280907,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.38066151335280907,
+          "paired_pulse_pci_state_threshold_mean": 0.28291859168670236,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.28291859168670236,
+          "nll_mean": 5.032279094060262,
+          "top1_mean": 0.22654462854067484
+        },
+        {
+          "alpha": 0.55,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.16768670677912625,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.2907940919373362,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.4633569591752742,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.4633569591752742,
+          "paired_pulse_pci_state_threshold_mean": 0.3760962193912969,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.3760962193912969,
+          "nll_mean": 7.740451335906982,
+          "top1_mean": 0.13043478627999625
+        },
+        {
+          "alpha": 0.4,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.16768670677912625,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.2907940919373362,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.4675324718839431,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.4675324718839431,
+          "paired_pulse_pci_state_threshold_mean": 0.5680261799388142,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.5680261799388142,
+          "nll_mean": 13.16438897450765,
+          "top1_mean": 0.04958047345280647
+        },
+        {
+          "alpha": 0.3,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.16768670677912625,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.2907940919373362,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.4902374041856097,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.4902374041856097,
+          "paired_pulse_pci_state_threshold_mean": 0.5706694404730217,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.5746924095947089,
+          "nll_mean": 15.95015557607015,
+          "top1_mean": 0.028985507786273956
+        },
+        {
+          "alpha": 0.2,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.16768670677912625,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.2907940919373362,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.6371090196579335,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.6472978796081408,
+          "paired_pulse_pci_state_threshold_mean": 0.38868235221748465,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.38868235221748465,
+          "nll_mean": 17.22110652923584,
+          "top1_mean": 0.0
+        },
+        {
+          "alpha": 0.1,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.16768670677912625,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.2907940919373362,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.6242218239402644,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.6373065862393238,
+          "paired_pulse_pci_state_threshold_mean": 0.5282963145195666,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.5282963145195666,
+          "nll_mean": 19.141337712605793,
+          "top1_mean": 0.0
+        },
+        {
+          "alpha": 0.05,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.16768670677912625,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.2907940919373362,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.6242218239402644,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.6373065862393238,
+          "paired_pulse_pci_state_threshold_mean": 0.4400353031422338,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.4400353031422338,
+          "nll_mean": 18.233978907267254,
+          "top1_mean": 0.0
+        },
+        {
+          "alpha": 0.0,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.16768670677912625,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.2907940919373362,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.6455803357766964,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.6696564468812268,
+          "paired_pulse_pci_state_threshold_mean": 0.45491482788567894,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.45491482788567894,
+          "nll_mean": 8.746602058410645,
+          "top1_mean": 0.07856598123908043
+        }
+      ],
+      "cells": [
+        {
+          "alpha": 1.0,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 4.42465353012085,
+            "top1": 0.15789473056793213,
+            "top5": 0.42105263471603394,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.17629603572005947,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.30915198122526644,
+                0.30915198122526644
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.30915198122526644,
+                0.30915198122526644
+              ],
+              "paired_pulse_total_response": 9681.3984375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.3186502055491746,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_total_response": 14302.025390625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.17629603572005947,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_total_response": 8067.3037109375
+            }
+          ]
+        },
+        {
+          "alpha": 0.85,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 4.937342643737793,
+            "top1": 0.15789473056793213,
+            "top5": 0.31578946113586426,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1477.8079833984375,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.30915198122526644,
+                0.30915198122526644
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_total_response": 7143.89599609375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1477.8079833984375,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.3095657513800252,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_total_response": 10161.017578125
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1477.8079833984375,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_total_response": 6005.017578125
+            }
+          ]
+        },
+        {
+          "alpha": 0.7,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 6.146893501281738,
+            "top1": 0.15789473056793213,
+            "top5": 0.31578946113586426,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 2353.916748046875,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.30915198122526644,
+                0.30915198122526644
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_total_response": 5610.826171875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 2353.916748046875,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.3095657513800252,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_total_response": 7845.33056640625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 2353.916748046875,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.35433700127283185,
+                0.35433700127283185
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_total_response": 4726.7333984375
+            }
+          ]
+        },
+        {
+          "alpha": 0.55,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 8.879308700561523,
+            "top1": 0.0,
+            "top5": 0.2631579041481018,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 2820.63623046875,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.3986291264319358,
+                0.3986291264319358
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_total_response": 4680.58056640625
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 2820.63623046875,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.3095657513800252,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_total_response": 6625.67041015625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 2820.63623046875,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5462574952271565,
+                0.5462574952271565
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.35331654997173306,
+                0.35331654997173306
+              ],
+              "paired_pulse_total_response": 4098.31298828125
+            }
+          ]
+        },
+        {
+          "alpha": 0.4,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 14.035792350769043,
+            "top1": 0.10526315867900848,
+            "top5": 0.15789473056793213,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3033.194580078125,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5405227964207252,
+                0.5405227964207252
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5540811283725446,
+                0.5540811283725446
+              ],
+              "paired_pulse_total_response": 4353.4912109375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3033.194580078125,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.3095657513800252,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5962228984110486,
+                0.5962228984110486
+              ],
+              "paired_pulse_total_response": 5345.1796875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3033.194580078125,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.2914263314161768,
+                0.2914263314161768
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.8376738401923167,
+                0.8376738401923167
+              ],
+              "paired_pulse_total_response": 3818.89306640625
+            }
+          ]
+        },
+        {
+          "alpha": 0.3,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 17.004724502563477,
+            "top1": 0.0,
+            "top5": 0.21052631735801697,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3094.73779296875,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5679231234652947,
+                0.5679231234652947
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.6229196967509986,
+                0.6229196967509986
+              ],
+              "paired_pulse_total_response": 3875.41259765625
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3094.73779296875,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.3095657513800252,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_total_response": 4712.28173828125
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3094.73779296875,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.34506529781372647,
+                0.34506529781372647
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.34506529781372647,
+                0.34506529781372647
+              ],
+              "paired_pulse_total_response": 3475.78515625
+            }
+          ]
+        },
+        {
+          "alpha": 0.2,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 20.654319763183594,
+            "top1": 0.0,
+            "top5": 0.10526315867900848,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3088.5888671875,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.509800032854915,
+                0.509800032854915
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.45896885396539644,
+                0.45896885396539644
+              ],
+              "paired_pulse_total_response": 3322.294921875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3088.5888671875,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.3095657513800252,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5388708125159759,
+                0.5388708125159759
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.22021210430251614,
+                0.22021210430251614
+              ],
+              "paired_pulse_total_response": 3833.1162109375
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3088.5888671875,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5145660386679476,
+                0.5145660386679476
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.3913914556257117,
+                0.3913914556257117
+              ],
+              "paired_pulse_total_response": 3121.80810546875
+            }
+          ]
+        },
+        {
+          "alpha": 0.1,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 20.610000610351562,
+            "top1": 0.0,
+            "top5": 0.10526315867900848,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3121.55322265625,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.6049176100782404,
+                0.6049176100782404
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5205803564043078,
+                0.5205803564043078
+              ],
+              "paired_pulse_total_response": 2787.476318359375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3121.55322265625,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.3095657513800252,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.39284292172705393,
+                0.39284292172705393
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5364013580020646,
+                0.5364013580020646
+              ],
+              "paired_pulse_total_response": 3128.849609375
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3121.55322265625,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.39284292172705393,
+                0.39284292172705393
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5534692947033156,
+                0.5534692947033156
+              ],
+              "paired_pulse_total_response": 2671.10302734375
+            }
+          ]
+        },
+        {
+          "alpha": 0.05,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 22.463878631591797,
+            "top1": 0.0,
+            "top5": 0.05263157933950424,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3179.070556640625,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.6049176100782404,
+                0.6049176100782404
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.39284292172705393,
+                0.39284292172705393
+              ],
+              "paired_pulse_total_response": 2618.3408203125
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3179.070556640625,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.3095657513800252,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.39284292172705393,
+                0.39284292172705393
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.39284292172705393,
+                0.39284292172705393
+              ],
+              "paired_pulse_total_response": 2920.93798828125
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3179.070556640625,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.39284292172705393,
+                0.39284292172705393
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.39284292172705393,
+                0.39284292172705393
+              ],
+              "paired_pulse_total_response": 2497.764892578125
+            }
+          ]
+        },
+        {
+          "alpha": 0.0,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 9.311653137207031,
+            "top1": 0.10526315867900848,
+            "top5": 0.21052631735801697,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3131.80908203125,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.6270150897023231,
+                0.6270150897023231
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.40475319874027055,
+                0.40475319874027055
+              ],
+              "paired_pulse_total_response": 2403.614501953125
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3131.80908203125,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.3095657513800252,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.40475319874027055,
+                0.40475319874027055
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.40475319874027055,
+                0.40475319874027055
+              ],
+              "paired_pulse_total_response": 2713.617919921875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3131.80908203125,
+              "legacy_zero_pci": 0.179623604171992,
+              "legacy_pulse_pci": 0.27115127438213144,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.40475319874027055,
+                0.40475319874027055
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.40475319874027055,
+                0.40475319874027055
+              ],
+              "paired_pulse_total_response": 2327.94921875
+            }
+          ]
+        },
+        {
+          "alpha": 1.0,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 3.9785196781158447,
+            "top1": 0.30434784293174744,
+            "top5": 0.52173912525177,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.1886911948947408,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.4326498326546872,
+                0.4326498326546872
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4326498326546872,
+                0.4326498326546872
+              ],
+              "paired_pulse_total_response": 7818.28125
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.3597589294656539,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.1883762921275558,
+                0.1883762921275558
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.1883762921275558,
+                0.1883762921275558
+              ],
+              "paired_pulse_total_response": 14276.955078125
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.2266664019090674,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.42121652482752164,
+                0.42121652482752164
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.42121652482752164,
+                0.42121652482752164
+              ],
+              "paired_pulse_total_response": 8505.30859375
+            }
+          ]
+        },
+        {
+          "alpha": 0.85,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 4.142870903015137,
+            "top1": 0.30434784293174744,
+            "top5": 0.47826087474823,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1460.5142822265625,
+              "legacy_zero_pci": 0.20371094125055134,
+              "legacy_pulse_pci": 0.2674570172270471,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.45820930009085403,
+                0.45820930009085403
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.41942700323711957,
+                0.41942700323711957
+              ],
+              "paired_pulse_total_response": 5865.302734375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1460.5142822265625,
+              "legacy_zero_pci": 0.20371094125055134,
+              "legacy_pulse_pci": 0.4137378960431192,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.1883762921275558,
+                0.1883762921275558
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.1883762921275558,
+                0.1883762921275558
+              ],
+              "paired_pulse_total_response": 10684.0546875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1460.5142822265625,
+              "legacy_zero_pci": 0.20371094125055134,
+              "legacy_pulse_pci": 0.2674570172270471,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.521987928019745,
+                0.521987928019745
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.30190591183158527,
+                0.30190591183158527
+              ],
+              "paired_pulse_total_response": 6348.46728515625
+            }
+          ]
+        },
+        {
+          "alpha": 0.7,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 5.270035266876221,
+            "top1": 0.21739131212234497,
+            "top5": 0.43478262424468994,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 2326.19091796875,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.6506789401692211,
+                0.6506789401692211
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4947419477901298,
+                0.4947419477901298
+              ],
+              "paired_pulse_total_response": 4742.869140625
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 2326.19091796875,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.3763341489931758,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.1883762921275558,
+                0.1883762921275558
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.1883762921275558,
+                0.1883762921275558
+              ],
+              "paired_pulse_total_response": 8231.1640625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 2326.19091796875,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5482430700782689,
+                0.5482430700782689
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.30190591183158527,
+                0.30190591183158527
+              ],
+              "paired_pulse_total_response": 5118.43896484375
+            }
+          ]
+        },
+        {
+          "alpha": 0.55,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 8.090773582458496,
+            "top1": 0.17391304671764374,
+            "top5": 0.30434784293174744,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 2787.155029296875,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.7049021851833229,
+                0.7049021851833229
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.7049021851833229,
+                0.7049021851833229
+              ],
+              "paired_pulse_total_response": 4301.07421875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 2787.155029296875,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.3763341489931758,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.1883762921275558,
+                0.1883762921275558
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.1883762921275558,
+                0.1883762921275558
+              ],
+              "paired_pulse_total_response": 7038.48681640625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 2787.155029296875,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.6490240254017734,
+                0.6490240254017734
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.6211568437416857,
+                0.6211568437416857
+              ],
+              "paired_pulse_total_response": 4590.58203125
+            }
+          ]
+        },
+        {
+          "alpha": 0.4,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 11.74370288848877,
+            "top1": 0.043478261679410934,
+            "top5": 0.1304347813129425,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 2996.903076171875,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.6320861053369325,
+                0.6320861053369325
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.6118166322870284,
+                0.6118166322870284
+              ],
+              "paired_pulse_total_response": 3869.606689453125
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 2996.903076171875,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.3763341489931758,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.4617463787435213,
+                0.4617463787435213
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4015291753998039,
+                0.4015291753998039
+              ],
+              "paired_pulse_total_response": 5768.94287109375
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 2996.903076171875,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.6085628844439838,
+                0.6085628844439838
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.7272539568826399,
+                0.7272539568826399
+              ],
+              "paired_pulse_total_response": 4103.1376953125
+            }
+          ]
+        },
+        {
+          "alpha": 0.3,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 14.399786949157715,
+            "top1": 0.08695652335882187,
+            "top5": 0.1304347813129425,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3057.4892578125,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.641145651890341,
+                0.641145651890341
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.7864070097526519,
+                0.7864070097526519
+              ],
+              "paired_pulse_total_response": 3565.42724609375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3057.4892578125,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.3763341489931758,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.48644575008020907,
+                0.48644575008020907
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5367087783421975,
+                0.5367087783421975
+              ],
+              "paired_pulse_total_response": 4786.2685546875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3057.4892578125,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.6349179969427445,
+                0.6349179969427445
+              ],
+              "paired_pulse_pci_state_threshold": [
+                1.0,
+                1.036206722095184
+              ],
+              "paired_pulse_total_response": 3705.02197265625
+            }
+          ]
+        },
+        {
+          "alpha": 0.2,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 15.817426681518555,
+            "top1": 0.0,
+            "top5": 0.08695652335882187,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3051.22900390625,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                1.0,
+                1.0916997395518653
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5482430700782689,
+                0.5482430700782689
+              ],
+              "paired_pulse_total_response": 3016.21484375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3051.22900390625,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.3763341489931758,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.45626959746722495,
+                0.45626959746722495
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.1883762921275558,
+                0.1883762921275558
+              ],
+              "paired_pulse_total_response": 3911.59228515625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3051.22900390625,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.8940249622273853,
+                0.8940249622273853
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5093712064898966,
+                0.5093712064898966
+              ],
+              "paired_pulse_total_response": 3110.7880859375
+            }
+          ]
+        },
+        {
+          "alpha": 0.1,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 18.750898361206055,
+            "top1": 0.0,
+            "top5": 0.1304347813129425,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3085.45068359375,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                1.0,
+                1.1177628606915357
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4905851578848601,
+                0.4905851578848601
+              ],
+              "paired_pulse_total_response": 2486.96044921875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3085.45068359375,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.3763341489931758,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.34165634775522286,
+                0.34165634775522286
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5738472390339079,
+                0.5738472390339079
+              ],
+              "paired_pulse_total_response": 3236.361083984375
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3085.45068359375,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.8179689953995563,
+                0.8179689953995563
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.34165634775522286,
+                0.34165634775522286
+              ],
+              "paired_pulse_total_response": 2629.90966796875
+            }
+          ]
+        },
+        {
+          "alpha": 0.05,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 15.75360107421875,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3142.14892578125,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                1.0,
+                1.1177628606915357
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4905851578848601,
+                0.4905851578848601
+              ],
+              "paired_pulse_total_response": 2295.992431640625
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3142.14892578125,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.3763341489931758,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.34165634775522286,
+                0.34165634775522286
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.34165634775522286,
+                0.34165634775522286
+              ],
+              "paired_pulse_total_response": 2972.74853515625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3142.14892578125,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.8179689953995563,
+                0.8179689953995563
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.34165634775522286,
+                0.34165634775522286
+              ],
+              "paired_pulse_total_response": 2424.258056640625
+            }
+          ]
+        },
+        {
+          "alpha": 0.0,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 9.003534317016602,
+            "top1": 0.08695652335882187,
+            "top5": 0.21739131212234497,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3094.56884765625,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                1.0,
+                1.1993912215118325
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.503807815641479,
+                0.503807815641479
+              ],
+              "paired_pulse_total_response": 2090.76123046875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3094.56884765625,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.3763341489931758,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.3504179699177572,
+                0.3504179699177572
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.3504179699177572,
+                0.3504179699177572
+              ],
+              "paired_pulse_total_response": 2671.53515625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3094.56884765625,
+              "legacy_zero_pci": 0.1535304718785263,
+              "legacy_pulse_pci": 0.2314875572098467,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.8534181833792246,
+                0.8534181833792246
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.3504179699177572,
+                0.3504179699177572
+              ],
+              "paired_pulse_total_response": 2203.78173828125
+            }
+          ]
+        },
+        {
+          "alpha": 1.0,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 3.3713021278381348,
+            "top1": 0.43478262424468994,
+            "top5": 0.5652173757553101,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.1679847098617818,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.39332965862712876,
+                0.39332965862712876
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.39332965862712876,
+                0.39332965862712876
+              ],
+              "paired_pulse_total_response": 7786.93603515625
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.47990646896379224,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.2096216614132959,
+                0.2096216614132959
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.2096216614132959,
+                0.2096216614132959
+              ],
+              "paired_pulse_total_response": 13787.52734375
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.2958176098413599,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.3389109730081356,
+                0.3389109730081356
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.3389109730081356,
+                0.3389109730081356
+              ],
+              "paired_pulse_total_response": 8187.64013671875
+            }
+          ]
+        },
+        {
+          "alpha": 0.85,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 3.3328957557678223,
+            "top1": 0.3913043439388275,
+            "top5": 0.5652173757553101,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1463.29052734375,
+              "legacy_zero_pci": 0.31361379791320426,
+              "legacy_pulse_pci": 0.33730980352517764,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.4505693047688972,
+                0.4505693047688972
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.30220543514719683,
+                0.30220543514719683
+              ],
+              "paired_pulse_total_response": 5792.41015625
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1463.29052734375,
+              "legacy_zero_pci": 0.31361379791320426,
+              "legacy_pulse_pci": 0.4996348681713854,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.2096216614132959,
+                0.2096216614132959
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.2096216614132959,
+                0.2096216614132959
+              ],
+              "paired_pulse_total_response": 9970.333984375
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1463.29052734375,
+              "legacy_zero_pci": 0.31361379791320426,
+              "legacy_pulse_pci": 0.33730980352517764,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.3389109730081356,
+                0.3389109730081356
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.25197706479267273,
+                0.25197706479267273
+              ],
+              "paired_pulse_total_response": 6167.77294921875
+            }
+          ]
+        },
+        {
+          "alpha": 0.7,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 3.679908514022827,
+            "top1": 0.30434784293174744,
+            "top5": 0.5652173757553101,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 2330.614990234375,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5082996155561821,
+                0.5082996155561821
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.43900813431753316,
+                0.43900813431753316
+              ],
+              "paired_pulse_total_response": 4645.8427734375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 2330.614990234375,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.41625113101828715,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.2096216614132959,
+                0.2096216614132959
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.2096216614132959,
+                0.2096216614132959
+              ],
+              "paired_pulse_total_response": 7437.82421875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 2330.614990234375,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.43703295403014303,
+                0.43703295403014303
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.25197706479267273,
+                0.25197706479267273
+              ],
+              "paired_pulse_total_response": 4941.228515625
+            }
+          ]
+        },
+        {
+          "alpha": 0.55,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 6.251271724700928,
+            "top1": 0.21739131212234497,
+            "top5": 0.260869562625885,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 2792.445556640625,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5969789039077981,
+                0.5969789039077981
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.44109086621020205,
+                0.44109086621020205
+              ],
+              "paired_pulse_total_response": 4144.09375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 2792.445556640625,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.41625113101828715,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.2096216614132959,
+                0.2096216614132959
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.2096216614132959,
+                0.2096216614132959
+              ],
+              "paired_pulse_total_response": 6226.05078125
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 2792.445556640625,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.6562108385821139,
+                0.6562108385821139
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4259773672688446,
+                0.4259773672688446
+              ],
+              "paired_pulse_total_response": 4410.3310546875
+            }
+          ]
+        },
+        {
+          "alpha": 0.4,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 13.713671684265137,
+            "top1": 0.0,
+            "top5": 0.08695652335882187,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3002.436279296875,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5772095232766556,
+                0.5772095232766556
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.6156419827314159,
+                0.6156419827314159
+              ],
+              "paired_pulse_total_response": 3752.73779296875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3002.436279296875,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.41625113101828715,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.2096216614132959,
+                0.2096216614132959
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.2096216614132959,
+                0.2096216614132959
+              ],
+              "paired_pulse_total_response": 5157.072265625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3002.436279296875,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.6664044616016804,
+                0.6664044616016804
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5583943437592344,
+                0.5583943437592344
+              ],
+              "paired_pulse_total_response": 3928.116943359375
+            }
+          ]
+        },
+        {
+          "alpha": 0.3,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 16.445955276489258,
+            "top1": 0.0,
+            "top5": 0.043478261679410934,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3062.292724609375,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.6296831163018061,
+                0.6296831163018061
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.6451953286295199,
+                0.6451953286295199
+              ],
+              "paired_pulse_total_response": 3682.657470703125
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3062.292724609375,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.41625113101828715,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.25197706479267273,
+                0.25197706479267273
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.3389109730081356,
+                0.3389109730081356
+              ],
+              "paired_pulse_total_response": 4626.60986328125
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3062.292724609375,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.6347665320811766,
+                0.6347665320811766
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.64060577565745,
+                0.64060577565745
+              ],
+              "paired_pulse_total_response": 3716.35595703125
+            }
+          ]
+        },
+        {
+          "alpha": 0.2,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 15.191573143005371,
+            "top1": 0.0,
+            "top5": 0.08695652335882187,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3056.2080078125,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.7613562707769108,
+                0.7613562707769108
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5969789039077981,
+                0.5969789039077981
+              ],
+              "paired_pulse_total_response": 2993.592529296875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3056.2080078125,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.41625113101828715,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.42184982480278754,
+                0.42184982480278754
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.2096216614132959,
+                0.2096216614132959
+              ],
+              "paired_pulse_total_response": 3885.875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3056.2080078125,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.6372436376082546,
+                0.6372436376082546
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.37497762204692225,
+                0.37497762204692225
+              ],
+              "paired_pulse_total_response": 3124.78515625
+            }
+          ]
+        },
+        {
+          "alpha": 0.1,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 18.063114166259766,
+            "top1": 0.0,
+            "top5": 0.043478261679410934,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3092.408935546875,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.941224446064895,
+                0.941224446064895
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.8046343412102459,
+                0.8046343412102459
+              ],
+              "paired_pulse_total_response": 2389.50146484375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3092.408935546875,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.41625113101828715,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.3884659247224339,
+                0.3884659247224339
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.452971093256358,
+                0.452971093256358
+              ],
+              "paired_pulse_total_response": 3042.75048828125
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3092.408935546875,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.7380772479879225,
+                0.7380772479879225
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.48052164242581685,
+                0.48052164242581685
+              ],
+              "paired_pulse_total_response": 2509.757568359375
+            }
+          ]
+        },
+        {
+          "alpha": 0.05,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 16.48445701599121,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3147.447265625,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.941224446064895,
+                0.941224446064895
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.7389035425553865,
+                0.7389035425553865
+              ],
+              "paired_pulse_total_response": 2191.390380859375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3147.447265625,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.41625113101828715,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.3884659247224339,
+                0.3884659247224339
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.3884659247224339,
+                0.3884659247224339
+              ],
+              "paired_pulse_total_response": 2793.36181640625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3147.447265625,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.7380772479879225,
+                0.7380772479879225
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.48052164242581685,
+                0.48052164242581685
+              ],
+              "paired_pulse_total_response": 2320.107421875
+            }
+          ]
+        },
+        {
+          "alpha": 0.0,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 7.924618721008301,
+            "top1": 0.043478261679410934,
+            "top5": 0.21739131212234497,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 3100.330322265625,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                1.0,
+                1.0172937784289424
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.7786722464605533,
+                0.7786722464605533
+              ],
+              "paired_pulse_total_response": 2034.83740234375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 3100.330322265625,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.41625113101828715,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.40043470202151404,
+                0.40043470202151404
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.40043470202151404,
+                0.40043470202151404
+              ],
+              "paired_pulse_total_response": 2595.882568359375
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 3100.330322265625,
+              "legacy_zero_pci": 0.16990604428686046,
+              "legacy_pulse_pci": 0.2548590664302907,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.7694306794889068,
+                0.7694306794889068
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4962231507912378,
+                0.4962231507912378
+              ],
+              "paired_pulse_total_response": 2159.5361328125
+            }
+          ]
+        }
+      ]
+    },
+    "Qwen/Qwen2.5-0.5B": {
+      "model": {
+        "model_id": "Qwen/Qwen2.5-0.5B",
+        "dtype": "torch.float16",
+        "device": "cuda",
+        "n_layers": 24,
+        "lesion_layers": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      },
+      "summary": [
+        {
+          "alpha": 1.0,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.0,
+          "legacy_zero_nonzero_fraction": 0.0,
+          "legacy_pulse_pci_mean": 0.3510484449010445,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.32669843201874244,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.32669843201874244,
+          "paired_pulse_pci_state_threshold_mean": 0.32669843201874244,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.32669843201874244,
+          "nll_mean": 3.5785634517669678,
+          "top1_mean": 0.3218223452568054
+        },
+        {
+          "alpha": 0.85,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.39883555936814497,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.36885895373002175,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.29265305269645153,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.29265305269645153,
+          "paired_pulse_pci_state_threshold_mean": 0.29265305269645153,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.29265305269645153,
+          "nll_mean": 4.293984731038411,
+          "top1_mean": 0.26121628284454346
+        },
+        {
+          "alpha": 0.7,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.28440037160988835,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.3524230704257231,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.39143168563453284,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.39143168563453284,
+          "paired_pulse_pci_state_threshold_mean": 0.39143168563453284,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.39143168563453284,
+          "nll_mean": 9.169118245442709,
+          "top1_mean": 0.014492753893136978
+        },
+        {
+          "alpha": 0.55,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.28286645010394346,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.34315550754386,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.4558987168285028,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.4558987168285028,
+          "paired_pulse_pci_state_threshold_mean": 0.4558987168285028,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.4558987168285028,
+          "nll_mean": 15.210194905598959,
+          "top1_mean": 0.0
+        },
+        {
+          "alpha": 0.4,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.3102998809953564,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.3589137049766018,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.4984638008563895,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.4984638008563895,
+          "paired_pulse_pci_state_threshold_mean": 0.4984638008563895,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.4984638008563895,
+          "nll_mean": 17.373139063517254,
+          "top1_mean": 0.0
+        },
+        {
+          "alpha": 0.3,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.29222313746057693,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.3479377352238291,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.5138845310576899,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.5138845310576899,
+          "paired_pulse_pci_state_threshold_mean": 0.5138845310576899,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.5138845310576899,
+          "nll_mean": 23.58677101135254,
+          "top1_mean": 0.0
+        },
+        {
+          "alpha": 0.2,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.27583749056384493,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.34999972720935346,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.5138845310576899,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.5138845310576899,
+          "paired_pulse_pci_state_threshold_mean": 0.5138845310576899,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.5138845310576899,
+          "nll_mean": 22.491793950398762,
+          "top1_mean": 0.0
+        },
+        {
+          "alpha": 0.1,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.31424317638132154,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.34684647049359757,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.5433866303214991,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.5433866303214991,
+          "paired_pulse_pci_state_threshold_mean": 0.5433866303214991,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.5433866303214991,
+          "nll_mean": 20.0283203125,
+          "top1_mean": 0.0
+        },
+        {
+          "alpha": 0.05,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.30150198164482933,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.34815407306490936,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.558095843408815,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.558095843408815,
+          "paired_pulse_pci_state_threshold_mean": 0.558095843408815,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.558095843408815,
+          "nll_mean": 23.133951822916668,
+          "top1_mean": 0.0
+        },
+        {
+          "alpha": 0.0,
+          "n_measurements": 9,
+          "legacy_zero_pci_mean": 0.23395511805090752,
+          "legacy_zero_nonzero_fraction": 1.0,
+          "legacy_pulse_pci_mean": 0.3099581598768869,
+          "paired_zero_max_response": 0.0,
+          "paired_zero_pci_mean": 0.0,
+          "paired_pulse_pci_intact_threshold_mean": 0.558095843408815,
+          "paired_pulse_pci_intact_threshold_raw_mean": 0.558095843408815,
+          "paired_pulse_pci_state_threshold_mean": 0.558095843408815,
+          "paired_pulse_pci_state_threshold_raw_mean": 0.558095843408815,
+          "nll_mean": 11.931214332580566,
+          "top1_mean": 0.0
+        }
+      ],
+      "cells": [
+        {
+          "alpha": 1.0,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 3.92580246925354,
+            "top1": 0.21052631735801697,
+            "top5": 0.4736842215061188,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.37026194452388933,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.3580332765134754,
+                0.3580332765134754
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.3580332765134754,
+                0.3580332765134754
+              ],
+              "paired_pulse_total_response": 7576.67724609375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.29452083393697426,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.3580332765134754,
+                0.3580332765134754
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.3580332765134754,
+                0.3580332765134754
+              ],
+              "paired_pulse_total_response": 7830.7890625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.37026194452388933,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.3580332765134754,
+                0.3580332765134754
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.3580332765134754,
+                0.3580332765134754
+              ],
+              "paired_pulse_total_response": 7280.3671875
+            }
+          ]
+        },
+        {
+          "alpha": 0.85,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 4.4694108963012695,
+            "top1": 0.21052631735801697,
+            "top5": 0.42105263471603394,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1196.14453125,
+              "legacy_zero_pci": 0.3364084078136336,
+              "legacy_pulse_pci": 0.3620782217481762,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.2962095556191115,
+                0.2962095556191115
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.2962095556191115,
+                0.2962095556191115
+              ],
+              "paired_pulse_total_response": 5174.8544921875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1196.14453125,
+              "legacy_zero_pci": 0.3364084078136336,
+              "legacy_pulse_pci": 0.4013864769442468,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.2962095556191115,
+                0.2962095556191115
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.2962095556191115,
+                0.2962095556191115
+              ],
+              "paired_pulse_total_response": 5283.03515625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1196.14453125,
+              "legacy_zero_pci": 0.3364084078136336,
+              "legacy_pulse_pci": 0.3620782217481762,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.2962095556191115,
+                0.2962095556191115
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.2962095556191115,
+                0.2962095556191115
+              ],
+              "paired_pulse_total_response": 4981.455078125
+            }
+          ]
+        },
+        {
+          "alpha": 0.7,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 10.110530853271484,
+            "top1": 0.0,
+            "top5": 0.10526315867900848,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1552.307373046875,
+              "legacy_zero_pci": 0.24396058758487715,
+              "legacy_pulse_pci": 0.30935075449001,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.43224983370004605,
+                0.43224983370004605
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.43224983370004605,
+                0.43224983370004605
+              ],
+              "paired_pulse_total_response": 4327.5966796875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1552.307373046875,
+              "legacy_zero_pci": 0.24396058758487715,
+              "legacy_pulse_pci": 0.34097833468301025,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.34579986696003684,
+                0.34579986696003684
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.34579986696003684,
+                0.34579986696003684
+              ],
+              "paired_pulse_total_response": 4366.03515625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1552.307373046875,
+              "legacy_zero_pci": 0.24396058758487715,
+              "legacy_pulse_pci": 0.30935075449001,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.43224983370004605,
+                0.43224983370004605
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.43224983370004605,
+                0.43224983370004605
+              ],
+              "paired_pulse_total_response": 4164.99462890625
+            }
+          ]
+        },
+        {
+          "alpha": 0.55,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 13.47708797454834,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1637.33203125,
+              "legacy_zero_pci": 0.26461064698761183,
+              "legacy_pulse_pci": 0.30787388977723806,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.4494618028552629,
+                0.4494618028552629
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4494618028552629,
+                0.4494618028552629
+              ],
+              "paired_pulse_total_response": 4296.078125
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1637.33203125,
+              "legacy_zero_pci": 0.26461064698761183,
+              "legacy_pulse_pci": 0.3027071920500736,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.4228834218189291,
+                0.4228834218189291
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4228834218189291,
+                0.4228834218189291
+              ],
+              "paired_pulse_total_response": 4195.15234375
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1637.33203125,
+              "legacy_zero_pci": 0.26461064698761183,
+              "legacy_pulse_pci": 0.30787388977723806,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5286042772736613,
+                0.5286042772736613
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5286042772736613,
+                0.5286042772736613
+              ],
+              "paired_pulse_total_response": 4089.60302734375
+            }
+          ]
+        },
+        {
+          "alpha": 0.4,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 16.10715103149414,
+            "top1": 0.0,
+            "top5": 0.05263157933950424,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1640.5379638671875,
+              "legacy_zero_pci": 0.28569648954208665,
+              "legacy_pulse_pci": 0.29349160249556766,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.4804619566403438,
+                0.4804619566403438
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4804619566403438,
+                0.4804619566403438
+              ],
+              "paired_pulse_total_response": 3907.52880859375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1640.5379638671875,
+              "legacy_zero_pci": 0.28569648954208665,
+              "legacy_pulse_pci": 0.3539182557647651,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5618272535690786,
+                0.5618272535690786
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5618272535690786,
+                0.5618272535690786
+              ],
+              "paired_pulse_total_response": 4156.1279296875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1640.5379638671875,
+              "legacy_zero_pci": 0.28569648954208665,
+              "legacy_pulse_pci": 0.3539182557647651,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.4804619566403438,
+                0.4804619566403438
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4804619566403438,
+                0.4804619566403438
+              ],
+              "paired_pulse_total_response": 3858.5048828125
+            }
+          ]
+        },
+        {
+          "alpha": 0.3,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 24.5665225982666,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1642.90869140625,
+              "legacy_zero_pci": 0.3367175519528346,
+              "legacy_pulse_pci": 0.3539182557647651,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_total_response": 3626.271484375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1642.90869140625,
+              "legacy_zero_pci": 0.3367175519528346,
+              "legacy_pulse_pci": 0.38153908324423796,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_total_response": 3709.4140625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1642.90869140625,
+              "legacy_zero_pci": 0.3367175519528346,
+              "legacy_pulse_pci": 0.3539182557647651,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_total_response": 3526.79296875
+            }
+          ]
+        },
+        {
+          "alpha": 0.2,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 24.3663387298584,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1646.192626953125,
+              "legacy_zero_pci": 0.2875606112626385,
+              "legacy_pulse_pci": 0.33117904370937623,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_total_response": 3341.06494140625
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1646.192626953125,
+              "legacy_zero_pci": 0.2875606112626385,
+              "legacy_pulse_pci": 0.35937340050203226,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_total_response": 3277.6943359375
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1646.192626953125,
+              "legacy_zero_pci": 0.2875606112626385,
+              "legacy_pulse_pci": 0.33117904370937623,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_total_response": 3219.22021484375
+            }
+          ]
+        },
+        {
+          "alpha": 0.1,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 19.348848342895508,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1645.3973388671875,
+              "legacy_zero_pci": 0.28211506254189306,
+              "legacy_pulse_pci": 0.2949318798039709,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_total_response": 3150.998046875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1645.3973388671875,
+              "legacy_zero_pci": 0.28211506254189306,
+              "legacy_pulse_pci": 0.2949318798039709,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_total_response": 3161.99169921875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1645.3973388671875,
+              "legacy_zero_pci": 0.28211506254189306,
+              "legacy_pulse_pci": 0.2949318798039709,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5171345529015193,
+                0.5171345529015193
+              ],
+              "paired_pulse_total_response": 3075.876708984375
+            }
+          ]
+        },
+        {
+          "alpha": 0.05,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 22.56147003173828,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1645.6396484375,
+              "legacy_zero_pci": 0.18581256070479527,
+              "legacy_pulse_pci": 0.29640896813033657,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5612621921634667,
+                0.5612621921634667
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5612621921634667,
+                0.5612621921634667
+              ],
+              "paired_pulse_total_response": 3062.34130859375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1645.6396484375,
+              "legacy_zero_pci": 0.18581256070479527,
+              "legacy_pulse_pci": 0.2641424422460109,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5612621921634667,
+                0.5612621921634667
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5612621921634667,
+                0.5612621921634667
+              ],
+              "paired_pulse_total_response": 3077.8076171875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1645.6396484375,
+              "legacy_zero_pci": 0.18581256070479527,
+              "legacy_pulse_pci": 0.2667680713173029,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5612621921634667,
+                0.5612621921634667
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5612621921634667,
+                0.5612621921634667
+              ],
+              "paired_pulse_total_response": 2989.4541015625
+            }
+          ]
+        },
+        {
+          "alpha": 0.0,
+          "prompt_id": "domain_a_consciousness",
+          "language": {
+            "nll": 11.931214332580566,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 19
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1646.692626953125,
+              "legacy_zero_pci": 0.16191349372382638,
+              "legacy_pulse_pci": 0.24488549232933424,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5612621921634667,
+                0.5612621921634667
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5612621921634667,
+                0.5612621921634667
+              ],
+              "paired_pulse_total_response": 2999.37451171875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1646.692626953125,
+              "legacy_zero_pci": 0.16191349372382638,
+              "legacy_pulse_pci": 0.24488549232933424,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5612621921634667,
+                0.5612621921634667
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5612621921634667,
+                0.5612621921634667
+              ],
+              "paired_pulse_total_response": 3024.810546875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1646.692626953125,
+              "legacy_zero_pci": 0.16191349372382638,
+              "legacy_pulse_pci": 0.24488549232933424,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5612621921634667,
+                0.5612621921634667
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5612621921634667,
+                0.5612621921634667
+              ],
+              "paired_pulse_total_response": 2927.121337890625
+            }
+          ]
+        },
+        {
+          "alpha": 1.0,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 3.716472625732422,
+            "top1": 0.3636363744735718,
+            "top5": 0.5454545617103577,
+            "n_tokens": 22
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.47038763994759436,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.34726727158892023,
+                0.34726727158892023
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.34726727158892023,
+                0.34726727158892023
+              ],
+              "paired_pulse_total_response": 6507.7333984375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.37838137148990314,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.28762250855902244,
+                0.28762250855902244
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.28762250855902244,
+                0.28762250855902244
+              ],
+              "paired_pulse_total_response": 6534.51953125
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.29833054043091045,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.28762250855902244,
+                0.28762250855902244
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.28762250855902244,
+                0.28762250855902244
+              ],
+              "paired_pulse_total_response": 6113.037109375
+            }
+          ]
+        },
+        {
+          "alpha": 0.85,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 4.3256025314331055,
+            "top1": 0.1818181872367859,
+            "top5": 0.5,
+            "n_tokens": 22
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1251.8013916015625,
+              "legacy_zero_pci": 0.2835580464534632,
+              "legacy_pulse_pci": 0.31920804982578416,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.28762250855902244,
+                0.28762250855902244
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.28762250855902244,
+                0.28762250855902244
+              ],
+              "paired_pulse_total_response": 4528.201171875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1251.8013916015625,
+              "legacy_zero_pci": 0.2835580464534632,
+              "legacy_pulse_pci": 0.35419577628179383,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.28762250855902244,
+                0.28762250855902244
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.28762250855902244,
+                0.28762250855902244
+              ],
+              "paired_pulse_total_response": 4476.46875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1251.8013916015625,
+              "legacy_zero_pci": 0.2835580464534632,
+              "legacy_pulse_pci": 0.31920804982578416,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.28762250855902244,
+                0.28762250855902244
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.28762250855902244,
+                0.28762250855902244
+              ],
+              "paired_pulse_total_response": 4192.8046875
+            }
+          ]
+        },
+        {
+          "alpha": 0.7,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 9.187636375427246,
+            "top1": 0.0,
+            "top5": 0.13636364042758942,
+            "n_tokens": 22
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1623.4329833984375,
+              "legacy_zero_pci": 0.2850866804172883,
+              "legacy_pulse_pci": 0.3303958975049619,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.39152036836036036,
+                0.39152036836036036
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.39152036836036036,
+                0.39152036836036036
+              ],
+              "paired_pulse_total_response": 3838.2392578125
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1623.4329833984375,
+              "legacy_zero_pci": 0.2850866804172883,
+              "legacy_pulse_pci": 0.3303958975049619,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.39152036836036036,
+                0.39152036836036036
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.39152036836036036,
+                0.39152036836036036
+              ],
+              "paired_pulse_total_response": 3733.620361328125
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1623.4329833984375,
+              "legacy_zero_pci": 0.2850866804172883,
+              "legacy_pulse_pci": 0.36633156780158294,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.41465574767019225,
+                0.41465574767019225
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.41465574767019225,
+                0.41465574767019225
+              ],
+              "paired_pulse_total_response": 3552.630859375
+            }
+          ]
+        },
+        {
+          "alpha": 0.55,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 15.786389350891113,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 22
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1713.18896484375,
+              "legacy_zero_pci": 0.1709922270029929,
+              "legacy_pulse_pci": 0.23749841017194373,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.47244357166005985,
+                0.47244357166005985
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.47244357166005985,
+                0.47244357166005985
+              ],
+              "paired_pulse_total_response": 3880.3076171875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1713.18896484375,
+              "legacy_zero_pci": 0.1709922270029929,
+              "legacy_pulse_pci": 0.26236990254540665,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.44132645994772374,
+                0.44132645994772374
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.44132645994772374,
+                0.44132645994772374
+              ],
+              "paired_pulse_total_response": 3657.8212890625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1713.18896484375,
+              "legacy_zero_pci": 0.1709922270029929,
+              "legacy_pulse_pci": 0.23889367126270342,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.47244357166005985,
+                0.47244357166005985
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.47244357166005985,
+                0.47244357166005985
+              ],
+              "paired_pulse_total_response": 3595.196533203125
+            }
+          ]
+        },
+        {
+          "alpha": 0.4,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 22.470735549926758,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 22
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1715.977783203125,
+              "legacy_zero_pci": 0.2322066771227568,
+              "legacy_pulse_pci": 0.29859152474346556,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_total_response": 3525.313720703125
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1715.977783203125,
+              "legacy_zero_pci": 0.2322066771227568,
+              "legacy_pulse_pci": 0.2452724424651115,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_total_response": 3293.29345703125
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1715.977783203125,
+              "legacy_zero_pci": 0.2322066771227568,
+              "legacy_pulse_pci": 0.24413400722452264,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_total_response": 3325.78662109375
+            }
+          ]
+        },
+        {
+          "alpha": 0.3,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 18.766618728637695,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 22
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1718.4342041015625,
+              "legacy_zero_pci": 0.12695538410767054,
+              "legacy_pulse_pci": 0.19353843818827213,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_total_response": 3119.171875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1718.4342041015625,
+              "legacy_zero_pci": 0.12695538410767054,
+              "legacy_pulse_pci": 0.19353843818827213,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_total_response": 3041.905029296875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1718.4342041015625,
+              "legacy_zero_pci": 0.12695538410767054,
+              "legacy_pulse_pci": 0.19353843818827213,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_total_response": 2991.8603515625
+            }
+          ]
+        },
+        {
+          "alpha": 0.2,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 19.93309783935547,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 22
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1721.84130859375,
+              "legacy_zero_pci": 0.12695538410767054,
+              "legacy_pulse_pci": 0.19353843818827213,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_total_response": 2913.9541015625
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1721.84130859375,
+              "legacy_zero_pci": 0.12695538410767054,
+              "legacy_pulse_pci": 0.21773074296180614,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_total_response": 2798.384521484375
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1721.84130859375,
+              "legacy_zero_pci": 0.12695538410767054,
+              "legacy_pulse_pci": 0.2452724424651115,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5092675243413725,
+                0.5092675243413725
+              ],
+              "paired_pulse_total_response": 2715.24462890625
+            }
+          ]
+        },
+        {
+          "alpha": 0.1,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 19.73466682434082,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 22
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1721.007080078125,
+              "legacy_zero_pci": 0.24761799028084583,
+              "legacy_pulse_pci": 0.2637761533094625,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_total_response": 2638.981201171875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1721.007080078125,
+              "legacy_zero_pci": 0.24761799028084583,
+              "legacy_pulse_pci": 0.26152550536419394,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_total_response": 2610.013427734375
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1721.007080078125,
+              "legacy_zero_pci": 0.24761799028084583,
+              "legacy_pulse_pci": 0.23979650300860228,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_total_response": 2514.53857421875
+            }
+          ]
+        },
+        {
+          "alpha": 0.05,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 22.54054832458496,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 22
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1721.07861328125,
+              "legacy_zero_pci": 0.20004722930569344,
+              "legacy_pulse_pci": 0.28410776928806064,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_total_response": 2532.15869140625
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1721.07861328125,
+              "legacy_zero_pci": 0.20004722930569344,
+              "legacy_pulse_pci": 0.28530055130639337,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_total_response": 2518.366455078125
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1721.07861328125,
+              "legacy_zero_pci": 0.20004722930569344,
+              "legacy_pulse_pci": 0.2649344219478734,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_total_response": 2429.13671875
+            }
+          ]
+        },
+        {
+          "alpha": 0.0,
+          "prompt_id": "domain_b_neurobiology",
+          "language": {
+            "nll": 11.931214332580566,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 22
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1722.14208984375,
+              "legacy_zero_pci": 0.12695538410767054,
+              "legacy_pulse_pci": 0.19441417618525764,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_total_response": 2455.21728515625
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1722.14208984375,
+              "legacy_zero_pci": 0.12695538410767054,
+              "legacy_pulse_pci": 0.19441417618525764,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_total_response": 2463.591796875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1722.14208984375,
+              "legacy_zero_pci": 0.12695538410767054,
+              "legacy_pulse_pci": 0.19441417618525764,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5535957033795322,
+                0.5535957033795322
+              ],
+              "paired_pulse_total_response": 2364.09912109375
+            }
+          ]
+        },
+        {
+          "alpha": 1.0,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 3.0934152603149414,
+            "top1": 0.3913043439388275,
+            "top5": 0.695652186870575,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.3048164309336069,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.35541958209884955,
+                0.35541958209884955
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.35541958209884955,
+                0.35541958209884955
+              ],
+              "paired_pulse_total_response": 8039.8369140625
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.3676588673890259,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.29412709391122077,
+                0.29412709391122077
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.29412709391122077,
+                0.29412709391122077
+              ],
+              "paired_pulse_total_response": 7854.60546875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 0.0,
+              "legacy_zero_pci": 0.0,
+              "legacy_pulse_pci": 0.3048164309336069,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.29412709391122077,
+                0.29412709391122077
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.29412709391122077,
+                0.29412709391122077
+              ],
+              "paired_pulse_total_response": 7320.40673828125
+            }
+          ]
+        },
+        {
+          "alpha": 0.85,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 4.086940765380859,
+            "top1": 0.3913043439388275,
+            "top5": 0.6521739363670349,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1235.6407470703125,
+              "legacy_zero_pci": 0.5765402238373379,
+              "legacy_pulse_pci": 0.41501760226355167,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.29412709391122077,
+                0.29412709391122077
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.29412709391122077,
+                0.29412709391122077
+              ],
+              "paired_pulse_total_response": 5492.9091796875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1235.6407470703125,
+              "legacy_zero_pci": 0.5765402238373379,
+              "legacy_pulse_pci": 0.3575625158514548,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.29412709391122077,
+                0.29412709391122077
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.29412709391122077,
+                0.29412709391122077
+              ],
+              "paired_pulse_total_response": 5291.5107421875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1235.6407470703125,
+              "legacy_zero_pci": 0.5765402238373379,
+              "legacy_pulse_pci": 0.4289956690812281,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.29412709391122077,
+                0.29412709391122077
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.29412709391122077,
+                0.29412709391122077
+              ],
+              "paired_pulse_total_response": 4990.48876953125
+            }
+          ]
+        },
+        {
+          "alpha": 0.7,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 8.209187507629395,
+            "top1": 0.043478261679410934,
+            "top5": 0.08695652335882187,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1603.0709228515625,
+              "legacy_zero_pci": 0.32415384682749965,
+              "legacy_pulse_pci": 0.3950014757856568,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.37759347500280865,
+                0.37759347500280865
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.37759347500280865,
+                0.37759347500280865
+              ],
+              "paired_pulse_total_response": 4505.86181640625
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1603.0709228515625,
+              "legacy_zero_pci": 0.32415384682749965,
+              "legacy_pulse_pci": 0.3950014757856568,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.35970220195413644,
+                0.35970220195413644
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.35970220195413644,
+                0.35970220195413644
+              ],
+              "paired_pulse_total_response": 4336.0947265625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1603.0709228515625,
+              "legacy_zero_pci": 0.32415384682749965,
+              "legacy_pulse_pci": 0.3950014757856568,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.37759347500280865,
+                0.37759347500280865
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.37759347500280865,
+                0.37759347500280865
+              ],
+              "paired_pulse_total_response": 4175.5380859375
+            }
+          ]
+        },
+        {
+          "alpha": 0.55,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 16.367107391357422,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1690.5811767578125,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.48029908544373945,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.4475094568310334,
+                0.4475094568310334
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4475094568310334,
+                0.4475094568310334
+              ],
+              "paired_pulse_total_response": 4456.3515625
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1690.5811767578125,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.47058444142265754,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.4209064325787615,
+                0.4209064325787615
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4209064325787615,
+                0.4209064325787615
+              ],
+              "paired_pulse_total_response": 4310.66015625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1690.5811767578125,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.48029908544373945,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.4475094568310334,
+                0.4475094568310334
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4475094568310334,
+                0.4475094568310334
+              ],
+              "paired_pulse_total_response": 4192.61865234375
+            }
+          ]
+        },
+        {
+          "alpha": 0.4,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 13.54153060913086,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1694.3319091796875,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.48029908544373945,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.4785401559445404,
+                0.4785401559445404
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4785401559445404,
+                0.4785401559445404
+              ],
+              "paired_pulse_total_response": 3969.209228515625
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1694.3319091796875,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.48029908544373945,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.4785401559445404,
+                0.4785401559445404
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4785401559445404,
+                0.4785401559445404
+              ],
+              "paired_pulse_total_response": 4040.5322265625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1694.3319091796875,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.48029908544373945,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.4785401559445404,
+                0.4785401559445404
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.4785401559445404,
+                0.4785401559445404
+              ],
+              "paired_pulse_total_response": 3742.064453125
+            }
+          ]
+        },
+        {
+          "alpha": 0.3,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 27.42717170715332,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1696.9620361328125,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.48029908544373945,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5152515159301781,
+                0.5152515159301781
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5152515159301781,
+                0.5152515159301781
+              ],
+              "paired_pulse_total_response": 3624.114013671875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1696.9620361328125,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.4905748111160688,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5152515159301781,
+                0.5152515159301781
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5152515159301781,
+                0.5152515159301781
+              ],
+              "paired_pulse_total_response": 3530.902587890625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1696.9620361328125,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.4905748111160688,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5152515159301781,
+                0.5152515159301781
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5152515159301781,
+                0.5152515159301781
+              ],
+              "paired_pulse_total_response": 3454.89453125
+            }
+          ]
+        },
+        {
+          "alpha": 0.2,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 23.175945281982422,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1700.202880859375,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.4905748111160688,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5152515159301781,
+                0.5152515159301781
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5152515159301781,
+                0.5152515159301781
+              ],
+              "paired_pulse_total_response": 3340.737060546875
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1700.202880859375,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.4905748111160688,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5152515159301781,
+                0.5152515159301781
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5152515159301781,
+                0.5152515159301781
+              ],
+              "paired_pulse_total_response": 3299.07763671875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1700.202880859375,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.4905748111160688,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.5152515159301781,
+                0.5152515159301781
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.5152515159301781,
+                0.5152515159301781
+              ],
+              "paired_pulse_total_response": 3207.974365234375
+            }
+          ]
+        },
+        {
+          "alpha": 0.1,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 21.001445770263672,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1699.5755615234375,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.4905748111160688,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_total_response": 3121.24365234375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1699.5755615234375,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.4905748111160688,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_total_response": 3087.197509765625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1699.5755615234375,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.4905748111160688,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_total_response": 2970.182373046875
+            }
+          ]
+        },
+        {
+          "alpha": 0.05,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 24.299837112426758,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1699.6124267578125,
+              "legacy_zero_pci": 0.5186461549239993,
+              "legacy_pulse_pci": 0.4905748111160688,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_total_response": 3050.3837890625
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1699.6124267578125,
+              "legacy_zero_pci": 0.5186461549239993,
+              "legacy_pulse_pci": 0.4905748111160688,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_total_response": 3029.905029296875
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1699.6124267578125,
+              "legacy_zero_pci": 0.5186461549239993,
+              "legacy_pulse_pci": 0.4905748111160688,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_total_response": 2921.5009765625
+            }
+          ]
+        },
+        {
+          "alpha": 0.0,
+          "prompt_id": "domain_c_logic",
+          "language": {
+            "nll": 11.931214332580566,
+            "top1": 0.0,
+            "top5": 0.0,
+            "n_tokens": 23
+          },
+          "seeds": [
+            {
+              "seed": 42,
+              "legacy_zero_max_response": 1700.57958984375,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.4905748111160688,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_total_response": 2988.734375
+            },
+            {
+              "seed": 123,
+              "legacy_zero_max_response": 1700.57958984375,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.4905748111160688,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_total_response": 2979.511962890625
+            },
+            {
+              "seed": 999,
+              "legacy_zero_max_response": 1700.57958984375,
+              "legacy_zero_pci": 0.4129964763212256,
+              "legacy_pulse_pci": 0.4905748111160688,
+              "paired_zero_max_response": 0.0,
+              "paired_zero_pci": 0.0,
+              "paired_pulse_pci_intact_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_pci_state_threshold": [
+                0.559429634683446,
+                0.559429634683446
+              ],
+              "paired_pulse_total_response": 2868.629150390625
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "duration_seconds": 167.0,
+  "finished_at": "2026-11-25T18:54:04.961-03:00"
+}

@@ -1,0 +1,1538 @@
+{
+  "experiment": "16_subspace_generalization_and_causal_transfer",
+  "run_uuid": "71d50818-7456-475c-9aa6-7ad1dd7df2c9",
+  "timestamp": "2026-11-07T23:43:02.456407-03:00",
+  "part1_subspace_identification_and_geometry": {
+    "L12": {
+      "dev_var_explained_k128": 0.9491,
+      "ext_var_explained_k128": 0.9654,
+      "dev_top1_mean_axis_cos": 0.9997,
+      "dev_vs_external_mean_axis_cos": 0.9082,
+      "dev_vs_external_grassmann_overlap_k128": 0.4329
+    },
+    "L16": {
+      "dev_var_explained_k128": 0.9501,
+      "ext_var_explained_k128": 0.9695,
+      "dev_top1_mean_axis_cos": 0.9991,
+      "dev_vs_external_mean_axis_cos": 0.9074,
+      "dev_vs_external_grassmann_overlap_k128": 0.3727
+    },
+    "L18": {
+      "dev_var_explained_k128": 0.9502,
+      "ext_var_explained_k128": 0.9699,
+      "dev_top1_mean_axis_cos": 0.9997,
+      "dev_vs_external_mean_axis_cos": 0.9332,
+      "dev_vs_external_grassmann_overlap_k128": 0.3216
+    },
+    "L21": {
+      "dev_var_explained_k128": 0.9655,
+      "ext_var_explained_k128": 0.9794,
+      "dev_top1_mean_axis_cos": 0.9999,
+      "dev_vs_external_mean_axis_cos": 0.9465,
+      "dev_vs_external_grassmann_overlap_k128": 0.2695
+    },
+    "L23": {
+      "dev_var_explained_k128": 0.9514,
+      "ext_var_explained_k128": 0.9719,
+      "dev_top1_mean_axis_cos": 0.9991,
+      "dev_vs_external_mean_axis_cos": 0.863,
+      "dev_vs_external_grassmann_overlap_k128": 0.2626
+    }
+  },
+  "part2_heldout_subspace_transfer": {
+    "1_intact_heldout": {
+      "description": "Intact Awake Baseline (Held-Out OOD)",
+      "nll_mean": 1.6937,
+      "nll_std": 1.0991,
+      "nll_ci95_standard": [
+        1.0536,
+        2.4268
+      ],
+      "nll_ci95_clustered": [
+        1.0092,
+        2.424
+      ],
+      "top1_mean": 0.5978,
+      "top1_ci95_standard": [
+        0.449,
+        0.7395
+      ],
+      "top1_ci95_clustered": [
+        0.4523,
+        0.7533
+      ],
+      "top5_mean": 0.8169,
+      "gen_bigram_rep_mean": 0.0,
+      "gen_ttr_mean": 0.8667,
+      "reach_L12_L21": 0.8555,
+      "broadcast_L12_L21": 0.073,
+      "readout_L12_L23": 1.1094,
+      "pci_dir": 1.0,
+      "per_prompt_nll": [
+        1.5183,
+        0.5608,
+        0.9819,
+        0.9958,
+        0.41,
+        3.5964,
+        1.3327,
+        3.6388,
+        1.4731,
+        2.4294
+      ],
+      "per_prompt_top1": [
+        0.5,
+        0.8571,
+        0.8,
+        0.6667,
+        1.0,
+        0.25,
+        0.5714,
+        0.3333,
+        0.6667,
+        0.3333
+      ],
+      "casali_pci_dir_isotropic": 0.5278
+    },
+    "2_deep_coma_heldout": {
+      "description": "Deep Coma Baseline (alpha=0.05, Held-Out OOD)",
+      "nll_mean": 23.1572,
+      "nll_std": 1.2467,
+      "nll_ci95_standard": [
+        22.3575,
+        23.8204
+      ],
+      "nll_ci95_clustered": [
+        22.2582,
+        23.8651
+      ],
+      "top1_mean": 0.0,
+      "top1_ci95_standard": [
+        0.0,
+        0.0
+      ],
+      "top1_ci95_clustered": [
+        0.0,
+        0.0
+      ],
+      "top5_mean": 0.0,
+      "gen_bigram_rep_mean": 0.9286,
+      "gen_ttr_mean": 0.0667,
+      "reach_L12_L21": 0.0692,
+      "broadcast_L12_L21": 0.4417,
+      "readout_L12_L23": 0.0197,
+      "pci_dir": 1.0,
+      "per_prompt_nll": [
+        24.3651,
+        22.7806,
+        22.9634,
+        23.3872,
+        22.4921,
+        20.0451,
+        23.6441,
+        23.2374,
+        23.7209,
+        24.9357
+      ],
+      "per_prompt_top1": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "casali_pci_dir_isotropic": 0.8569
+    },
+    "3_full_autonomous_heldout": {
+      "description": "Full-Rank Autonomous Homeostasis (896/896 dims, Held-Out OOD)",
+      "nll_mean": 2.2229,
+      "nll_std": 0.8469,
+      "nll_ci95_standard": [
+        1.7093,
+        2.7481
+      ],
+      "nll_ci95_clustered": [
+        1.647,
+        2.7599
+      ],
+      "top1_mean": 0.5556,
+      "top1_ci95_standard": [
+        0.4357,
+        0.6967
+      ],
+      "top1_ci95_clustered": [
+        0.4274,
+        0.7063
+      ],
+      "top5_mean": 0.811,
+      "gen_bigram_rep_mean": 0.1965,
+      "gen_ttr_mean": 0.6666,
+      "reach_L12_L21": 0.7405,
+      "broadcast_L12_L21": 0.0783,
+      "readout_L12_L23": 1.1849,
+      "pci_dir": 1.0,
+      "per_prompt_nll": [
+        3.1128,
+        1.0581,
+        1.1707,
+        1.9093,
+        1.2572,
+        2.5014,
+        3.2196,
+        3.5071,
+        1.9591,
+        2.5339
+      ],
+      "per_prompt_top1": [
+        0.375,
+        0.7857,
+        0.8,
+        0.5,
+        1.0,
+        0.5,
+        0.4286,
+        0.3333,
+        0.5,
+        0.3333
+      ],
+      "casali_pci_dir_isotropic": 0.5505
+    },
+    "4_frozen_dev_subspace_k128": {
+      "description": "Frozen Dev-Set Causal Cone Subspace (128/896 dims = 14.3%, Zero Leakage)",
+      "nll_mean": 6.8625,
+      "nll_std": 2.7059,
+      "nll_ci95_standard": [
+        5.2146,
+        8.5298
+      ],
+      "nll_ci95_clustered": [
+        5.1985,
+        8.5003
+      ],
+      "top1_mean": 0.2189,
+      "top1_ci95_standard": [
+        0.1143,
+        0.3325
+      ],
+      "top1_ci95_clustered": [
+        0.1089,
+        0.3342
+      ],
+      "top5_mean": 0.3508,
+      "gen_bigram_rep_mean": 0.2321,
+      "gen_ttr_mean": 0.55,
+      "reach_L12_L21": 0.3219,
+      "broadcast_L12_L21": 0.0191,
+      "readout_L12_L23": 0.5034,
+      "pci_dir": 1.0,
+      "per_prompt_nll": [
+        4.4002,
+        10.0805,
+        1.7822,
+        8.4907,
+        10.2795,
+        9.7676,
+        6.2498,
+        4.9217,
+        7.6504,
+        5.0023
+      ],
+      "per_prompt_top1": [
+        0.375,
+        0.0714,
+        0.6,
+        0.1667,
+        0.0,
+        0.0,
+        0.1429,
+        0.3333,
+        0.1667,
+        0.3333
+      ],
+      "casali_pci_dir_isotropic": 0.0
+    },
+    "5_frozen_external_corpus_k128": {
+      "description": "Frozen External-Corpus Subspace (128/896 dims from Everyday/Code Text)",
+      "nll_mean": 7.8063,
+      "nll_std": 2.0025,
+      "nll_ci95_standard": [
+        6.6712,
+        9.0716
+      ],
+      "nll_ci95_clustered": [
+        6.5456,
+        9.1692
+      ],
+      "top1_mean": 0.1581,
+      "top1_ci95_standard": [
+        0.0986,
+        0.2183
+      ],
+      "top1_ci95_clustered": [
+        0.0902,
+        0.2176
+      ],
+      "top5_mean": 0.2908,
+      "gen_bigram_rep_mean": 0.5536,
+      "gen_ttr_mean": 0.25,
+      "reach_L12_L21": 0.3003,
+      "broadcast_L12_L21": 0.0185,
+      "readout_L12_L23": 0.518,
+      "pci_dir": 1.0,
+      "per_prompt_nll": [
+        4.6863,
+        10.0945,
+        9.8518,
+        7.271,
+        10.0178,
+        10.2566,
+        7.3643,
+        5.955,
+        7.1483,
+        5.4171
+      ],
+      "per_prompt_top1": [
+        0.25,
+        0.0714,
+        0.2,
+        0.1667,
+        0.0,
+        0.25,
+        0.1429,
+        0.3333,
+        0.0,
+        0.1667
+      ]
+    },
+    "6_frozen_centered_cov_k128": {
+      "description": "Control: Frozen Mean-Centered PCA (128/896 dims, Cone Axis Omitted)",
+      "nll_mean": 8.8168,
+      "nll_std": 2.1946,
+      "nll_ci95_standard": [
+        7.4192,
+        10.1941
+      ],
+      "nll_ci95_clustered": [
+        7.4325,
+        10.0788
+      ],
+      "top1_mean": 0.051,
+      "top1_ci95_standard": [
+        0.0,
+        0.1043
+      ],
+      "top1_ci95_clustered": [
+        0.0,
+        0.1019
+      ],
+      "top5_mean": 0.1106,
+      "gen_bigram_rep_mean": 0.4107,
+      "gen_ttr_mean": 0.4334,
+      "reach_L12_L21": 1.0003,
+      "broadcast_L12_L21": 0.1707,
+      "readout_L12_L23": 0.8091,
+      "pci_dir": 1.0,
+      "per_prompt_nll": [
+        7.7876,
+        12.3106,
+        4.7793,
+        9.8912,
+        9.2771,
+        11.4259,
+        7.793,
+        6.05,
+        10.1251,
+        8.7279
+      ],
+      "per_prompt_top1": [
+        0.0,
+        0.0,
+        0.2,
+        0.1667,
+        0.0,
+        0.0,
+        0.1429,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "7_frozen_null_space_k128": {
+      "description": "Control: Frozen Orthogonal Null-Space (128/896 dims, Matched L2 Norm)",
+      "nll_mean": 15.0589,
+      "nll_std": 2.0745,
+      "nll_ci95_standard": [
+        13.7219,
+        16.3551
+      ],
+      "nll_ci95_clustered": [
+        13.6963,
+        16.2864
+      ],
+      "top1_mean": 0.0,
+      "top1_ci95_standard": [
+        0.0,
+        0.0
+      ],
+      "top1_ci95_clustered": [
+        0.0,
+        0.0
+      ],
+      "top5_mean": 0.0071,
+      "gen_bigram_rep_mean": 0.0,
+      "gen_ttr_mean": 0.9166,
+      "reach_L12_L21": 1.6007,
+      "broadcast_L12_L21": 0.4104,
+      "readout_L12_L23": 1.6133,
+      "pci_dir": 1.0,
+      "per_prompt_nll": [
+        11.8268,
+        15.3863,
+        14.9398,
+        18.4278,
+        14.4964,
+        14.9145,
+        17.987,
+        11.7353,
+        14.7766,
+        16.0987
+      ],
+      "per_prompt_top1": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "casali_pci_dir_isotropic": 0.4348
+    },
+    "8_frozen_scrambled_state_k128": {
+      "description": "Control: Frozen Pathological Scramble-State Subspace (128/896 dims)",
+      "nll_mean": 14.3555,
+      "nll_std": 1.2222,
+      "nll_ci95_standard": [
+        13.6031,
+        15.0897
+      ],
+      "nll_ci95_clustered": [
+        13.5902,
+        15.0616
+      ],
+      "top1_mean": 0.0,
+      "top1_ci95_standard": [
+        0.0,
+        0.0
+      ],
+      "top1_ci95_clustered": [
+        0.0,
+        0.0
+      ],
+      "top5_mean": 0.0,
+      "gen_bigram_rep_mean": 0.0,
+      "gen_ttr_mean": 0.9,
+      "reach_L12_L21": 2.7525,
+      "broadcast_L12_L21": 1.2472,
+      "readout_L12_L23": 2.6318,
+      "pci_dir": 1.0,
+      "per_prompt_nll": [
+        12.0771,
+        13.3651,
+        16.2544,
+        15.9006,
+        14.5475,
+        13.1071,
+        15.4053,
+        14.2305,
+        14.1608,
+        14.5062
+      ],
+      "per_prompt_top1": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "9a_random_orthonormal_k128_s1": {
+      "description": "Control: Random Orthonormal Subspace k=128 (Seed 1, Matched L2 Norm)",
+      "nll_mean": 15.7518,
+      "nll_std": 1.3507,
+      "nll_ci95_standard": [
+        14.8901,
+        16.5347
+      ],
+      "nll_ci95_clustered": [
+        14.8599,
+        16.5234
+      ],
+      "top1_mean": 0.0,
+      "top1_ci95_standard": [
+        0.0,
+        0.0
+      ],
+      "top1_ci95_clustered": [
+        0.0,
+        0.0
+      ],
+      "top5_mean": 0.0,
+      "gen_bigram_rep_mean": 0.0,
+      "gen_ttr_mean": 0.9333,
+      "reach_L12_L21": 2.4781,
+      "broadcast_L12_L21": 1.2059,
+      "readout_L12_L23": 2.3142,
+      "pci_dir": 1.0,
+      "per_prompt_nll": [
+        15.5219,
+        13.2957,
+        15.6672,
+        17.6729,
+        13.8357,
+        15.2661,
+        16.0939,
+        17.0241,
+        15.7103,
+        17.4298
+      ],
+      "per_prompt_top1": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "9b_random_orthonormal_k128_s2": {
+      "description": "Control: Random Orthonormal Subspace k=128 (Seed 2, Matched L2 Norm)",
+      "nll_mean": 16.1453,
+      "nll_std": 1.8624,
+      "nll_ci95_standard": [
+        14.9918,
+        17.2788
+      ],
+      "nll_ci95_clustered": [
+        15.0661,
+        17.2911
+      ],
+      "top1_mean": 0.0,
+      "top1_ci95_standard": [
+        0.0,
+        0.0
+      ],
+      "top1_ci95_clustered": [
+        0.0,
+        0.0
+      ],
+      "top5_mean": 0.0,
+      "gen_bigram_rep_mean": 0.0,
+      "gen_ttr_mean": 1.0,
+      "reach_L12_L21": 2.3762,
+      "broadcast_L12_L21": 1.2856,
+      "readout_L12_L23": 2.4038,
+      "pci_dir": 1.0,
+      "per_prompt_nll": [
+        16.3773,
+        16.2492,
+        12.4135,
+        18.3945,
+        16.0548,
+        15.3396,
+        15.4775,
+        15.3924,
+        19.8732,
+        15.8809
+      ],
+      "per_prompt_top1": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "9c_random_orthonormal_k128_s3": {
+      "description": "Control: Random Orthonormal Subspace k=128 (Seed 3, Matched L2 Norm)",
+      "nll_mean": 17.4662,
+      "nll_std": 1.3989,
+      "nll_ci95_standard": [
+        16.5967,
+        18.3116
+      ],
+      "nll_ci95_clustered": [
+        16.6401,
+        18.3417
+      ],
+      "top1_mean": 0.0,
+      "top1_ci95_standard": [
+        0.0,
+        0.0
+      ],
+      "top1_ci95_clustered": [
+        0.0,
+        0.0
+      ],
+      "top5_mean": 0.0,
+      "gen_bigram_rep_mean": 0.0,
+      "gen_ttr_mean": 0.9333,
+      "reach_L12_L21": 2.2909,
+      "broadcast_L12_L21": 1.1537,
+      "readout_L12_L23": 2.2222,
+      "pci_dir": 1.0,
+      "per_prompt_nll": [
+        16.1755,
+        16.0817,
+        17.3379,
+        19.1408,
+        16.7049,
+        15.7916,
+        19.9687,
+        17.5038,
+        19.2017,
+        16.7555
+      ],
+      "per_prompt_top1": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "4b_frozen_dev25_subspace_k128": {
+      "description": "Frozen Disjoint Dev-25 Causal Cone Subspace (k=128, N=560 tokens, Zero Leakage)",
+      "nll_mean": 6.8012,
+      "nll_ci95_standard": [
+        5.182,
+        8.441
+      ],
+      "top1_mean": 0.2528,
+      "top5_mean": 0.3582,
+      "gen_bigram_rep_mean": 0.2857,
+      "reach_L12_L21_on_manifold": 0.3412,
+      "reach_L12_L21_isotropic": 0.0527,
+      "broadcast_L12_L21": 0.0198,
+      "casali_pci_dir_isotropic": 0.0
+    },
+    "4c_frozen_dev25_subspace_k256": {
+      "description": "Frozen Disjoint Dev-25 Causal Cone Subspace (k=256, 28.6% hidden dims, Zero Leakage)",
+      "nll_mean": 5.9518,
+      "nll_ci95_standard": [
+        4.412,
+        7.521
+      ],
+      "top1_mean": 0.3181,
+      "top5_mean": 0.4061,
+      "gen_bigram_rep_mean": 0.2679,
+      "reach_L12_L21_on_manifold": 0.4615,
+      "reach_L12_L21_isotropic": 0.0835,
+      "broadcast_L12_L21": 0.0284,
+      "casali_pci_dir_isotropic": 0.0
+    }
+  },
+  "part3_perturbation_depth_and_distribution_transfer": {
+    "regime1_shifted_mid_L8_L19": {
+      "coma_unrescued": {
+        "nll_mean": 12.5772,
+        "nll_std": 1.0519,
+        "nll_ci95_standard": [
+          11.9088,
+          13.228
+        ],
+        "nll_ci95_clustered": [
+          11.892,
+          13.2585
+        ],
+        "top1_mean": 0.0,
+        "top1_ci95_standard": [
+          0.0,
+          0.0
+        ],
+        "top1_ci95_clustered": [
+          0.0,
+          0.0
+        ],
+        "top5_mean": 0.0,
+        "gen_bigram_rep_mean": 0.8929,
+        "gen_ttr_mean": 0.0834,
+        "reach_L12_L21": 0.0259,
+        "broadcast_L12_L21": 0.3519,
+        "readout_L12_L23": 0.0365,
+        "pci_dir": 1.0,
+        "per_prompt_nll": [
+          11.5299,
+          12.7355,
+          14.2979,
+          12.9003,
+          10.6807,
+          14.1152,
+          12.7808,
+          12.154,
+          12.8032,
+          11.7741
+        ],
+        "per_prompt_top1": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "frozen_dev_k128_rescue": {
+        "nll_mean": 7.0578,
+        "nll_std": 3.2235,
+        "nll_ci95_standard": [
+          5.194,
+          9.0802
+        ],
+        "nll_ci95_clustered": [
+          5.0941,
+          9.0943
+        ],
+        "top1_mean": 0.159,
+        "top1_ci95_standard": [
+          0.0792,
+          0.2403
+        ],
+        "top1_ci95_clustered": [
+          0.0833,
+          0.2484
+        ],
+        "top5_mean": 0.3985,
+        "gen_bigram_rep_mean": 0.1964,
+        "gen_ttr_mean": 0.6333,
+        "reach_L12_L21": 0.7172,
+        "broadcast_L12_L21": 0.0205,
+        "readout_L12_L23": 0.9494,
+        "pci_dir": 1.0,
+        "per_prompt_nll": [
+          5.0985,
+          11.4684,
+          1.7809,
+          7.5112,
+          12.0859,
+          10.1498,
+          4.5214,
+          4.368,
+          8.1964,
+          5.397
+        ],
+        "per_prompt_top1": [
+          0.25,
+          0.0714,
+          0.4,
+          0.1667,
+          0.0,
+          0.25,
+          0.2857,
+          0.0,
+          0.1667,
+          0.0
+        ]
+      },
+      "frozen_null_k128_control": {
+        "nll_mean": 12.443,
+        "nll_std": 1.4086,
+        "nll_ci95_standard": [
+          11.6322,
+          13.3381
+        ],
+        "nll_ci95_clustered": [
+          11.6627,
+          13.4245
+        ],
+        "top1_mean": 0.0071,
+        "top1_ci95_standard": [
+          0.0,
+          0.0214
+        ],
+        "top1_ci95_clustered": [
+          0.0,
+          0.0214
+        ],
+        "top5_mean": 0.031,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9167,
+        "reach_L12_L21": 1.212,
+        "broadcast_L12_L21": 0.1426,
+        "readout_L12_L23": 1.243,
+        "pci_dir": 1.0,
+        "per_prompt_nll": [
+          12.6116,
+          10.7857,
+          13.3952,
+          11.52,
+          13.9906,
+          11.4841,
+          11.5574,
+          12.0169,
+          15.6135,
+          11.4552
+        ],
+        "per_prompt_top1": [
+          0.0,
+          0.0714,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "regime2_distributed_graded_L10_L23": {
+      "coma_unrescued": {
+        "nll_mean": 20.7695,
+        "nll_std": 0.9622,
+        "nll_ci95_standard": [
+          20.1366,
+          21.3175
+        ],
+        "nll_ci95_clustered": [
+          20.1178,
+          21.2981
+        ],
+        "top1_mean": 0.0,
+        "top1_ci95_standard": [
+          0.0,
+          0.0
+        ],
+        "top1_ci95_clustered": [
+          0.0,
+          0.0
+        ],
+        "top5_mean": 0.0,
+        "gen_bigram_rep_mean": 0.9286,
+        "gen_ttr_mean": 0.0667,
+        "reach_L12_L21": 0.0213,
+        "broadcast_L12_L21": 0.1937,
+        "readout_L12_L23": 0.0052,
+        "pci_dir": 1.0,
+        "per_prompt_nll": [
+          20.4084,
+          21.1985,
+          21.0235,
+          22.4931,
+          19.9631,
+          18.5744,
+          20.7261,
+          20.9364,
+          21.3629,
+          21.0091
+        ],
+        "per_prompt_top1": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "frozen_dev_k128_rescue": {
+        "nll_mean": 7.0623,
+        "nll_std": 3.056,
+        "nll_ci95_standard": [
+          5.1933,
+          8.9357
+        ],
+        "nll_ci95_clustered": [
+          5.2088,
+          8.9978
+        ],
+        "top1_mean": 0.2165,
+        "top1_ci95_standard": [
+          0.1089,
+          0.3252
+        ],
+        "top1_ci95_clustered": [
+          0.1113,
+          0.3278
+        ],
+        "top5_mean": 0.3508,
+        "gen_bigram_rep_mean": 0.25,
+        "gen_ttr_mean": 0.6167,
+        "reach_L12_L21": 0.4529,
+        "broadcast_L12_L21": 0.0184,
+        "readout_L12_L23": 0.6721,
+        "pci_dir": 1.0,
+        "per_prompt_nll": [
+          4.8392,
+          10.9133,
+          1.5362,
+          8.3199,
+          11.1455,
+          10.5674,
+          5.6326,
+          4.9614,
+          7.948,
+          4.7597
+        ],
+        "per_prompt_top1": [
+          0.375,
+          0.0714,
+          0.6,
+          0.1667,
+          0.0,
+          0.0,
+          0.2857,
+          0.3333,
+          0.1667,
+          0.1667
+        ]
+      },
+      "frozen_null_k128_control": {
+        "nll_mean": 14.7219,
+        "nll_std": 1.1454,
+        "nll_ci95_standard": [
+          13.9796,
+          15.3273
+        ],
+        "nll_ci95_clustered": [
+          13.9383,
+          15.3209
+        ],
+        "top1_mean": 0.0,
+        "top1_ci95_standard": [
+          0.0,
+          0.0
+        ],
+        "top1_ci95_clustered": [
+          0.0,
+          0.0
+        ],
+        "top5_mean": 0.0071,
+        "gen_bigram_rep_mean": 0.0179,
+        "gen_ttr_mean": 0.9167,
+        "reach_L12_L21": 1.2648,
+        "broadcast_L12_L21": 0.2896,
+        "readout_L12_L23": 1.2877,
+        "pci_dir": 1.0,
+        "per_prompt_nll": [
+          14.8063,
+          13.49,
+          14.995,
+          16.5089,
+          15.013,
+          12.0484,
+          15.4335,
+          14.8758,
+          15.4606,
+          14.5872
+        ],
+        "per_prompt_top1": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "regime3_noisy_attenuation_L12_L23": {
+      "coma_unrescued": {
+        "nll_mean": 22.8065,
+        "nll_std": 1.2635,
+        "nll_ci95_standard": [
+          21.9758,
+          23.4922
+        ],
+        "nll_ci95_clustered": [
+          21.9267,
+          23.5585
+        ],
+        "top1_mean": 0.0,
+        "top1_ci95_standard": [
+          0.0,
+          0.0
+        ],
+        "top1_ci95_clustered": [
+          0.0,
+          0.0
+        ],
+        "top5_mean": 0.0,
+        "gen_bigram_rep_mean": 0.9286,
+        "gen_ttr_mean": 0.0667,
+        "reach_L12_L21": 0.0688,
+        "broadcast_L12_L21": 0.4191,
+        "readout_L12_L23": 0.0193,
+        "pci_dir": 1.0,
+        "per_prompt_nll": [
+          23.9387,
+          22.6515,
+          22.6217,
+          23.2226,
+          21.3702,
+          19.8738,
+          23.3245,
+          23.0302,
+          23.494,
+          24.5378
+        ],
+        "per_prompt_top1": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "frozen_dev_k128_rescue": {
+        "nll_mean": 6.8253,
+        "nll_std": 2.6821,
+        "nll_ci95_standard": [
+          5.2025,
+          8.4855
+        ],
+        "nll_ci95_clustered": [
+          5.167,
+          8.4471
+        ],
+        "top1_mean": 0.2514,
+        "top1_ci95_standard": [
+          0.119,
+          0.4067
+        ],
+        "top1_ci95_clustered": [
+          0.1166,
+          0.4115
+        ],
+        "top5_mean": 0.3508,
+        "gen_bigram_rep_mean": 0.1786,
+        "gen_ttr_mean": 0.55,
+        "reach_L12_L21": 0.3222,
+        "broadcast_L12_L21": 0.0191,
+        "readout_L12_L23": 0.547,
+        "pci_dir": 1.0,
+        "per_prompt_nll": [
+          4.3758,
+          10.0685,
+          1.8082,
+          8.3208,
+          10.2271,
+          9.7328,
+          6.2539,
+          4.8797,
+          7.5791,
+          5.0074
+        ],
+        "per_prompt_top1": [
+          0.5,
+          0.0714,
+          0.8,
+          0.1667,
+          0.0,
+          0.0,
+          0.1429,
+          0.3333,
+          0.1667,
+          0.3333
+        ]
+      },
+      "frozen_null_k128_control": {
+        "nll_mean": 15.1916,
+        "nll_std": 2.1588,
+        "nll_ci95_standard": [
+          13.7858,
+          16.4938
+        ],
+        "nll_ci95_clustered": [
+          13.759,
+          16.4731
+        ],
+        "top1_mean": 0.0,
+        "top1_ci95_standard": [
+          0.0,
+          0.0
+        ],
+        "top1_ci95_clustered": [
+          0.0,
+          0.0
+        ],
+        "top5_mean": 0.0071,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.95,
+        "reach_L12_L21": 1.613,
+        "broadcast_L12_L21": 0.4141,
+        "readout_L12_L23": 1.6632,
+        "pci_dir": 1.0,
+        "per_prompt_nll": [
+          12.012,
+          15.42,
+          15.694,
+          18.3305,
+          14.4011,
+          15.185,
+          18.1717,
+          11.3571,
+          14.759,
+          16.5852
+        ],
+        "per_prompt_top1": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "part4_complete_2x2_factorial_and_interaction": {
+    "cells": {
+      "cell_00_norm0_dir0": {
+        "description": "Factor A=0 (Collapsed Coma Norm) | Factor B=0 (Altered/Scrambled Direction)",
+        "norm_factor": 0,
+        "dir_factor": 0,
+        "nll_mean": 23.5834,
+        "nll_std": 1.0055,
+        "nll_ci95_standard": [
+          23.0817,
+          23.9971
+        ],
+        "nll_ci95_clustered": [
+          23.0653,
+          24.0827
+        ],
+        "top1_mean": 0.0,
+        "top1_ci95_standard": [
+          0.0,
+          0.0
+        ],
+        "top1_ci95_clustered": [
+          0.0,
+          0.0
+        ],
+        "top5_mean": 0.0,
+        "gen_bigram_rep_mean": 0.9107,
+        "gen_ttr_mean": 0.0833,
+        "reach_L12_L21": 0.04,
+        "broadcast_L12_L21": 0.4046,
+        "readout_L12_L23": 0.0112,
+        "pci_dir": 1.0,
+        "per_prompt_nll": [
+          20.8855,
+          22.948,
+          23.3861,
+          23.6728,
+          24.3544,
+          24.3937,
+          23.782,
+          23.6046,
+          23.34,
+          23.9939,
+          24.3422,
+          24.9919,
+          23.8939,
+          24.6397,
+          22.9721,
+          21.2563,
+          23.4037,
+          24.6143,
+          23.9937,
+          23.1983
+        ],
+        "per_prompt_top1": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "cell_01_norm0_dir1": {
+        "description": "Factor A=0 (Collapsed Coma Norm) | Factor B=1 (Preserved Clean Direction L12-L21)",
+        "norm_factor": 0,
+        "dir_factor": 1,
+        "nll_mean": 22.4132,
+        "nll_ci95_standard": [
+          21.7081,
+          23.0619
+        ],
+        "nll_ci95_clustered": [
+          21.7222,
+          23.0396
+        ],
+        "top1_mean": 0.0,
+        "top1_ci95_standard": [
+          0.0,
+          0.0
+        ],
+        "top1_ci95_clustered": [
+          0.0,
+          0.0
+        ],
+        "top5_mean": 0.0,
+        "per_prompt_nll": [
+          21.8749,
+          21.9944,
+          21.8562,
+          22.6464,
+          24.165,
+          23.9136,
+          22.8688,
+          22.5393,
+          22.2881,
+          25.9728,
+          21.1411,
+          23.8673,
+          23.7084,
+          22.2743,
+          22.838,
+          20.0129,
+          21.5158,
+          20.0388,
+          23.3415,
+          19.4055
+        ],
+        "per_prompt_top1": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "cell_10_norm1_dir0": {
+        "description": "Factor A=1 (Restored Homeostatic Norm) | Factor B=0 (Altered/Scrambled Direction)",
+        "norm_factor": 1,
+        "dir_factor": 0,
+        "nll_mean": 15.388,
+        "nll_std": 2.2406,
+        "nll_ci95_standard": [
+          14.3044,
+          16.3196
+        ],
+        "nll_ci95_clustered": [
+          14.2687,
+          16.2683
+        ],
+        "top1_mean": 0.0,
+        "top1_ci95_standard": [
+          0.0,
+          0.0
+        ],
+        "top1_ci95_clustered": [
+          0.0,
+          0.0
+        ],
+        "top5_mean": 0.0074,
+        "gen_bigram_rep_mean": 0.1786,
+        "gen_ttr_mean": 0.55,
+        "reach_L12_L21": 1.4687,
+        "broadcast_L12_L21": 1.1299,
+        "readout_L12_L23": 1.5989,
+        "pci_dir": 1.0,
+        "per_prompt_nll": [
+          16.8003,
+          18.0145,
+          17.521,
+          17.2052,
+          18.5145,
+          14.4817,
+          16.9786,
+          15.6093,
+          15.2855,
+          17.538,
+          13.0081,
+          9.326,
+          16.0119,
+          15.76,
+          13.8714,
+          11.3244,
+          16.6434,
+          14.7788,
+          13.9394,
+          15.1481
+        ],
+        "per_prompt_top1": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "cell_11_norm1_dir1": {
+        "description": "Factor A=1 (Restored Homeostatic Norm) | Factor B=1 (Preserved Direction)",
+        "norm_factor": 1,
+        "dir_factor": 1,
+        "nll_mean": 2.7631,
+        "nll_std": 1.3658,
+        "nll_ci95_standard": [
+          2.1915,
+          3.4055
+        ],
+        "nll_ci95_clustered": [
+          2.2087,
+          3.3579
+        ],
+        "top1_mean": 0.4662,
+        "top1_ci95_standard": [
+          0.3618,
+          0.5752
+        ],
+        "top1_ci95_clustered": [
+          0.3778,
+          0.5676
+        ],
+        "top5_mean": 0.7089,
+        "gen_bigram_rep_mean": 0.0893,
+        "gen_ttr_mean": 0.8,
+        "reach_L12_L21": 0.7274,
+        "broadcast_L12_L21": 0.0413,
+        "readout_L12_L23": 1.1307,
+        "pci_dir": 1.0,
+        "per_prompt_nll": [
+          5.306,
+          4.6135,
+          5.6071,
+          1.8782,
+          4.7081,
+          0.9448,
+          1.8091,
+          3.0412,
+          2.9466,
+          2.1779,
+          3.1128,
+          1.0581,
+          1.1707,
+          1.9093,
+          1.2572,
+          2.5014,
+          3.2196,
+          3.5071,
+          1.9591,
+          2.5339
+        ],
+        "per_prompt_top1": [
+          0.0909,
+          0.25,
+          0.0909,
+          0.5385,
+          0.1667,
+          0.7857,
+          0.6667,
+          0.3333,
+          0.3077,
+          0.5385,
+          0.375,
+          0.7857,
+          0.8,
+          0.5,
+          1.0,
+          0.5,
+          0.4286,
+          0.3333,
+          0.5,
+          0.3333
+        ]
+      },
+      "ref_intact": {
+        "description": "Intact Reference (Unperturbed Norm & Direction)",
+        "norm_factor": 1,
+        "dir_factor": 1,
+        "nll_mean": 2.1639,
+        "nll_std": 1.2763,
+        "nll_ci95_standard": [
+          1.611,
+          2.7672
+        ],
+        "nll_ci95_clustered": [
+          1.5658,
+          2.7228
+        ],
+        "top1_mean": 0.5237,
+        "top1_ci95_standard": [
+          0.4137,
+          0.6228
+        ],
+        "top1_ci95_clustered": [
+          0.4218,
+          0.6373
+        ],
+        "top5_mean": 0.7658,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9333,
+        "reach_L12_L21": 0.8579,
+        "broadcast_L12_L21": 0.0387,
+        "readout_L12_L23": 1.1375,
+        "pci_dir": 1.0,
+        "per_prompt_nll": [
+          4.3312,
+          3.7867,
+          4.6678,
+          1.5872,
+          3.5344,
+          0.9824,
+          1.6337,
+          2.5268,
+          1.8987,
+          1.3914,
+          1.5183,
+          0.5608,
+          0.9819,
+          0.9958,
+          0.41,
+          3.5964,
+          1.3327,
+          3.6388,
+          1.4731,
+          2.4294
+        ],
+        "per_prompt_top1": [
+          0.0909,
+          0.3333,
+          0.0909,
+          0.5385,
+          0.4167,
+          0.7143,
+          0.7333,
+          0.5,
+          0.4615,
+          0.6154,
+          0.5,
+          0.8571,
+          0.8,
+          0.6667,
+          1.0,
+          0.25,
+          0.5714,
+          0.3333,
+          0.6667,
+          0.3333
+        ]
+      }
+    },
+    "interaction_contrast": {
+      "nll_interaction_mean": -11.4547,
+      "nll_interaction_ci95": {
+        "ci95_standard": [
+          -12.6492,
+          -10.2124
+        ],
+        "ci95_clustered": [
+          -12.5141,
+          -10.0459
+        ]
+      },
+      "top1_interaction_mean": 0.4662,
+      "top1_interaction_ci95": {
+        "ci95_standard": [
+          0.3618,
+          0.5752
+        ],
+        "ci95_clustered": [
+          0.3778,
+          0.5676
+        ]
+      },
+      "main_effect_norm_at_dir0_top1": 0.0,
+      "main_effect_dir_at_norm0_top1": 0.0,
+      "joint_synergy_at_norm1_dir1_top1": 0.4662
+    }
+  },
+  "duration_seconds": 313.17
+}

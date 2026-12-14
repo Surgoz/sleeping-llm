@@ -1,5 +1,14 @@
 # Perturbation responses need a baseline under the same intervention
 
+> **Status in this tree.** This is the conceptual write-up carried over from PR #1
+> (Haoyang Su). In this working tree the paired contrast is implemented as
+> `paired_evoked_response` / `paired_pci` in `src/metrics/evoked.py` (with `Impulse`,
+> `intact_hidden_states`, `unpaired_evoked_response` kept to reproduce the legacy
+> bug). Experiments 03/04 keep their legacy `measure_evoked_response` (now carrying a
+> warning comment) and `experiments/17_paired_pci_reproduction.py` reproduces the
+> paired result on GPT-2 and Qwen2.5-0.5B. The Qwen3-4B table and numbers below are
+> the PR #1 control run, not a re-run of experiment 17.
+
 The response measurement in Experiments 03 and 04 previously subtracted an intact-model trajectory from a trajectory obtained with both an intervention and an impulse. This difference includes the effect of the intervention itself. A zero-amplitude impulse can therefore produce a nonzero reported response and complexity score.
 
 Let $H_{a,d}$ denote the hidden states with intervention setting $a$ and impulse $d$. The previous difference was
@@ -8,7 +17,7 @@ $$H_{a,d}-H_{1,0} = (H_{a,d}-H_{a,0}) + (H_{a,0}-H_{1,0}).$$
 
 The first term is the response to the impulse under the intervention. The second is the change caused by the intervention without an impulse. Subtracting $H_{a,0}$ isolates the first term. At $d=0$, that difference must vanish for a deterministic model. This is a property of the contrast, independent of a particular complexity measure or a biological interpretation.
 
-`src/metrics/evoked.py` implements paired measurements while keeping the active damping, steering or stochastic hooks in place. The two passes use the same random stream for stochastic interventions. The impulse has a separate generator. The helper restores random-generator states and removes its impulse hook. Experiments 03 and 04 now use this helper instead of an externally supplied intact trajectory.
+`src/metrics/evoked.py` implements paired measurements while keeping the active damping, steering or stochastic hooks in place. The two passes use the same random stream for stochastic interventions. The impulse has a separate generator. The helper restores random-generator states and removes its impulse hook. The paired contrast is exposed as `paired_evoked_response` (this tree) / `paired_trajectories` (PR #1), both subtracting the unpulsed pass under the same active hooks instead of an externally supplied intact trajectory.
 
 ## Real-model control experiment
 

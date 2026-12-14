@@ -1,0 +1,717 @@
+{
+  "experiment": "09_multi_arch_snr_and_hardware_ceiling",
+  "run_uuid": "a1e57366-b140-459f-b1b5-2605c0fd1503",
+  "timestamp": "2026-11-07T15:39:41.600214-03:00",
+  "phase1_hardware_saturation": {
+    "simultaneous_models_count": 4,
+    "total_resident_params_millions": 851.22,
+    "loading_progression": [
+      {
+        "vram_allocated_mb": 269.66,
+        "vram_reserved_mb": 288.0,
+        "vram_peak_mb": 269.66,
+        "nvidia_smi": "349 MiB, 4096 MiB, 0 %",
+        "sys_ram_used_gb": 8.02,
+        "sys_ram_total_gb": 31.18,
+        "model_loaded": "EleutherAI/pythia-70m",
+        "params_millions": 70.43,
+        "cumulative_params_millions": 70.43
+      },
+      {
+        "vram_allocated_mb": 745.12,
+        "vram_reserved_mb": 796.0,
+        "vram_peak_mb": 745.12,
+        "nvidia_smi": "857 MiB, 4096 MiB, 13 %",
+        "sys_ram_used_gb": 8.05,
+        "sys_ram_total_gb": 31.18,
+        "model_loaded": "gpt2",
+        "params_millions": 124.44,
+        "cumulative_params_millions": 194.87
+      },
+      {
+        "vram_allocated_mb": 1365.58,
+        "vram_reserved_mb": 1452.0,
+        "vram_peak_mb": 1365.58,
+        "nvidia_smi": "1513 MiB, 4096 MiB, 19 %",
+        "sys_ram_used_gb": 8.23,
+        "sys_ram_total_gb": 31.18,
+        "model_loaded": "EleutherAI/pythia-160m",
+        "params_millions": 162.32,
+        "cumulative_params_millions": 357.19
+      },
+      {
+        "vram_allocated_mb": 3250.86,
+        "vram_reserved_mb": 3452.0,
+        "vram_peak_mb": 3250.86,
+        "nvidia_smi": "3513 MiB, 4096 MiB, 18 %",
+        "sys_ram_used_gb": 8.04,
+        "sys_ram_total_gb": 31.18,
+        "model_loaded": "Qwen/Qwen2.5-0.5B",
+        "params_millions": 494.03,
+        "cumulative_params_millions": 851.22
+      }
+    ],
+    "gpu_vram_ceiling_allocated_mb": 3442.86,
+    "gpu_vram_ceiling_telemetry": {
+      "vram_allocated_mb": 3442.86,
+      "vram_reserved_mb": 3644.0,
+      "vram_peak_mb": 3442.86,
+      "nvidia_smi": "3705 MiB, 4096 MiB, 18 %",
+      "sys_ram_used_gb": 8.05,
+      "sys_ram_total_gb": 31.18
+    },
+    "host_ram_peak_gb": 19.78
+  },
+  "phase2_cross_arch_universality": {
+    "EleutherAI/pythia-70m": {
+      "arch_description": "Pythia-70M (6L, Parallel, RoPE, LN)",
+      "n_layers": 6,
+      "lesioned_layers": "L3-L5",
+      "peak_sink_growth_layer": 0,
+      "peak_sink_growth_ratio": 14.37143,
+      "deepest_sink_drop_layer": 4,
+      "deepest_sink_drop_ratio": 0.52666,
+      "late_sink_ratios": {
+        "3": 0.9809,
+        "4": 0.52666,
+        "5": 1.03217
+      },
+      "late_tok_ratios": {
+        "3": 0.97551,
+        "4": 1.12396,
+        "5": 3.80234
+      },
+      "intact": {
+        "nll_mean": 4.0062,
+        "nll_std": 0.7772,
+        "top1_mean": 0.2913,
+        "top5_mean": 0.4818,
+        "final_norm_mean": 19.45,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.8667,
+        "samples": {
+          "neuro_1": " the integration of information and information.\n\nThe brain is a complex system",
+          "neuro_2": " is characterized by the activation of the thalamocortical network.\n\n",
+          "physics_1": " efficiency.\n\nIn this paper, we present the results of the first"
+        }
+      },
+      "coma_alpha_005": {
+        "nll_mean": 8.1741,
+        "nll_std": 0.7018,
+        "top1_mean": 0.0223,
+        "top5_mean": 0.179,
+        "final_norm_mean": 19.41,
+        "gen_bigram_rep_mean": 0.8571,
+        "gen_ttr_mean": 0.1333,
+        "samples": {
+          "neuro_1": " this.,,,,,,,,,,,,,",
+          "neuro_2": ",,,,,,,,,,,,,,,",
+          "physics_1": ".,,,,,,,,,,,,,,"
+        }
+      },
+      "mech_c_blind_homeostasis": {
+        "nll_mean": 4.0742,
+        "nll_std": 0.7435,
+        "top1_mean": 0.2717,
+        "top5_mean": 0.4811,
+        "final_norm_mean": 19.28,
+        "gen_bigram_rep_mean": 0.0952,
+        "gen_ttr_mean": 0.7778,
+        "samples": {
+          "neuro_1": " the integration of the brain into the brain.ogenous environment.\n\nThe",
+          "neuro_2": " is associated with the thalamocortical network.ogenous thalamocortical",
+          "physics_1": " efficiency. Studios are in the process of building a new, more efficient,"
+        }
+      },
+      "mech_d_sink_aware_homeostasis": {
+        "nll_mean": 4.0274,
+        "nll_std": 0.7643,
+        "top1_mean": 0.278,
+        "top5_mean": 0.4818,
+        "final_norm_mean": 19.31,
+        "gen_bigram_rep_mean": 0.0714,
+        "gen_ttr_mean": 0.8222,
+        "samples": {
+          "neuro_1": " the integration of information and information.ogenous information is not only the information but",
+          "neuro_2": " is associated with the thalamocortical network.ogenous thalamocortical",
+          "physics_1": " efficiency. Studios are in the process of building a new, fast-moving"
+        }
+      },
+      "mech_d_nll_recovery_pct": 99.49
+    },
+    "gpt2": {
+      "arch_description": "GPT-2 Small (12L, Serial, AbsPos, LN)",
+      "n_layers": 12,
+      "lesioned_layers": "L6-L11",
+      "peak_sink_growth_layer": 0,
+      "peak_sink_growth_ratio": 13.10874,
+      "deepest_sink_drop_layer": 11,
+      "deepest_sink_drop_ratio": 0.12182,
+      "late_sink_ratios": {
+        "6": 1.0187,
+        "7": 1.01106,
+        "8": 1.00673,
+        "9": 1.0034,
+        "10": 1.00032,
+        "11": 0.12182
+      },
+      "late_tok_ratios": {
+        "6": 1.12262,
+        "7": 1.15282,
+        "8": 1.20693,
+        "9": 1.25604,
+        "10": 1.4899,
+        "11": 1.83276
+      },
+      "intact": {
+        "nll_mean": 3.6347,
+        "nll_std": 0.9162,
+        "top1_mean": 0.3323,
+        "top5_mean": 0.5514,
+        "final_norm_mean": 8.17,
+        "gen_bigram_rep_mean": 0.0238,
+        "gen_ttr_mean": 0.8889,
+        "samples": {
+          "neuro_1": " processing. The brain is a complex system that is capable of processing complex information",
+          "neuro_2": " is characterized by a loss of the functional connectivity of the thalamocort",
+          "physics_1": " power. But in real life, the dynamical system is a very small"
+        }
+      },
+      "coma_alpha_005": {
+        "nll_mean": 16.8762,
+        "nll_std": 2.3004,
+        "top1_mean": 0.015,
+        "top5_mean": 0.0395,
+        "final_norm_mean": 4.91,
+        "gen_bigram_rep_mean": 0.881,
+        "gen_ttr_mean": 0.0889,
+        "samples": {
+          "neuro_1": "---------------",
+          "neuro_2": "gogogogogo\"\"\"\"\"\"\"\"\"\"",
+          "physics_1": "---------------"
+        }
+      },
+      "mech_c_blind_homeostasis": {
+        "nll_mean": 4.0913,
+        "nll_std": 1.0182,
+        "top1_mean": 0.2738,
+        "top5_mean": 0.5334,
+        "final_norm_mean": 12.27,
+        "gen_bigram_rep_mean": 0.0714,
+        "gen_ttr_mean": 0.7778,
+        "samples": {
+          "neuro_1": " information processing. The information processing centers of the cortex are involved in the processing",
+          "neuro_2": " is accompanied by a loss of the thalamic control of the motor control",
+          "physics_1": " power. The more they are in the system, the more they can be"
+        }
+      },
+      "mech_d_sink_aware_homeostasis": {
+        "nll_mean": 3.6456,
+        "nll_std": 0.9325,
+        "top1_mean": 0.3323,
+        "top5_mean": 0.559,
+        "final_norm_mean": 8.13,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.8889,
+        "samples": {
+          "neuro_1": " processing. The brain is a complex system that is highly interconnected and interconnected.",
+          "neuro_2": " is characterized by a loss of the functional connectivity between the thalamocort",
+          "physics_1": " power. But in practice, the dynamical system is not a system of"
+        }
+      },
+      "mech_d_nll_recovery_pct": 99.92
+    },
+    "EleutherAI/pythia-160m": {
+      "arch_description": "Pythia-160M (12L, Parallel, RoPE, LN)",
+      "n_layers": 12,
+      "lesioned_layers": "L6-L11",
+      "peak_sink_growth_layer": 0,
+      "peak_sink_growth_ratio": 20.28846,
+      "deepest_sink_drop_layer": 10,
+      "deepest_sink_drop_ratio": 0.5283,
+      "late_sink_ratios": {
+        "6": 1.0051,
+        "7": 1.00568,
+        "8": 0.94375,
+        "9": 0.8145,
+        "10": 0.5283,
+        "11": 0.61532
+      },
+      "late_tok_ratios": {
+        "6": 1.12288,
+        "7": 1.26838,
+        "8": 0.9834,
+        "9": 1.09329,
+        "10": 1.08499,
+        "11": 2.94777
+      },
+      "intact": {
+        "nll_mean": 3.6431,
+        "nll_std": 0.8674,
+        "top1_mean": 0.3637,
+        "top5_mean": 0.561,
+        "final_norm_mean": 9.76,
+        "gen_bigram_rep_mean": 0.1429,
+        "gen_ttr_mean": 0.7334,
+        "samples": {
+          "neuro_1": " processing. The brain is a complex system that is composed of a large number",
+          "neuro_2": " is associated with a loss of cortical connectivity. The loss of cortical connectivity is",
+          "physics_1": " efficiency. The problem of finding the optimal solution to the problem of finding the"
+        }
+      },
+      "coma_alpha_005": {
+        "nll_mean": 10.1263,
+        "nll_std": 0.6491,
+        "top1_mean": 0.0,
+        "top5_mean": 0.0532,
+        "final_norm_mean": 9.68,
+        "gen_bigram_rep_mean": 0.1191,
+        "gen_ttr_mean": 0.4667,
+        "samples": {
+          "neuro_1": ". have. and., and.\n the.., clinic,",
+          "neuro_2": ",\n should,\n.\n\n\n (\n[ of..",
+          "physics_1": ". i\n\n of.\n about.,,--,,"
+        }
+      },
+      "mech_c_blind_homeostasis": {
+        "nll_mean": 4.4346,
+        "nll_std": 0.7716,
+        "top1_mean": 0.2817,
+        "top5_mean": 0.4769,
+        "final_norm_mean": 9.57,
+        "gen_bigram_rep_mean": 0.1667,
+        "gen_ttr_mean": 0.6,
+        "samples": {
+          "neuro_1": " the the. nucleotide-binding and oligomer-associating domains of the",
+          "neuro_2": " is the the the-the-the. nucleotide-level.\n\n",
+          "physics_1": " efficiency. nucleotide-binding,.\n\n.\n\n.\n\n"
+        }
+      },
+      "mech_d_sink_aware_homeostasis": {
+        "nll_mean": 3.7119,
+        "nll_std": 0.8692,
+        "top1_mean": 0.3463,
+        "top5_mean": 0.5358,
+        "final_norm_mean": 9.63,
+        "gen_bigram_rep_mean": 0.0238,
+        "gen_ttr_mean": 0.8889,
+        "samples": {
+          "neuro_1": " processing. nucleotide sequences of the brain are known to be of the same order",
+          "neuro_2": " is associated with the loss of the thalamocortical network. nucleotide sequence",
+          "physics_1": " efficiency. nucleotide sequence data are used to identify the most probable sequence of the"
+        }
+      },
+      "mech_d_nll_recovery_pct": 98.94
+    },
+    "Qwen/Qwen2.5-0.5B": {
+      "arch_description": "Qwen2.5-0.5B (24L, GQA, SwiGLU, RMSNorm)",
+      "n_layers": 24,
+      "lesioned_layers": "L12-L23",
+      "peak_sink_growth_layer": 2,
+      "peak_sink_growth_ratio": 64.5769,
+      "deepest_sink_drop_layer": 21,
+      "deepest_sink_drop_ratio": 0.04198,
+      "late_sink_ratios": {
+        "12": 1.00065,
+        "13": 1.00031,
+        "14": 1.00072,
+        "15": 1.00109,
+        "16": 1.00006,
+        "17": 1.00007,
+        "18": 0.99943,
+        "19": 0.99901,
+        "20": 0.9976,
+        "21": 0.04198,
+        "22": 1.06454,
+        "23": 2.37898
+      },
+      "late_tok_ratios": {
+        "12": 1.04877,
+        "13": 1.01073,
+        "14": 1.09033,
+        "15": 1.05808,
+        "16": 1.23644,
+        "17": 1.20766,
+        "18": 1.16962,
+        "19": 1.16464,
+        "20": 1.28976,
+        "21": 1.24478,
+        "22": 1.12849,
+        "23": 0.88499
+      },
+      "intact": {
+        "nll_mean": 2.6334,
+        "nll_std": 1.2686,
+        "top1_mean": 0.4495,
+        "top5_mean": 0.7147,
+        "final_norm_mean": 9.16,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9556,
+        "samples": {
+          "neuro_1": " the ability to perceive and understand the world. Which of the following statements about",
+          "neuro_2": " is associated with the development of postoperative delirium. The thalam",
+          "physics_1": " efficiency. In this paper, we study the dynamics of a dynamical system"
+        }
+      },
+      "coma_alpha_005": {
+        "nll_mean": 23.8984,
+        "nll_std": 0.9908,
+        "top1_mean": 0.0,
+        "top5_mean": 0.0,
+        "final_norm_mean": 7.86,
+        "gen_bigram_rep_mean": 0.9286,
+        "gen_ttr_mean": 0.0667,
+        "samples": {
+          "neuro_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "neuro_2": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "physics_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m"
+        }
+      },
+      "mech_c_blind_homeostasis": {
+        "nll_mean": 11.2954,
+        "nll_std": 2.1459,
+        "top1_mean": 0.0348,
+        "top5_mean": 0.057,
+        "final_norm_mean": 7.77,
+        "gen_bigram_rep_mean": 0.4048,
+        "gen_ttr_mean": 0.4,
+        "samples": {
+          "neuro_1": "战战STM            ",
+          "neuro_2": " 废😉.埚, \\\\,Th,Th.  \\\\ ",
+          "physics_1": ".冲噪, numer removeFromSuperview.        "
+        }
+      },
+      "mech_d_sink_aware_homeostasis": {
+        "nll_mean": 2.65,
+        "nll_std": 1.2855,
+        "top1_mean": 0.4411,
+        "top5_mean": 0.7131,
+        "final_norm_mean": 9.25,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9333,
+        "samples": {
+          "neuro_1": " high-level cognitive processing. Which of the following statements about the human brain is",
+          "neuro_2": " is irreversible. The thalamocortical circuit is a highly complex network",
+          "physics_1": " efficiency. Dynamical systems are systems that evolve over time according to a set"
+        }
+      },
+      "mech_d_nll_recovery_pct": 99.92
+    }
+  },
+  "phase3_snr_and_quantization_frontier": {
+    "directional_noise_sweep": [
+      {
+        "sigma_rel": 0.0,
+        "per_layer_snr_db": Infinity,
+        "nll_mean": 2.65,
+        "nll_std": 1.2855,
+        "top1_mean": 0.4411,
+        "top5_mean": 0.7131,
+        "final_norm_mean": 9.25,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9333,
+        "samples": {
+          "neuro_1": " high-level cognitive processing. Which of the following statements about the human brain is",
+          "neuro_2": " is irreversible. The thalamocortical circuit is a highly complex network",
+          "physics_1": " efficiency. Dynamical systems are systems that evolve over time according to a set"
+        }
+      },
+      {
+        "sigma_rel": 0.01,
+        "per_layer_snr_db": 40.0,
+        "nll_mean": 2.6518,
+        "nll_std": 1.2851,
+        "top1_mean": 0.4565,
+        "top5_mean": 0.7059,
+        "final_norm_mean": 9.15,
+        "gen_bigram_rep_mean": 0.0238,
+        "gen_ttr_mean": 0.8889,
+        "samples": {
+          "neuro_1": " high-level cognitive processing. Which of the following statements about the human brain is",
+          "neuro_2": " is characterized by a reduction in the number of thalamocortical projections",
+          "physics_1": " efficiency. Dynamical systems are chaotic systems that are chaotic in the sense that"
+        }
+      },
+      {
+        "sigma_rel": 0.02,
+        "per_layer_snr_db": 34.0,
+        "nll_mean": 2.6612,
+        "nll_std": 1.2978,
+        "top1_mean": 0.4726,
+        "top5_mean": 0.6891,
+        "final_norm_mean": 9.06,
+        "gen_bigram_rep_mean": 0.0238,
+        "gen_ttr_mean": 0.8889,
+        "samples": {
+          "neuro_1": " processing. Which of the following statements is incorrect?\nA. The human brain",
+          "neuro_2": " is characterized by a reduction in the number of thalamocortical projections",
+          "physics_1": " efficiency. Dynamical systems are chaotic systems that are chaotic in a dynamical"
+        }
+      },
+      {
+        "sigma_rel": 0.05,
+        "per_layer_snr_db": 26.0,
+        "nll_mean": 2.6854,
+        "nll_std": 1.3183,
+        "top1_mean": 0.4893,
+        "top5_mean": 0.6908,
+        "final_norm_mean": 9.0,
+        "gen_bigram_rep_mean": 0.0238,
+        "gen_ttr_mean": 0.8889,
+        "samples": {
+          "neuro_1": " information processing. Which of the following statements about the information processing process in the",
+          "neuro_2": " is characterized by a reduction in the number of thalamic neurons and an",
+          "physics_1": " efficiency. In this paper, we study the dynamical behavior of the Loren"
+        }
+      },
+      {
+        "sigma_rel": 0.1,
+        "per_layer_snr_db": 20.0,
+        "nll_mean": 2.8634,
+        "nll_std": 1.3649,
+        "top1_mean": 0.4734,
+        "top5_mean": 0.6657,
+        "final_norm_mean": 8.9,
+        "gen_bigram_rep_mean": 0.0476,
+        "gen_ttr_mean": 0.8667,
+        "samples": {
+          "neuro_1": " information processing, and the information processing is not limited to the conscious state,",
+          "neuro_2": " is characterized by the absence of afferent and efferent fibers in",
+          "physics_1": " efficiency. A dynamical system is said to be in the chaos regime when"
+        }
+      },
+      {
+        "sigma_rel": 0.15,
+        "per_layer_snr_db": 16.5,
+        "nll_mean": 3.2694,
+        "nll_std": 1.3951,
+        "top1_mean": 0.38,
+        "top5_mean": 0.6275,
+        "final_norm_mean": 8.78,
+        "gen_bigram_rep_mean": 0.0476,
+        "gen_ttr_mean": 0.8667,
+        "samples": {
+          "neuro_1": " information processing, and the information processing is not limited to the information that is",
+          "neuro_2": " is characterized by the presence of a distinct “tumour-like” pattern",
+          "physics_1": " efficiency, and the “chaotic edge” is known to be the boundary"
+        }
+      },
+      {
+        "sigma_rel": 0.25,
+        "per_layer_snr_db": 12.0,
+        "nll_mean": 5.0555,
+        "nll_std": 1.2654,
+        "top1_mean": 0.1507,
+        "top5_mean": 0.3753,
+        "final_norm_mean": 8.48,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9111,
+        "samples": {
+          "neuro_1": " information processing, and the information is dominated by the human brain being a clear",
+          "neuro_2": " is referred to the thalleceptor system, a phenomenon known as th",
+          "physics_1": " stability, for which the orbitors are, in a particular range of values"
+        }
+      },
+      {
+        "sigma_rel": 0.5,
+        "per_layer_snr_db": 6.0,
+        "nll_mean": 11.876,
+        "nll_std": 1.0251,
+        "top1_mean": 0.0,
+        "top5_mean": 0.0144,
+        "final_norm_mean": 7.67,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9778,
+        "samples": {
+          "neuro_1": " ＋ ，eí or：ions from a documentsimes a:",
+          "neuro_2": "un准igiertions numbers,dictsimes a: ipseq",
+          "physics_1": "outtazí in：charsn,dictsimes a: ="
+        }
+      }
+    ],
+    "activation_quantization_sweep": [
+      {
+        "activation_bits": 16,
+        "nll_mean": 2.65,
+        "nll_std": 1.2855,
+        "top1_mean": 0.4411,
+        "top5_mean": 0.7131,
+        "final_norm_mean": 9.25,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9333,
+        "samples": {
+          "neuro_1": " high-level cognitive processing. Which of the following statements about the human brain is",
+          "neuro_2": " is irreversible. The thalamocortical circuit is a highly complex network",
+          "physics_1": " efficiency. Dynamical systems are systems that evolve over time according to a set"
+        }
+      },
+      {
+        "activation_bits": 8,
+        "nll_mean": 2.7138,
+        "nll_std": 1.3411,
+        "top1_mean": 0.4425,
+        "top5_mean": 0.7071,
+        "final_norm_mean": 9.07,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9111,
+        "samples": {
+          "neuro_1": " the ability to make rational judgments. Which of the following statements about the brain",
+          "neuro_2": " is irreversible. The thalamus is the brainstem's relay station for",
+          "physics_1": " efficiency. In this paper, we propose a new dynamical system, which"
+        }
+      },
+      {
+        "activation_bits": 4,
+        "nll_mean": 7.6246,
+        "nll_std": 0.7354,
+        "top1_mean": 0.062,
+        "top5_mean": 0.161,
+        "final_norm_mean": 7.68,
+        "gen_bigram_rep_mean": 0.0238,
+        "gen_ttr_mean": 0.7778,
+        "samples": {
+          "neuro_1": " thent\n㎜ . ( 1 @qq 3 �,No",
+          "neuro_2": " co 0de-ener-ously--m-af--",
+          "physics_1": " range');?>\n1_*\n.G-Soolj.*,.C-0"
+        }
+      },
+      {
+        "activation_bits": 3,
+        "nll_mean": 11.7694,
+        "nll_std": 0.858,
+        "top1_mean": 0.0,
+        "top5_mean": 0.0232,
+        "final_norm_mean": 7.85,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9111,
+        "samples": {
+          "neuro_1": " Pleequential N㎝/lgo.㎏ 1porn ☆  ",
+          "neuro_2": " �unnaahance球ryzell.ϑ℅ ændABCDEFGHIJKLMNOP",
+          "physics_1": " Ces Gibbs().'/ntsw/lgngthANEL≃-  and  O"
+        }
+      },
+      {
+        "activation_bits": 2,
+        "nll_mean": 12.6862,
+        "nll_std": 1.0771,
+        "top1_mean": 0.0225,
+        "top5_mean": 0.056,
+        "final_norm_mean": 7.08,
+        "gen_bigram_rep_mean": 0.0952,
+        "gen_ttr_mean": 0.5333,
+        "samples": {
+          "neuro_1": " the thói thói/stretch/stretch thói小时前(IDC/stretch2 thói franç/stretchирующ/stretch",
+          "neuro_2": " the thói/stretch/stretch thói2 thói franç/stretch (*((titleLabel/stretch/stretch个交易/stretch",
+          "physics_1": " the thói thóigrün/stretch thói btnSave/stretch-deals22222 strchr"
+        }
+      }
+    ]
+  },
+  "phase4_pci_and_criticality_rebound": {
+    "EleutherAI/pythia-70m": {
+      "intact": {
+        "pci": 0.9567,
+        "mean_branching_sigma": 1.0941,
+        "criticality_kappa": 0.9102,
+        "stability": 0.8702,
+        "participation_ratio": 1.1198,
+        "regime": "Critical (Edge of Chaos / Conscious Operating Point)"
+      },
+      "coma_alpha_005": {
+        "pci": 0.8248,
+        "mean_branching_sigma": 0.9416,
+        "criticality_kappa": 0.9433,
+        "stability": 0.0604,
+        "participation_ratio": 1.8144,
+        "regime": "Critical (Edge of Chaos / Conscious Operating Point)"
+      },
+      "homeostatic_recovery": {
+        "pci": 0.8858,
+        "mean_branching_sigma": 1.0728,
+        "criticality_kappa": 0.9298,
+        "stability": 0.942,
+        "participation_ratio": 1.201,
+        "regime": "Critical (Edge of Chaos / Conscious Operating Point)"
+      }
+    },
+    "gpt2": {
+      "intact": {
+        "pci": 0.9727,
+        "mean_branching_sigma": 1.0293,
+        "criticality_kappa": 0.9711,
+        "stability": 0.7135,
+        "participation_ratio": 1.2829,
+        "regime": "Critical (Edge of Chaos / Conscious Operating Point)"
+      },
+      "coma_alpha_005": {
+        "pci": 0.7687,
+        "mean_branching_sigma": 1.12,
+        "criticality_kappa": 0.8869,
+        "stability": 0.0252,
+        "participation_ratio": 1.2082,
+        "regime": "Critical (Edge of Chaos / Conscious Operating Point)"
+      },
+      "homeostatic_recovery": {
+        "pci": 0.9587,
+        "mean_branching_sigma": 1.0172,
+        "criticality_kappa": 0.983,
+        "stability": 0.7157,
+        "participation_ratio": 1.3259,
+        "regime": "Critical (Edge of Chaos / Conscious Operating Point)"
+      }
+    },
+    "EleutherAI/pythia-160m": {
+      "intact": {
+        "pci": 0.9604,
+        "mean_branching_sigma": 1.1081,
+        "criticality_kappa": 0.8976,
+        "stability": 0.8043,
+        "participation_ratio": 1.3874,
+        "regime": "Critical (Edge of Chaos / Conscious Operating Point)"
+      },
+      "coma_alpha_005": {
+        "pci": 0.8404,
+        "mean_branching_sigma": 1.0726,
+        "criticality_kappa": 0.93,
+        "stability": 0.0616,
+        "participation_ratio": 2.0427,
+        "regime": "Critical (Edge of Chaos / Conscious Operating Point)"
+      },
+      "homeostatic_recovery": {
+        "pci": 0.9489,
+        "mean_branching_sigma": 1.0396,
+        "criticality_kappa": 0.9611,
+        "stability": 0.9672,
+        "participation_ratio": 1.6048,
+        "regime": "Critical (Edge of Chaos / Conscious Operating Point)"
+      }
+    },
+    "Qwen/Qwen2.5-0.5B": {
+      "intact": {
+        "pci": 0.926,
+        "mean_branching_sigma": 1.0742,
+        "criticality_kappa": 0.9285,
+        "stability": 0.9057,
+        "participation_ratio": 1.8348,
+        "regime": "Critical (Edge of Chaos / Conscious Operating Point)"
+      },
+      "coma_alpha_005": {
+        "pci": 0.7081,
+        "mean_branching_sigma": 1.22,
+        "criticality_kappa": 0.8026,
+        "stability": 0.0,
+        "participation_ratio": 1.673,
+        "regime": "Supercritical (Runaway / Seizure-like Attractor)"
+      },
+      "homeostatic_recovery": {
+        "pci": 0.935,
+        "mean_branching_sigma": 1.0602,
+        "criticality_kappa": 0.9416,
+        "stability": 0.8981,
+        "participation_ratio": 2.0048,
+        "regime": "Critical (Edge of Chaos / Conscious Operating Point)"
+      }
+    }
+  },
+  "duration_seconds": 150.94
+}

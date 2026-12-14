@@ -1,0 +1,983 @@
+{
+  "experiment": "14_causal_integration_topology_and_necessity",
+  "run_uuid": "79d499cc-62bd-4154-baaf-ebd51643df97",
+  "timestamp": "2026-11-07T17:09:40.126857-03:00",
+  "origin_layers": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "target_layers": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    21,
+    23
+  ],
+  "part1_causal_topology_matrices": {
+    "1_intact_awake": {
+      "description": "Intact Awake",
+      "M_longitudinal": [
+        [
+          0.7521,
+          0.6502,
+          0.609,
+          0.5664,
+          0.4359,
+          0.3888,
+          0.5411
+        ],
+        [
+          0.0,
+          0.9081,
+          0.8267,
+          0.8321,
+          0.628,
+          0.5519,
+          0.7514
+        ],
+        [
+          0.0,
+          0.0,
+          1.1066,
+          1.031,
+          0.7261,
+          0.621,
+          0.8391
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.9177,
+          0.669,
+          0.5757,
+          0.7457
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9297,
+          0.7912,
+          1.0113
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9193,
+          1.0655
+        ]
+      ],
+      "M_broadcast": [
+        [
+          0.09,
+          0.1085,
+          0.1136,
+          0.107,
+          0.1043,
+          0.0954,
+          0.1332
+        ],
+        [
+          0.0,
+          0.0649,
+          0.1024,
+          0.1196,
+          0.1159,
+          0.1039,
+          0.1383
+        ],
+        [
+          0.0,
+          0.0,
+          0.0718,
+          0.081,
+          0.0782,
+          0.0696,
+          0.0953
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0487,
+          0.052,
+          0.0471,
+          0.0663
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.043,
+          0.0378,
+          0.0579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0285,
+          0.0511
+        ]
+      ],
+      "topological_similarity_longitudinal": 1.0,
+      "topological_similarity_broadcast": 1.0,
+      "deep_internal_long_gain_L12_L21": 0.6786,
+      "deep_internal_broad_gain_L12_L21": 0.0456,
+      "terminal_readout_gain_L12_to_L23": 0.7457
+    },
+    "2_deep_coma_type_a": {
+      "description": "Deep Coma (Type A, alpha=0.05)",
+      "M_longitudinal": [
+        [
+          0.7521,
+          0.6502,
+          0.609,
+          0.2826,
+          0.073,
+          0.0416,
+          0.0159
+        ],
+        [
+          0.0,
+          0.9081,
+          0.8267,
+          0.4089,
+          0.0731,
+          0.0439,
+          0.0141
+        ],
+        [
+          0.0,
+          0.0,
+          1.1066,
+          0.4794,
+          0.0952,
+          0.0522,
+          0.0195
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.5147,
+          0.0958,
+          0.0536,
+          0.0165
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.8242,
+          0.4092,
+          0.1414
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.2232,
+          0.4694
+        ]
+      ],
+      "M_broadcast": [
+        [
+          0.09,
+          0.1085,
+          0.1136,
+          0.2402,
+          0.4284,
+          0.2799,
+          0.1171
+        ],
+        [
+          0.0,
+          0.0649,
+          0.1024,
+          0.2833,
+          0.5036,
+          0.3582,
+          0.1497
+        ],
+        [
+          0.0,
+          0.0,
+          0.0718,
+          0.265,
+          0.4835,
+          0.3234,
+          0.1321
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.3682,
+          0.6055,
+          0.4138,
+          0.1474
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.7912,
+          0.6484,
+          0.2129
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0709,
+          0.635
+        ]
+      ],
+      "topological_similarity_longitudinal": 0.795,
+      "topological_similarity_broadcast": 0.6343,
+      "deep_internal_long_gain_L12_L21": 0.1862,
+      "deep_internal_broad_gain_L12_L21": 0.5559,
+      "terminal_readout_gain_L12_to_L23": 0.0165
+    },
+    "3_autonomous_homeostatic": {
+      "description": "Autonomous Homeostatic Recovery",
+      "M_longitudinal": [
+        [
+          0.7521,
+          0.6502,
+          0.609,
+          0.5563,
+          0.4242,
+          0.3357,
+          0.5848
+        ],
+        [
+          0.0,
+          0.9081,
+          0.8267,
+          0.8114,
+          0.5956,
+          0.4581,
+          0.7914
+        ],
+        [
+          0.0,
+          0.0,
+          1.1066,
+          0.9956,
+          0.6875,
+          0.515,
+          0.8332
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.8983,
+          0.635,
+          0.4699,
+          0.7428
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9389,
+          0.7218,
+          1.0715
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.8456,
+          1.0864
+        ]
+      ],
+      "M_broadcast": [
+        [
+          0.09,
+          0.1085,
+          0.1136,
+          0.1058,
+          0.1103,
+          0.0937,
+          0.156
+        ],
+        [
+          0.0,
+          0.0649,
+          0.1024,
+          0.1168,
+          0.1236,
+          0.1033,
+          0.1758
+        ],
+        [
+          0.0,
+          0.0,
+          0.0718,
+          0.0791,
+          0.0844,
+          0.0729,
+          0.1256
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0463,
+          0.0551,
+          0.0469,
+          0.0853
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0483,
+          0.0397,
+          0.074
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0488,
+          0.1172
+        ]
+      ],
+      "topological_similarity_longitudinal": 0.9984,
+      "topological_similarity_broadcast": 0.9867,
+      "deep_internal_long_gain_L12_L21": 0.6089,
+      "deep_internal_broad_gain_L12_L21": 0.0472,
+      "terminal_readout_gain_L12_to_L23": 0.7428
+    },
+    "4_covert_integration_cmd": {
+      "description": "Covert Integration (L22-L23 Blocked)",
+      "M_longitudinal": [
+        [
+          0.7521,
+          0.6502,
+          0.609,
+          0.5563,
+          0.4242,
+          0.3357,
+          0.2291
+        ],
+        [
+          0.0,
+          0.9081,
+          0.8267,
+          0.8114,
+          0.5956,
+          0.4581,
+          0.3638
+        ],
+        [
+          0.0,
+          0.0,
+          1.1066,
+          0.9956,
+          0.6875,
+          0.515,
+          0.3716
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.8983,
+          0.635,
+          0.4699,
+          0.3527
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9389,
+          0.7218,
+          0.3185
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.8456,
+          0.7486
+        ]
+      ],
+      "M_broadcast": [
+        [
+          0.09,
+          0.1085,
+          0.1136,
+          0.1058,
+          0.1103,
+          0.0937,
+          0.0913
+        ],
+        [
+          0.0,
+          0.0649,
+          0.1024,
+          0.1168,
+          0.1236,
+          0.1033,
+          0.1041
+        ],
+        [
+          0.0,
+          0.0,
+          0.0718,
+          0.0791,
+          0.0844,
+          0.0729,
+          0.094
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0463,
+          0.0551,
+          0.0469,
+          0.0596
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0483,
+          0.0397,
+          0.0524
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0488,
+          0.0937
+        ]
+      ],
+      "topological_similarity_longitudinal": 0.966,
+      "topological_similarity_broadcast": 0.9869,
+      "deep_internal_long_gain_L12_L21": 0.6089,
+      "deep_internal_broad_gain_L12_L21": 0.0472,
+      "terminal_readout_gain_L12_to_L23": 0.3527
+    },
+    "5_directional_scramble_type_c": {
+      "description": "Directional Scramble (Type C)",
+      "M_longitudinal": [
+        [
+          0.7521,
+          0.6502,
+          0.6076,
+          0.9136,
+          1.0652,
+          1.0062,
+          1.0927
+        ],
+        [
+          0.0,
+          0.9081,
+          0.8259,
+          1.0498,
+          1.1637,
+          1.0894,
+          1.1701
+        ],
+        [
+          0.0,
+          0.0,
+          1.1063,
+          1.2872,
+          1.3629,
+          1.2989,
+          1.3655
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.1541,
+          1.2433,
+          1.1927,
+          1.2536
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.1538,
+          1.1201,
+          1.1796
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9846,
+          1.0705
+        ]
+      ],
+      "M_broadcast": [
+        [
+          0.09,
+          0.1085,
+          0.1137,
+          0.3123,
+          0.4287,
+          0.4726,
+          0.5527
+        ],
+        [
+          0.0,
+          0.0649,
+          0.1023,
+          0.3686,
+          0.5086,
+          0.599,
+          0.6834
+        ],
+        [
+          0.0,
+          0.0,
+          0.0719,
+          0.4611,
+          0.6166,
+          0.7131,
+          0.7998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.392,
+          0.5607,
+          0.5987,
+          0.6789
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1526,
+          0.179,
+          0.2393
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0992,
+          0.1553
+        ]
+      ],
+      "topological_similarity_longitudinal": 0.9623,
+      "topological_similarity_broadcast": 0.8419,
+      "deep_internal_long_gain_L12_L21": 1.1854,
+      "deep_internal_broad_gain_L12_L21": 0.4461,
+      "terminal_readout_gain_L12_to_L23": 1.2536
+    },
+    "6_passive_identity_freeze": {
+      "description": "Passive Identity Freeze (Sublayers Muted)",
+      "M_longitudinal": [
+        [
+          0.7521,
+          0.6502,
+          0.6345,
+          0.6306,
+          0.6219,
+          0.6195,
+          1.0089
+        ],
+        [
+          0.0,
+          0.9081,
+          0.8693,
+          0.8641,
+          0.8533,
+          0.8512,
+          1.3216
+        ],
+        [
+          0.0,
+          0.0,
+          1.1333,
+          1.1263,
+          1.1183,
+          1.1201,
+          1.5236
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.9912,
+          0.982,
+          0.9828,
+          1.5207
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9913,
+          0.9937,
+          1.4546
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0019,
+          1.5271
+        ]
+      ],
+      "M_broadcast": [
+        [
+          0.09,
+          0.1085,
+          0.1141,
+          0.1123,
+          0.1105,
+          0.1101,
+          0.2555
+        ],
+        [
+          0.0,
+          0.0649,
+          0.0936,
+          0.0918,
+          0.0902,
+          0.09,
+          0.297
+        ],
+        [
+          0.0,
+          0.0,
+          0.0631,
+          0.062,
+          0.0608,
+          0.0608,
+          0.1733
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0018,
+          0.0023,
+          0.0025,
+          0.0969
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0014,
+          0.0016,
+          0.0583
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.001,
+          0.0772
+        ]
+      ],
+      "topological_similarity_longitudinal": 0.9734,
+      "topological_similarity_broadcast": 0.9075,
+      "deep_internal_long_gain_L12_L21": 0.9862,
+      "deep_internal_broad_gain_L12_L21": 0.0021,
+      "terminal_readout_gain_L12_to_L23": 1.5207
+    }
+  },
+  "part2_position_and_manifold_invariance": {
+    "pos1_random": {
+      "intact": {
+        "gain_L12_to_L21_long": 0.5417,
+        "gain_L12_to_L21_broad": 0.0356
+      },
+      "coma": {
+        "gain_L12_to_L21_long": 0.0487,
+        "gain_L12_to_L21_broad": 0.4335
+      },
+      "autonomous": {
+        "gain_L12_to_L21_long": 0.4375,
+        "gain_L12_to_L21_broad": 0.0368
+      }
+    },
+    "pos3_random": {
+      "intact": {
+        "gain_L12_to_L21_long": 0.5431,
+        "gain_L12_to_L21_broad": 0.082
+      },
+      "coma": {
+        "gain_L12_to_L21_long": 0.0088,
+        "gain_L12_to_L21_broad": 0.1896
+      },
+      "autonomous": {
+        "gain_L12_to_L21_long": 0.4791,
+        "gain_L12_to_L21_broad": 0.0747
+      }
+    },
+    "pos5_random": {
+      "intact": {
+        "gain_L12_to_L21_long": 0.5519,
+        "gain_L12_to_L21_broad": 0.0359
+      },
+      "coma": {
+        "gain_L12_to_L21_long": 0.0044,
+        "gain_L12_to_L21_broad": 0.1012
+      },
+      "autonomous": {
+        "gain_L12_to_L21_long": 0.5205,
+        "gain_L12_to_L21_broad": 0.0383
+      }
+    },
+    "pos1_on_manifold": {
+      "intact": {
+        "gain_L12_to_L21_long": 0.7793,
+        "gain_L12_to_L21_broad": 0.0382
+      },
+      "coma": {
+        "gain_L12_to_L21_long": 0.0414,
+        "gain_L12_to_L21_broad": 0.3443
+      },
+      "autonomous": {
+        "gain_L12_to_L21_long": 0.6222,
+        "gain_L12_to_L21_broad": 0.0419
+      }
+    },
+    "pos3_on_manifold": {
+      "intact": {
+        "gain_L12_to_L21_long": 0.7202,
+        "gain_L12_to_L21_broad": 0.0501
+      },
+      "coma": {
+        "gain_L12_to_L21_long": 0.013,
+        "gain_L12_to_L21_broad": 0.2295
+      },
+      "autonomous": {
+        "gain_L12_to_L21_long": 0.617,
+        "gain_L12_to_L21_broad": 0.0556
+      }
+    }
+  },
+  "part3_shifted_and_random_blockade_controls": {
+    "early_5L_L2_L6": {
+      "layers": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "intact": {
+        "nll_under_blockade": 8.6215,
+        "top1_under_blockade": 0.0571
+      },
+      "autonomous": {
+        "nll_under_blockade": 9.4007,
+        "top1_under_blockade": 0.0357
+      }
+    },
+    "mid_5L_L8_L12": {
+      "layers": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "intact": {
+        "nll_under_blockade": 2.975,
+        "top1_under_blockade": 0.3846
+      },
+      "autonomous": {
+        "nll_under_blockade": 6.2849,
+        "top1_under_blockade": 0.1561
+      }
+    },
+    "deep_5L_L14_L18": {
+      "layers": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "intact": {
+        "nll_under_blockade": 4.046,
+        "top1_under_blockade": 0.2462
+      },
+      "autonomous": {
+        "nll_under_blockade": 4.8632,
+        "top1_under_blockade": 0.2392
+      }
+    },
+    "random_5L_seed1": {
+      "layers": [
+        1,
+        7,
+        13,
+        17,
+        20
+      ],
+      "intact": {
+        "nll_under_blockade": 8.4566,
+        "top1_under_blockade": 0.0208
+      },
+      "autonomous": {
+        "nll_under_blockade": 9.1235,
+        "top1_under_blockade": 0.0333
+      }
+    },
+    "random_5L_seed2": {
+      "layers": [
+        3,
+        6,
+        11,
+        15,
+        19
+      ],
+      "intact": {
+        "nll_under_blockade": 4.1592,
+        "top1_under_blockade": 0.3492
+      },
+      "autonomous": {
+        "nll_under_blockade": 6.1567,
+        "top1_under_blockade": 0.1799
+      }
+    },
+    "random_5L_seed3": {
+      "layers": [
+        2,
+        9,
+        14,
+        16,
+        20
+      ],
+      "intact": {
+        "nll_under_blockade": 7.1796,
+        "top1_under_blockade": 0.0823
+      },
+      "autonomous": {
+        "nll_under_blockade": 7.039,
+        "top1_under_blockade": 0.1189
+      }
+    }
+  },
+  "part4_causal_necessity_interventions": {
+    "autonomous_uninterrupted": {
+      "description": "Autonomous Homeostasis Uninterrupted (Full Causal Path)",
+      "nll_mean": 2.7631,
+      "nll_std": 1.3658,
+      "top1_mean": 0.4662,
+      "top5_mean": 0.7089,
+      "gen_bigram_rep_mean": 0.0893,
+      "gen_ttr_mean": 0.8,
+      "samples": {
+        "neuro_1": " flexible adaptation. Innate instincts are innately wired to innately innately",
+        "neuro_2": " is refractory to anesthesia. Cortiocytes are spared from anesthesia. Cort",
+        "physics_1": " tractability. Chaotic dynamical systems are chaotic in the limit chaotic in",
+        "physics_2": " increases.\nEntropy is the measure of the disorder of macrostates. Disorder is"
+      }
+    },
+    "sever_attn_routing_L14_L18": {
+      "description": "Autonomous Homeostasis + Sever Cross-Token Attention in L14-L18",
+      "nll_mean": 3.4081,
+      "nll_std": 1.2128,
+      "top1_mean": 0.3368,
+      "top5_mean": 0.6065,
+      "gen_bigram_rep_mean": 0.0893,
+      "gen_ttr_mean": 0.8333,
+      "samples": {
+        "neuro_1": " leaps. Deductive inferences are deduction. Deductive inferences are in",
+        "neuro_2": " is refractory to benzodiazepines. Diazepam is effective in",
+        "physics_1": " overhead. Chaos theory predicts the onset of chaos in a dynamical system.",
+        "physics_2": " returns to its initial state. Frozen thermodynamics is Morse theory. ...\\nThe"
+      }
+    },
+    "sever_mlp_transform_L14_L18": {
+      "description": "Autonomous Homeostasis + Sever MLP Transformation in L14-L18",
+      "nll_mean": 4.2138,
+      "nll_std": 1.5109,
+      "top1_mean": 0.2559,
+      "top5_mean": 0.5077,
+      "gen_bigram_rep_mean": 0.3571,
+      "gen_ttr_mean": 0.5333,
+      "samples": {
+        "neuro_1": " orchestration. Indian ash ashamicus, ash stone, ash stone,",
+        "neuro_2": " is alloaptic. Cortogenesis, Cortogenesis, Cortogenesis, Cortogenesis",
+        "physics_1": " tractability. Chaologists, chaos enthusiasts, and chaos enthusiasts, are wrestling",
+        "physics_2": " reach zero.熵熵,熵,熵,熵,熵,熵"
+      }
+    },
+    "scramble_direction_L16": {
+      "description": "Autonomous Homeostasis + Norm-Preserving Directional Scramble at L16 Only",
+      "nll_mean": 12.9116,
+      "nll_std": 1.9909,
+      "top1_mean": 0.0,
+      "top5_mean": 0.0312,
+      "gen_bigram_rep_mean": 0.0179,
+      "gen_ttr_mean": 0.8166,
+      "samples": {
+        "neuro_1": " my3 %.魇骜使我 me N K M, Market/ intmarket",
+        "neuro_2": " I\n I I I. fr n嗟 I- disc is4疳",
+        "physics_1": "encial up suck suck self but { R,, - del up - /",
+        "physics_2": "了我的_PAD no  Imall Iister;\n了我的 dél up ExistingNotFound I"
+      }
+    }
+  },
+  "duration_seconds": 202.42
+}

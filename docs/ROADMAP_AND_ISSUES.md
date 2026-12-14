@@ -4,14 +4,16 @@ This document outlines completed scientific milestones and ready-to-open GitHub 
 
 ---
 
-## 🏆 Completed Scientific Milestones (ComaBench v0.3)
+## 🏆 Completed Scientific Milestones (ComaBench v0.3 – v0.5)
 
 - [x] **Casali 2D Spatiotemporal PCI Algorithm** (`src/metrics/pci.py`): Full spatial-temporal normalization $C \times T$ with non-parametric empirical noise thresholding ($\theta_{p99}$).
 - [x] **Dose-Response $\alpha$-Sweep**: 10-point fine-grained ablation ($\alpha \in [1.0, 0.0]$) mapping $PCI(\alpha)$, $PPL(\alpha)$, and $Acc(\alpha)$.
-- [x] **Cross-Architecture Validation**: Validated on OpenAI GPT-2 (124M) and EleutherAI Pythia-160M (160M, RoPE) across multiple seeds ($N=3$).
-- [x] **Anatomical Controls**: Early (L0–5) vs Late (L6–11) damping double dissociation.
-- [x] **Neuromodulatory & Re-ignition Demarcation**: Difference-in-means steering vs isotropic sham control, clearly delineating the limits of in-silico DBS.
+- [x] **Cross-Architecture Validation**: Validated on OpenAI GPT-2 (124M), EleutherAI Pythia-70M, Pythia-160M, and Qwen2.5-0.5B (494M).
+- [x] **Anatomical Controls**: Early vs. Late damping double dissociation and random-subset controls.
+- [x] **Neuromodulatory & Re-ignition Demarcation**: Difference-in-means steering vs. isotropic sham control, clearly delineating the limits of static in-silico DBS.
 - [x] **MIT License Declaration & Release Tag `v0.3-comabench`**.
+- [x] **Modern Architecture Scaling (`Qwen/Qwen2.5-0.5B`) & Causal Rescue (`v0.4`)**: Validated 24-layer SwiGLU/RMSNorm scaling, Intervention Type A vs. Type B carrier preservation, stochastic attractor stability, and multi-domain dynamic activation patching (`experiments/06_qwen_scaling_benchmark.py`, `experiments/07_peer_review_controls_qwen.py`).
+- [x] **Autonomous Homeostatic Regulation, 2D Causal Topology ($M_{ij}$) & Out-of-Sample Low-Rank ($k=128$) Subspace Transfer (`v0.5`, `EXP-08` to `EXP-16`)**: Demonstrated calibration-free online recovery across 3 architectural families, dissociation between internal causal topology (`FrobSim = 93.5%`) and terminal linguistic readout (`Top-1 = 0%`), $2\times 2$ synergistic interaction between norm and direction (`+46.6 pp` Top-1), norm-locked selective sublayer rescue, and out-of-sample transfer of a frozen $k=128$ ($14.3\%$ hidden dims) subspace (`docs/EXPERIMENT_06_REPORT.md`).
 
 ---
 

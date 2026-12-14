@@ -1,0 +1,176 @@
+[
+ {
+  "name": "exp25_qwen05b_intact_residual_a0.30_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/25_awakening_scorecard.py",
+   "--model",
+   "Qwen/Qwen2.5-0.5B",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16",
+   "--lesions",
+   "intact",
+   "residual_a0.30"
+  ]
+ },
+ {
+  "name": "exp25_qwen05b_scramble_a0.05_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/25_awakening_scorecard.py",
+   "--model",
+   "Qwen/Qwen2.5-0.5B",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16",
+   "--lesions",
+   "scramble_a0.05"
+  ]
+ },
+ {
+  "name": "exp25_qwen05b_heads_half_ablated_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/25_awakening_scorecard.py",
+   "--model",
+   "Qwen/Qwen2.5-0.5B",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16",
+   "--lesions",
+   "heads_half_ablated"
+  ]
+ },
+ {
+  "name": "exp25_qwen05b_athalamic_g4_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/25_awakening_scorecard.py",
+   "--model",
+   "Qwen/Qwen2.5-0.5B",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16",
+   "--lesions",
+   "athalamic_g4"
+  ]
+ },
+ {
+  "name": "exp25_qwen05b_axonal_p0.5_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/25_awakening_scorecard.py",
+   "--model",
+   "Qwen/Qwen2.5-0.5B",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16",
+   "--lesions",
+   "axonal_p0.5"
+  ]
+ },
+ {
+  "name": "exp26_reawakening_fp16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/26_reawakening_credence.py",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "float16"
+  ]
+ },
+ {
+  "name": "exp25_qwen15b_intact_residual_a0.30_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/25_awakening_scorecard.py",
+   "--model",
+   "Qwen/Qwen2.5-1.5B",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16",
+   "--lesions",
+   "intact",
+   "residual_a0.30"
+  ]
+ },
+ {
+  "name": "exp25_qwen15b_scramble_a0.05_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/25_awakening_scorecard.py",
+   "--model",
+   "Qwen/Qwen2.5-1.5B",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16",
+   "--lesions",
+   "scramble_a0.05"
+  ]
+ },
+ {
+  "name": "exp25_qwen15b_heads_half_ablated_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/25_awakening_scorecard.py",
+   "--model",
+   "Qwen/Qwen2.5-1.5B",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16",
+   "--lesions",
+   "heads_half_ablated"
+  ]
+ },
+ {
+  "name": "exp25_qwen15b_athalamic_g4_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/25_awakening_scorecard.py",
+   "--model",
+   "Qwen/Qwen2.5-1.5B",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16",
+   "--lesions",
+   "athalamic_g4"
+  ]
+ },
+ {
+  "name": "exp25_qwen15b_axonal_p0.5_bf16",
+  "device": "cuda",
+  "threads": 2,
+  "cmd": [
+   "experiments/25_awakening_scorecard.py",
+   "--model",
+   "Qwen/Qwen2.5-1.5B",
+   "--prefer",
+   "cuda",
+   "--gpu-dtype",
+   "bfloat16",
+   "--lesions",
+   "axonal_p0.5"
+  ]
+ }
+]

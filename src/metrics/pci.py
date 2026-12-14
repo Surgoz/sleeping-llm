@@ -57,6 +57,9 @@ def compute_evoked_response(
     """
     Isolates the causal perturbational response (analogous to Transcranial Evoked Potentials - TEPs).
     Delta H = H_perturbed - H_baseline
+
+    The baseline MUST be the unpulsed pass under the same interventions (PR #1); for
+    transformer models use src.metrics.evoked.paired_evoked_response, which does this.
     Shape: (channels/layers, timesteps)
     """
     return perturbed_trajectory - baseline_trajectory
@@ -97,10 +100,15 @@ def compute_casali_pci(
     evoked_matrix: np.ndarray,
     baseline_noise: Optional[np.ndarray] = None,
     significance_percentile: float = 99.0,
-    min_activation_rate: float = 0.015
+    min_activation_rate: float = 0.015,
+    clip: bool = True
 ) -> float:
     """
     Computes the authentic 2D Spatiotemporal Perturbational Complexity Index (PCI).
+
+    Note: for short matrices the asymptotic normalisation c_max can be smaller than
+    the observed LZ76 count, giving raw values > 1. With clip=True (legacy default)
+    they are clipped to 1.0, which hides saturation; pass clip=False to report it.
 
     Args:
         evoked_matrix: 2D array of shape (num_channels/layers, num_timesteps).
@@ -148,7 +156,7 @@ def compute_casali_pci(
         return 0.0
 
     pci = c / c_max
-    return float(np.clip(pci, 0.0, 1.0))
+    return float(np.clip(pci, 0.0, 1.0)) if clip else float(pci)
 
 
 def compute_pci(
@@ -158,3 +166,25 @@ def compute_pci(
 ) -> float:
     """Legacy backward-compatibility alias redirecting to compute_casali_pci."""
     return compute_casali_pci(activation_matrix, baseline_noise=baseline_noise, **kwargs)
+
+
+def lempel_ziv_76_fast(binary_string: str) -> int:
+    """
+    Same count as `lempel_ziv_76` (exhaustive LZ76 parsing), computed with C-level substring
+    search plus binary search on the phrase length. Valid because reproducibility is monotone:
+    if s[i:i+k] occurs in s[:i+k-1], then s[i:i+k-1] occurs in s[:i+k-2].
+    """
+    s = binary_string
+    n = len(s)
+    i, c = 0, 0
+    while i < n:
+        lo, hi = 0, n - i            # largest reproducible length in [lo, hi]
+        while lo < hi:
+            mid = (lo + hi + 1) // 2
+            if s.find(s[i:i + mid], 0, i + mid - 1) != -1:   # bounded search, no copy of the prefix
+                lo = mid
+            else:
+                hi = mid - 1
+        c += 1
+        i += lo + 1
+    return c

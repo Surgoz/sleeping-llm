@@ -1,0 +1,677 @@
+{
+  "experiment": "11_cross_arch_autonomous_and_tuned_baselines",
+  "run_uuid": "390d8bb0-329c-49cb-9175-b6ebf208ac10",
+  "timestamp": "2026-11-07T16:20:20.116765-03:00",
+  "part1_cross_architecture_autonomous_recovery_20_prompts": {
+    "EleutherAI/pythia-70m": {
+      "family": "Pythia (Parallel RoPE LN)",
+      "n_layers": 6,
+      "lesion_layers": "L3-L5",
+      "upstream_estimation_layers": "L1-L2",
+      "estimated_online_growth": 1.325,
+      "intact_20_prompts": {
+        "nll_mean": 3.3304,
+        "nll_std": 1.0256,
+        "top1_mean": 0.3862,
+        "top5_mean": 0.5969,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.85,
+        "samples": {
+          "neuro_1": " the integration of information and information.\n\nThe brain is a complex system",
+          "neuro_2": " is characterized by the activation of the thalamocortical network.\n\n",
+          "physics_1": " efficiency.\n\nIn this paper, we present the results of the first",
+          "physics_2": " equals the total entropy of the system.\n\nThe second law of therm"
+        }
+      },
+      "coma_20_prompts": {
+        "nll_mean": 7.8814,
+        "nll_std": 0.9662,
+        "top1_mean": 0.0111,
+        "top5_mean": 0.1901,
+        "gen_bigram_rep_mean": 0.6964,
+        "gen_ttr_mean": 0.2,
+        "samples": {
+          "neuro_1": " this.,,,,,,,,,,,,,",
+          "neuro_2": ",,,,,,,,,,,,,,,",
+          "physics_1": ".,,,,,,,,,,,,,,",
+          "physics_2": " now,, and,\n,\n\n.,,\n a,"
+        }
+      },
+      "calibrated_20_prompts": {
+        "nll_mean": 3.3556,
+        "nll_std": 1.0111,
+        "top1_mean": 0.3753,
+        "top5_mean": 0.5969,
+        "gen_bigram_rep_mean": 0.0714,
+        "gen_ttr_mean": 0.7833,
+        "samples": {
+          "neuro_1": " the integration of information and information.ogenous information is not only the information but",
+          "neuro_2": " is associated with the thalamocortical network.ogenous thalamocortical",
+          "physics_1": " efficiency. Studios are in the process of building a new, fast-moving",
+          "physics_2": " equals the total entropy of the system.ogenous system is the system of equations"
+        }
+      },
+      "autonomous_20_prompts": {
+        "nll_mean": 3.3833,
+        "nll_std": 1.0605,
+        "top1_mean": 0.3816,
+        "top5_mean": 0.5802,
+        "gen_bigram_rep_mean": 0.0893,
+        "gen_ttr_mean": 0.8,
+        "samples": {
+          "neuro_1": " integration.ogenous neural networks are used to study the brain's neural networks and",
+          "neuro_2": " is characterized by the activation of the cortical regions and the activation of the cortical",
+          "physics_1": " efficiency. Studios, in the early days of the 1970s, were the",
+          "physics_2": " exists in the system.ogenous and exogenous substances are not considered as the main"
+        }
+      },
+      "autonomous_relative_nll_recovery_pct": 98.84
+    },
+    "EleutherAI/pythia-160m": {
+      "family": "Pythia (Parallel RoPE LN)",
+      "n_layers": 12,
+      "lesion_layers": "L6-L11",
+      "upstream_estimation_layers": "L3-L5",
+      "estimated_online_growth": 1.0436,
+      "intact_20_prompts": {
+        "nll_mean": 2.9293,
+        "nll_std": 1.0747,
+        "top1_mean": 0.4628,
+        "top5_mean": 0.6519,
+        "gen_bigram_rep_mean": 0.1071,
+        "gen_ttr_mean": 0.7667,
+        "samples": {
+          "neuro_1": " processing. The brain is a complex system that is composed of a large number",
+          "neuro_2": " is associated with a loss of cortical connectivity. The loss of cortical connectivity is",
+          "physics_1": " efficiency. The problem of finding the optimal solution to the problem of finding the",
+          "physics_2": " increases with the number of particles. The entropy of a system is the sum"
+        }
+      },
+      "coma_20_prompts": {
+        "nll_mean": 9.6945,
+        "nll_std": 1.0181,
+        "top1_mean": 0.0146,
+        "top5_mean": 0.0847,
+        "gen_bigram_rep_mean": 0.0893,
+        "gen_ttr_mean": 0.5,
+        "samples": {
+          "neuro_1": ". have. and., and.\n the.., clinic,",
+          "neuro_2": ",\n should,\n.\n\n\n (\n[ of..",
+          "physics_1": ". i\n\n of.\n about.,,--,,",
+          "physics_2": ". should,\n of (,--\n\" of and.-"
+        }
+      },
+      "calibrated_20_prompts": {
+        "nll_mean": 3.0038,
+        "nll_std": 1.0885,
+        "top1_mean": 0.4229,
+        "top5_mean": 0.6393,
+        "gen_bigram_rep_mean": 0.0357,
+        "gen_ttr_mean": 0.85,
+        "samples": {
+          "neuro_1": " processing. nucleotide sequences of the brain are known to be of the same order",
+          "neuro_2": " is associated with the loss of the thalamocortical network. nucleotide sequence",
+          "physics_1": " efficiency. nucleotide sequence data are used to identify the most probable sequence of the",
+          "physics_2": " increases with the temperature. nucleotide, and the entropy of the system increases with"
+        }
+      },
+      "autonomous_20_prompts": {
+        "nll_mean": 3.2244,
+        "nll_std": 1.1119,
+        "top1_mean": 0.4076,
+        "top5_mean": 0.6275,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.8,
+        "samples": {
+          "neuro_1": " the ability to process and integrate information. nucleotide sequences are the data that are",
+          "neuro_2": " is the result of the theamnestic-sensory-motor-",
+          "physics_1": " efficiency. nucleotide-binding, and in the case of the G-quad",
+          "physics_2": " is the same as the entropy of the system itself. nucleotide.\n\n"
+        }
+      },
+      "autonomous_relative_nll_recovery_pct": 95.64
+    },
+    "gpt2": {
+      "family": "GPT-2 (Serial AbsPos LN)",
+      "n_layers": 12,
+      "lesion_layers": "L6-L11",
+      "upstream_estimation_layers": "L3-L5",
+      "estimated_online_growth": 1.0834,
+      "intact_20_prompts": {
+        "nll_mean": 2.9872,
+        "nll_std": 1.0364,
+        "top1_mean": 0.3893,
+        "top5_mean": 0.6727,
+        "gen_bigram_rep_mean": 0.0357,
+        "gen_ttr_mean": 0.8334,
+        "samples": {
+          "neuro_1": " processing. The brain is a complex system that is capable of processing complex information",
+          "neuro_2": " is characterized by a loss of the functional connectivity of the thalamocort",
+          "physics_1": " power. But in real life, the dynamical system is a very small",
+          "physics_2": " increases with the entropy of the system. The entropy of a system is the"
+        }
+      },
+      "coma_20_prompts": {
+        "nll_mean": 16.0095,
+        "nll_std": 2.1625,
+        "top1_mean": 0.0175,
+        "top5_mean": 0.0723,
+        "gen_bigram_rep_mean": 0.8929,
+        "gen_ttr_mean": 0.0833,
+        "samples": {
+          "neuro_1": "---------------",
+          "neuro_2": "gogogogogo\"\"\"\"\"\"\"\"\"\"",
+          "physics_1": "---------------",
+          "physics_2": "---------------"
+        }
+      },
+      "calibrated_20_prompts": {
+        "nll_mean": 2.9766,
+        "nll_std": 1.0522,
+        "top1_mean": 0.3955,
+        "top5_mean": 0.662,
+        "gen_bigram_rep_mean": 0.0179,
+        "gen_ttr_mean": 0.8333,
+        "samples": {
+          "neuro_1": " processing. The brain is a complex system that is highly interconnected and interconnected.",
+          "neuro_2": " is characterized by a loss of the functional connectivity between the thalamocort",
+          "physics_1": " power. But in practice, the dynamical system is not a system of",
+          "physics_2": " increases with the entropy of the system. The entropy of a system is the"
+        }
+      },
+      "autonomous_20_prompts": {
+        "nll_mean": 3.0884,
+        "nll_std": 1.0932,
+        "top1_mean": 0.3658,
+        "top5_mean": 0.6447,
+        "gen_bigram_rep_mean": 0.0714,
+        "gen_ttr_mean": 0.8,
+        "samples": {
+          "neuro_1": " information processing. The information processing process is thought to be the basis of the",
+          "neuro_2": " is accompanied by a loss of the thalamic-parietal-par",
+          "physics_1": " power. The more they are in equilibrium, the more they can be used",
+          "physics_2": " increases with the entropy of the system. The entropy of a system is the"
+        }
+      },
+      "autonomous_relative_nll_recovery_pct": 99.22
+    },
+    "Qwen/Qwen2.5-0.5B": {
+      "family": "Qwen2.5 (Serial GQA SwiGLU RMSNorm)",
+      "n_layers": 24,
+      "lesion_layers": "L12-L23",
+      "upstream_estimation_layers": "L6-L11",
+      "estimated_online_growth": 1.0337,
+      "intact_20_prompts": {
+        "nll_mean": 2.1639,
+        "nll_std": 1.2763,
+        "top1_mean": 0.5237,
+        "top5_mean": 0.7658,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9333,
+        "samples": {
+          "neuro_1": " the ability to perceive and understand the world. Which of the following statements about",
+          "neuro_2": " is associated with the development of postoperative delirium. The thalam",
+          "physics_1": " efficiency. In this paper, we study the dynamics of a dynamical system",
+          "physics_2": " remains constant. Is this statement correct?\nA. Correct\nB. Incorrect"
+        }
+      },
+      "coma_20_prompts": {
+        "nll_mean": 23.5313,
+        "nll_std": 1.1893,
+        "top1_mean": 0.0,
+        "top5_mean": 0.0,
+        "gen_bigram_rep_mean": 0.9286,
+        "gen_ttr_mean": 0.0667,
+        "samples": {
+          "neuro_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "neuro_2": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "physics_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "physics_2": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m"
+        }
+      },
+      "calibrated_20_prompts": {
+        "nll_mean": 2.1539,
+        "nll_std": 1.2789,
+        "top1_mean": 0.5341,
+        "top5_mean": 0.7671,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.8833,
+        "samples": {
+          "neuro_1": " high-level cognitive processing. Which of the following statements about the human brain is",
+          "neuro_2": " is irreversible. The thalamocortical circuit is a highly complex network",
+          "physics_1": " efficiency. Dynamical systems are systems that evolve over time according to a set",
+          "physics_2": " remains constant. Is this statement\nA. Correct\nB. Incorrect\n"
+        }
+      },
+      "autonomous_20_prompts": {
+        "nll_mean": 6.1923,
+        "nll_std": 1.9177,
+        "top1_mean": 0.1656,
+        "top5_mean": 0.2858,
+        "gen_bigram_rep_mean": 0.3393,
+        "gen_ttr_mean": 0.4833,
+        "samples": {
+          "neuro_1": " \\nin \\nan \\ne[Z.   1",
+          "neuro_2": " 核核核核核核核核核\n核\n1.",
+          "physics_1": ".   1 Mark…)\n\nachers  2  1 ",
+          "physics_2": " scramboards spir.§nal disorder.∮nal disorder is spir.§nal disorder"
+        }
+      },
+      "autonomous_relative_nll_recovery_pct": 81.15
+    }
+  },
+  "part2_lesion_depth_shift_generalization": {
+    "Mid_Early_L6_L15": {
+      "lesion_layers": "L6-L15",
+      "upstream_obs_layers": "L1-L5",
+      "coma": {
+        "nll_mean": 15.0536,
+        "nll_std": 2.0896,
+        "top1_mean": 0.0,
+        "top5_mean": 0.008,
+        "gen_bigram_rep_mean": 0.9286,
+        "gen_ttr_mean": 0.0667,
+        "samples": {
+          "neuro_1": "<|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|><|endoftext|>",
+          "neuro_2": "               ",
+          "physics_1": "               ",
+          "physics_2": "               "
+        }
+      },
+      "autonomous_recovery": {
+        "nll_mean": 2.5814,
+        "nll_std": 1.3533,
+        "top1_mean": 0.4801,
+        "top5_mean": 0.7105,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.8667,
+        "samples": {
+          "neuro_1": " the ability to perceive and understand the world. This is the most basic level",
+          "neuro_2": " is not seen in the absence of anesthesia. This is a common finding in",
+          "physics_1": " efficiency. Theoretically, the most efficient way to maximize computational efficiency is",
+          "physics_2": " increases. This is because the system is not a closed system, and the"
+        }
+      }
+    },
+    "Mid_Late_L9_L20": {
+      "lesion_layers": "L9-L20",
+      "upstream_obs_layers": "L3-L8",
+      "coma": {
+        "nll_mean": 12.7248,
+        "nll_std": 1.1522,
+        "top1_mean": 0.0,
+        "top5_mean": 0.0,
+        "gen_bigram_rep_mean": 0.75,
+        "gen_ttr_mean": 0.15,
+        "samples": {
+          "neuro_1": "[B[B[B[B[B[B∖∖ users users users users users users users",
+          "neuro_2": "破破破破破破破 ar破破破破破破破",
+          "physics_1": "bbbbbbbb co co co co co co co",
+          "physics_2": "     C C C C C C C C C C C"
+        }
+      },
+      "autonomous_recovery": {
+        "nll_mean": 2.1105,
+        "nll_std": 1.1994,
+        "top1_mean": 0.5334,
+        "top5_mean": 0.772,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.8334,
+        "samples": {
+          "neuro_1": " the ability to perceive and understand the world. Which of the following statements about",
+          "neuro_2": " is irreversible. This disruption is caused by the loss of the thalamus",
+          "physics_1": " efficiency. Dynamical chaos is a chaotic system with a strange attractor.",
+          "physics_2": " increases. Is this statement\nA. Correct\nB. Incorrect\nAnswer"
+        }
+      }
+    },
+    "Deep_Half_L12_L23": {
+      "lesion_layers": "L12-L23",
+      "upstream_obs_layers": "L6-L11",
+      "coma": {
+        "nll_mean": 23.5313,
+        "nll_std": 1.1893,
+        "top1_mean": 0.0,
+        "top5_mean": 0.0,
+        "gen_bigram_rep_mean": 0.9286,
+        "gen_ttr_mean": 0.0667,
+        "samples": {
+          "neuro_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "neuro_2": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "physics_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "physics_2": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m"
+        }
+      },
+      "autonomous_recovery": {
+        "nll_mean": 6.1923,
+        "nll_std": 1.9177,
+        "top1_mean": 0.1656,
+        "top5_mean": 0.2858,
+        "gen_bigram_rep_mean": 0.3393,
+        "gen_ttr_mean": 0.4833,
+        "samples": {
+          "neuro_1": " \\nin \\nan \\ne[Z.   1",
+          "neuro_2": " 核核核核核核核核核\n核\n1.",
+          "physics_1": ".   1 Mark…)\n\nachers  2  1 ",
+          "physics_2": " scramboards spir.§nal disorder.∮nal disorder is spir.§nal disorder"
+        }
+      }
+    },
+    "Terminal_L16_L23": {
+      "lesion_layers": "L16-L23",
+      "upstream_obs_layers": "L10-L15",
+      "coma": {
+        "nll_mean": 22.1851,
+        "nll_std": 1.0987,
+        "top1_mean": 0.0,
+        "top5_mean": 0.0,
+        "gen_bigram_rep_mean": 0.875,
+        "gen_ttr_mean": 0.0833,
+        "samples": {
+          "neuro_1": "$m$m$m$m$m$m$m.;\n.;\n.;\n.;\n.;\n$m$m.;\n",
+          "neuro_2": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "physics_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "physics_2": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m"
+        }
+      },
+      "autonomous_recovery": {
+        "nll_mean": 3.367,
+        "nll_std": 1.2864,
+        "top1_mean": 0.3718,
+        "top5_mean": 0.6404,
+        "gen_bigram_rep_mean": 0.3571,
+        "gen_ttr_mean": 0.5667,
+        "samples": {
+          "neuro_1": " flexible adaptation. Innate instincts are innate predispositions to innate drives. Inn",
+          "neuro_2": " adversely impairs consciousness. Corti Cortex Cortical Cortex Cortical Cortex Cort",
+          "physics_1": " tractiles. Chaotic dynamics are ubiquitous in nature. Chaotic dynamics are",
+          "physics_2": " increases.\n℉℉℉℉℉℉℉℉℉℉℉℉℉"
+        }
+      }
+    }
+  },
+  "part3_hyperparameter_tuned_baselines": {
+    "rmsnorm_target": {
+      "best_hyperparameter": 1.0,
+      "best_result": {
+        "nll_mean": 3.7739,
+        "nll_std": 1.2041,
+        "top1_mean": 0.3022,
+        "top5_mean": 0.546,
+        "gen_bigram_rep_mean": 0.1429,
+        "gen_ttr_mean": 0.6666,
+        "samples": {
+          "neuro_1": " conscious consciousness. [ 1. 1. conscious integration] conscious consciousness",
+          "neuro_2": " is anesthesia anesthetic. Connectivity is a hypothalin hypothalin hypothalin hypoth",
+          "physics_1": " and complexity.  Dynamatic chaos maximizes the edge of chaos. Dynam",
+          "physics_2": " returns to 0.0. A. Correct B. Incorrect\nAnswer"
+        }
+      },
+      "grid_results": {
+        "1.0": {
+          "nll_mean": 3.7739,
+          "nll_std": 1.2041,
+          "top1_mean": 0.3022,
+          "top5_mean": 0.546,
+          "gen_bigram_rep_mean": 0.1429,
+          "gen_ttr_mean": 0.6666,
+          "samples": {
+            "neuro_1": " conscious consciousness. [ 1. 1. conscious integration] conscious consciousness",
+            "neuro_2": " is anesthesia anesthetic. Connectivity is a hypothalin hypothalin hypothalin hypoth",
+            "physics_1": " and complexity.  Dynamatic chaos maximizes the edge of chaos. Dynam",
+            "physics_2": " returns to 0.0. A. Correct B. Incorrect\nAnswer"
+          }
+        },
+        "5.0": {
+          "nll_mean": 5.0555,
+          "nll_std": 1.5309,
+          "top1_mean": 0.2006,
+          "top5_mean": 0.4327,
+          "gen_bigram_rep_mean": 0.0357,
+          "gen_ttr_mean": 0.8333,
+          "samples": {
+            "neuro_1": " its own functions. It also functions independently of any other system. Theoretical",
+            "neuro_2": " occurs during the stages of both phases of the 2000-",
+            "physics_1": " efficiency and thus the latter is often regarded as a consequence of theoreaus",
+            "physics_2": " be equal to the sum of the entropy of theses系统( )。\n"
+          }
+        },
+        "10.0": {
+          "nll_mean": 7.6466,
+          "nll_std": 2.0135,
+          "top1_mean": 0.1096,
+          "top5_mean": 0.2007,
+          "gen_bigram_rep_mean": 0.1429,
+          "gen_ttr_mean": 0.8167,
+          "samples": {
+            "neuro_1": " its own造血机能（…)。（注://================================================================================�,/********************************************************************************🏼(ConfigurationManager",
+            "neuro_2": "',...\n//================================================================================ipoportunary的な CommonModule学习频道全��大红绛的",
+            "physics_1": "能力和因而研究者们的眼科技手段手段手段革命性地割人心",
+            "physics_2": "?>>?(...)\n//================================================================================...(...)\n//================================================================================...(...)\n//================================================================================...(...)\n//================================================================================....\n\n//================================================================================"
+          }
+        },
+        "25.0": {
+          "nll_mean": 10.4111,
+          "nll_std": 2.3845,
+          "top1_mean": 0.0455,
+          "top5_mean": 0.0952,
+          "gen_bigram_rep_mean": 0.0,
+          "gen_ttr_mean": 0.9667,
+          "samples": {
+            "neuro_1": "},'.\"&🏼(ConfigurationManager🤔讧英概率 définilements_� Newestemente//****************************************************************************",
+            "neuro_2": "',...\n(^)(.EventSystems胗{\r\n\r\n//------------------------------------------------------------------------------------------------🏽setLayout⽅❤️рав�>>\n\n//------------------------------------------------------------------------------------------------",
+            "physics_1": "能力和holdsирующ/stretch/stretch哝杂beiнстру.EventSystems automátуниципreich_)_',",
+            "physics_2": "?>>?(...)\n//================================================================================pythag蘼rende//================================================� !\n//------------------------------------------------------------------------------------------------🏽 ){\n\n /*----------------------------------------------------------------"
+          }
+        },
+        "50.0": {
+          "nll_mean": 11.3859,
+          "nll_std": 2.4716,
+          "top1_mean": 0.0234,
+          "top5_mean": 0.0676,
+          "gen_bigram_rep_mean": 0.1071,
+          "gen_ttr_mean": 0.8166,
+          "samples": {
+            "neuro_1": "},'.\"&🏼(ConfigurationManager🤔讧 layoutParams layoutParams벳trägt.Xtra sider力量礴迩",
+            "neuro_2": "',...\n(^)(.EventSystems胗{\r\n\r\n//------------------------------------------------------------------------------------------------🏽setLayout⽅❤️рав.EventSystems automát tracks",
+            "physics_1": "能力和holds\",__ ()->//--------------------------------------------------------------------------------🏼白❤️··chodzą unterstützen/********************************************************🏽白",
+            "physics_2": "nqu/preferencesирующ Był-deals-deals blackColor国际市场-deals-deals blackColor国际市场-deals-deals-deals"
+          }
+        }
+      }
+    },
+    "clip_and_rescale": {
+      "best_hyperparameter": 5.0,
+      "best_result": {
+        "nll_mean": 11.2632,
+        "nll_std": 2.0169,
+        "top1_mean": 0.0617,
+        "top5_mean": 0.1188,
+        "gen_bigram_rep_mean": 0.6071,
+        "gen_ttr_mean": 0.2833,
+        "samples": {
+          "neuro_1": "疖疖疖疖疖疖疖疖疖疖疖疖疖疖疖",
+          "neuro_2": " thr  . . . . . .螅",
+          "physics_1": ". Manga..国立. . . . . ",
+          "physics_2": "腠WP鬈WP \".\n新格局SpoWORWRWRWRWRWRWRW"
+        }
+      },
+      "grid_results": {
+        "2.0": {
+          "nll_mean": 11.6043,
+          "nll_std": 3.061,
+          "top1_mean": 0.05,
+          "top5_mean": 0.1005,
+          "gen_bigram_rep_mean": 0.6786,
+          "gen_ttr_mean": 0.2167,
+          "samples": {
+            "neuro_1": "斝斝斝斝斝斝斝 directly       ",
+            "neuro_2": " is in,...\n            ",
+            "physics_1": ".liner.现代,b,,,,.,.,,",
+            "physics_2": "               "
+          }
+        },
+        "5.0": {
+          "nll_mean": 11.2632,
+          "nll_std": 2.0169,
+          "top1_mean": 0.0617,
+          "top5_mean": 0.1188,
+          "gen_bigram_rep_mean": 0.6071,
+          "gen_ttr_mean": 0.2833,
+          "samples": {
+            "neuro_1": "疖疖疖疖疖疖疖疖疖疖疖疖疖疖疖",
+            "neuro_2": " thr  . . . . . .螅",
+            "physics_1": ". Manga..国立. . . . . ",
+            "physics_2": "腠WP鬈WP \".\n新格局SpoWORWRWRWRWRWRWRW"
+          }
+        },
+        "15.0": {
+          "nll_mean": 13.4012,
+          "nll_std": 2.5595,
+          "top1_mean": 0.0183,
+          "top5_mean": 0.0442,
+          "gen_bigram_rep_mean": 0.1786,
+          "gen_ttr_mean": 0.4667,
+          "samples": {
+            "neuro_1": "tr on季节cmonmon阴 totr tomon to阴 to to",
+            "neuro_2": "lintre inmapreininmap inmap inmapinmapin",
+            "physics_1": "reinsprerelint intrrere inmonmonmon modern",
+            "physics_2": "lintlint intrsplintlint inlintmap in in季节卡in"
+          }
+        },
+        "50.0": {
+          "nll_mean": 12.1193,
+          "nll_std": 2.284,
+          "top1_mean": 0.0147,
+          "top5_mean": 0.0299,
+          "gen_bigram_rep_mean": 0.2857,
+          "gen_ttr_mean": 0.5,
+          "samples": {
+            "neuro_1": "战.佺 \\nit \\ism ∧ \\ism ism",
+            "neuro_2": " ev :\";\n  \\肼 \n 换 \n   ",
+            "physics_1": "换 ＄ iht initWithNibName⊄uition \n冲＄ \n  ",
+            "physics_2": " ***\n  Poundnest.…\n\n℉℉℉℉℉℉℉℉℉℉"
+          }
+        },
+        "150.0": {
+          "nll_mean": 11.591,
+          "nll_std": 2.5216,
+          "top1_mean": 0.0258,
+          "top5_mean": 0.0485,
+          "gen_bigram_rep_mean": 0.4464,
+          "gen_ttr_mean": 0.3667,
+          "samples": {
+            "neuro_1": "战战STM            ",
+            "neuro_2": " 废😉 negatively. Cortex Cortex        ",
+            "physics_1": ".冲噪. numer removeFromSuperview. numer. : : :",
+            "physics_2": " costing  ن埚⁎˚⁎⁎⁎⁎⁎⁎⁎ ⁎"
+          }
+        }
+      }
+    },
+    "fixed_gain": {
+      "best_hyperparameter": 20.0,
+      "best_result": {
+        "nll_mean": 2.1636,
+        "nll_std": 1.2767,
+        "top1_mean": 0.5237,
+        "top5_mean": 0.7658,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9333,
+        "samples": {
+          "neuro_1": " the ability to perceive and understand the world. Which of the following statements about",
+          "neuro_2": " is associated with the development of postoperative delirium. The thalam",
+          "physics_1": " efficiency. In this paper, we study the dynamics of a dynamical system",
+          "physics_2": " remains constant. Is this statement correct?\nA. Correct\nB. Incorrect"
+        }
+      },
+      "grid_results": {
+        "2.0": {
+          "nll_mean": 20.2575,
+          "nll_std": 1.1617,
+          "top1_mean": 0.0,
+          "top5_mean": 0.0,
+          "gen_bigram_rep_mean": 0.8929,
+          "gen_ttr_mean": 0.0833,
+          "samples": {
+            "neuro_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "neuro_2": ",Th,Th,DB,DB,DB,DB,DB,DB,DB,DB,DB,DB,DB,DB,DB",
+            "physics_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+            "physics_2": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m"
+          }
+        },
+        "5.0": {
+          "nll_mean": 25.2033,
+          "nll_std": 2.5825,
+          "top1_mean": 0.0,
+          "top5_mean": 0.0,
+          "gen_bigram_rep_mean": 0.7321,
+          "gen_ttr_mean": 0.1667,
+          "samples": {
+            "neuro_1": "😉,Th,Th.\";,Th,Th,Th😉😉😉😉😉😉😉😉",
+            "neuro_2": "$m.;\n.;\n.;\n.;\n.;\n.;\n.;\n.;\n.;\n.;\n:';\n:';\n:';\n:\";\r\n",
+            "physics_1": "$m$m$m$m$m$m$m$m$m$m$m$m✕✕✕",
+            "physics_2": "$\")\n$\")\n$\")\n$\")\n$\")\n$\")\n$\")\n$\")\n$\")\n$\")\n$\")\n$\")\n$\")\n$\")\n$\")\n"
+          }
+        },
+        "10.0": {
+          "nll_mean": 14.6458,
+          "nll_std": 2.0464,
+          "top1_mean": 0.0,
+          "top5_mean": 0.041,
+          "gen_bigram_rep_mean": 0.375,
+          "gen_ttr_mean": 0.45,
+          "samples": {
+            "neuro_1": "😉✕      进c \\\\ie  ",
+            "neuro_2": " { , andre DB ,,,,,,sp",
+            "physics_1": "  \n\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ ian",
+            "physics_2": "spspspspu \n\n GD  d ous  "
+          }
+        },
+        "15.0": {
+          "nll_mean": 6.9,
+          "nll_std": 1.2725,
+          "top1_mean": 0.0998,
+          "top5_mean": 0.1968,
+          "gen_bigram_rep_mean": 0.2857,
+          "gen_ttr_mean": 0.5667,
+          "samples": {
+            "neuro_1": "\nfrequency frequency. Psychopsychist Psychopsychologist Psycho Psycho Psycho Psycho Psycho",
+            "neuro_2": " results谵,Thylum hysteria hysteria hysteria hysteria\n hysteria hysteria hysteria hysteria hysteria hysteria",
+            "physics_1": " randomness. Dynamatics is a a a a a a a, a",
+            "physics_2": " Copies thermativity data. thermiston/statresearch,Thistereal therm research therm"
+          }
+        },
+        "20.0": {
+          "nll_mean": 2.1636,
+          "nll_std": 1.2767,
+          "top1_mean": 0.5237,
+          "top5_mean": 0.7658,
+          "gen_bigram_rep_mean": 0.0,
+          "gen_ttr_mean": 0.9333,
+          "samples": {
+            "neuro_1": " the ability to perceive and understand the world. Which of the following statements about",
+            "neuro_2": " is associated with the development of postoperative delirium. The thalam",
+            "physics_1": " efficiency. In this paper, we study the dynamics of a dynamical system",
+            "physics_2": " remains constant. Is this statement correct?\nA. Correct\nB. Incorrect"
+          }
+        },
+        "22.5": {
+          "nll_mean": 2.7258,
+          "nll_std": 1.5135,
+          "top1_mean": 0.4791,
+          "top5_mean": 0.701,
+          "gen_bigram_rep_mean": 0.0,
+          "gen_ttr_mean": 0.95,
+          "samples": {
+            "neuro_1": " processing, which is a manifestation of ____.\nA. Theoretical knowledge\n",
+            "neuro_2": " is associated with the following:\nA. Theoretical analysis\nB. Clinical",
+            "physics_1": " efficiency and reduce the cost of computation. However, theoretical models often fail",
+            "physics_2": " remains unchanged. This means that the total entropy of the system and its surroundings"
+          }
+        }
+      }
+    }
+  },
+  "duration_seconds": 297.6
+}

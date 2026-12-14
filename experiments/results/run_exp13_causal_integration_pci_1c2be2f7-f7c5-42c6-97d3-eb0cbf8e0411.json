@@ -1,0 +1,171 @@
+{
+  "experiment": "13_causal_integration_and_perturbational_complexity",
+  "run_uuid": "1c2be2f7-f7c5-42c6-97d3-eb0cbf8e0411",
+  "timestamp": "2026-11-07T17:01:16.128673-03:00",
+  "model_id": "Qwen/Qwen2.5-0.5B",
+  "states": {
+    "1_intact_awake": {
+      "description": "Intact Awake Baseline",
+      "functional": {
+        "nll_mean": 2.1639,
+        "nll_std": 1.2763,
+        "top1_mean": 0.5237,
+        "top5_mean": 0.7658,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9333,
+        "samples": {
+          "neuro_1": " the ability to perceive and understand the world. Which of the following statements about",
+          "neuro_2": " is associated with the development of postoperative delirium. The thalam",
+          "physics_1": " efficiency. In this paper, we study the dynamics of a dynamical system",
+          "physics_2": " remains constant. Is this statement correct?\nA. Correct\nB. Incorrect"
+        }
+      },
+      "causal_and_geometric": {
+        "causal_reach_L12_to_L21": 0.4741,
+        "cross_token_broadcast_L21": 0.0448,
+        "pci_directional": 0.2608,
+        "counterfactual_sublayer_blockade_impact": 0.5189,
+        "stepwise_cosine_coherence": 0.9362,
+        "active_transformation_rate": 0.0638,
+        "inter_layer_cka_L11_L21": 0.8473,
+        "participation_ratio": 8.5
+      }
+    },
+    "2_deep_coma_type_a": {
+      "description": "Deep Coma (Type A, alpha=0.05 on L12-L23)",
+      "functional": {
+        "nll_mean": 23.5313,
+        "nll_std": 1.1893,
+        "top1_mean": 0.0,
+        "top5_mean": 0.0,
+        "gen_bigram_rep_mean": 0.9286,
+        "gen_ttr_mean": 0.0667,
+        "samples": {
+          "neuro_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "neuro_2": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "physics_1": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m",
+          "physics_2": "$m$m$m$m$m$m$m$m$m$m$m$m$m$m$m"
+        }
+      },
+      "causal_and_geometric": {
+        "causal_reach_L12_to_L21": 0.0392,
+        "cross_token_broadcast_L21": 0.3109,
+        "pci_directional": 0.8546,
+        "counterfactual_sublayer_blockade_impact": 1.022,
+        "stepwise_cosine_coherence": 0.057,
+        "active_transformation_rate": 0.943,
+        "inter_layer_cka_L11_L21": 0.4234,
+        "participation_ratio": 9.31
+      }
+    },
+    "3_autonomous_homeostatic": {
+      "description": "Autonomous Homeostatic Recovery (L12-L23)",
+      "functional": {
+        "nll_mean": 2.7631,
+        "nll_std": 1.3658,
+        "top1_mean": 0.4662,
+        "top5_mean": 0.7089,
+        "gen_bigram_rep_mean": 0.0893,
+        "gen_ttr_mean": 0.8,
+        "samples": {
+          "neuro_1": " flexible adaptation. Innate instincts are innately wired to innately innately",
+          "neuro_2": " is refractory to anesthesia. Cortiocytes are spared from anesthesia. Cort",
+          "physics_1": " tractability. Chaotic dynamical systems are chaotic in the limit chaotic in",
+          "physics_2": " increases.\nEntropy is the measure of the disorder of macrostates. Disorder is"
+        }
+      },
+      "causal_and_geometric": {
+        "causal_reach_L12_to_L21": 0.4133,
+        "cross_token_broadcast_L21": 0.0436,
+        "pci_directional": 0.2721,
+        "counterfactual_sublayer_blockade_impact": 0.4699,
+        "stepwise_cosine_coherence": 0.9199,
+        "active_transformation_rate": 0.0801,
+        "inter_layer_cka_L11_L21": 0.8295,
+        "participation_ratio": 16.98
+      }
+    },
+    "4_covert_integration_cmd": {
+      "description": "Covert Integration / Readout Blockade (L12-L21 Rescued, L22-L23 Damped)",
+      "functional": {
+        "nll_mean": 15.7441,
+        "nll_std": 1.563,
+        "top1_mean": 0.0,
+        "top5_mean": 0.0,
+        "gen_bigram_rep_mean": 0.6071,
+        "gen_ttr_mean": 0.2667,
+        "samples": {
+          "neuro_1": "\\\n\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
+          "neuro_2": "\\\n\\\\spsp\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
+          "physics_1": "o领\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
+          "physics_2": "\\\\\\ \n  \n\\ \n \nsp\\ \n \n\\ \n \n\\"
+        }
+      },
+      "causal_and_geometric": {
+        "causal_reach_L12_to_L21": 0.4133,
+        "cross_token_broadcast_L21": 0.0436,
+        "pci_directional": 0.2721,
+        "counterfactual_sublayer_blockade_impact": 0.4699,
+        "stepwise_cosine_coherence": 0.9199,
+        "active_transformation_rate": 0.0801,
+        "inter_layer_cka_L11_L21": 0.8295,
+        "participation_ratio": 16.98
+      }
+    },
+    "5_directional_scramble_type_c": {
+      "description": "Norm-Preserving Directional Scramble (Type C on L12-L23)",
+      "functional": {
+        "nll_mean": 16.9273,
+        "nll_std": 1.2653,
+        "top1_mean": 0.0,
+        "top5_mean": 0.0,
+        "gen_bigram_rep_mean": 0.0,
+        "gen_ttr_mean": 0.9333,
+        "samples": {
+          "neuro_1": "ewith恽 poateacher_zoniumutoryntity problntityled[];\r\nSELslideDownkeit",
+          "neuro_2": "🏼lcuestEEEsubtract appréparentIdificial ceiling annonces annoncesDC\\\\\" annonces一时",
+          "physics_1": " sost périAndGet)didorroigy↔旦eness annonces文化产业㎏ilmişore加盟",
+          "physics_2": "|--+zplätzeantity℅ WINAPI反弹Soupantityighbors courseId ceiling鲜明heedcakes"
+        }
+      },
+      "causal_and_geometric": {
+        "causal_reach_L12_to_L21": 0.944,
+        "cross_token_broadcast_L21": 0.4826,
+        "pci_directional": 0.557,
+        "counterfactual_sublayer_blockade_impact": 1.103,
+        "stepwise_cosine_coherence": 0.047,
+        "active_transformation_rate": 0.953,
+        "inter_layer_cka_L11_L21": 0.6305,
+        "participation_ratio": 15.18
+      }
+    },
+    "6_passive_identity_freeze": {
+      "description": "Passive Identity Skip-Through Control (Sublayers L12-L21 damped to 0.02)",
+      "functional": {
+        "nll_mean": 12.3052,
+        "nll_std": 1.98,
+        "top1_mean": 0.0117,
+        "top5_mean": 0.0153,
+        "gen_bigram_rep_mean": 0.0357,
+        "gen_ttr_mean": 0.8667,
+        "samples": {
+          "neuro_1": " and AND andErrorException-G104-CDWFA(X42",
+          "neuro_2": "ErrorExceptionwise&action HI*sizeuErrorExceptionErrorException ]x R N. SERLATED",
+          "physics_1": "‐.;icz``xECmemeRRAND-HxECmeme H[",
+          "physics_2": " |\r\n```_\n3moscornd&av.sdi09_v1"
+        }
+      },
+      "causal_and_geometric": {
+        "causal_reach_L12_to_L21": 0.7744,
+        "cross_token_broadcast_L21": 0.0038,
+        "pci_directional": 0.0,
+        "counterfactual_sublayer_blockade_impact": 0.0304,
+        "stepwise_cosine_coherence": 0.9998,
+        "active_transformation_rate": 0.0002,
+        "inter_layer_cka_L11_L21": 0.9997,
+        "participation_ratio": 13.09
+      }
+    }
+  },
+  "duration_seconds": 168.24
+}
