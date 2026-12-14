@@ -34,7 +34,7 @@ pip install pytest
 pytest tests
 ```
 
-The suite runs on CPU with small, randomly initialized models, so no model download is needed. Pull requests are checked by a GitHub Actions workflow that runs the same command on CPU ([.github/workflows/tests.yml](.github/workflows/tests.yml)).
+The suite runs on CPU with small, randomly initialized models, so no model download is needed. A GitHub Actions workflow running the same command on CPU is proposed in [#10](https://github.com/epilefelipe/sleeping-llm/issues/10); it is not in place yet.
 
 ## Run one experiment
 
