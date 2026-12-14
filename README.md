@@ -187,3 +187,7 @@ We are in **Phase 0** and actively seeking collaborators across computational ne
 - **Project Lead:** Felipe Antonio Abarzua Herrera
 - **Zenodo Record:** [10.5281/zenodo.23536600](https://doi.org/10.5281/zenodo.23536600)
 - **GitHub:** [https://github.com/epilefelipe/sleeping-llm](https://github.com/epilefelipe/sleeping-llm)
+
+## Maintainer
+
+Maintained by Felipe Abarzua ([@epilefelipe](https://github.com/epilefelipe)).
