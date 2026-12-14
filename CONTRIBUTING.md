@@ -1,77 +1,88 @@
-# Contributing to Project Sleeping LLM 🧠🤝
+# Contributing to Project Sleeping LLM
 
-First off, thank you for considering contributing to **Project Sleeping LLM**! 
+Thank you for considering a contribution. **Neuroscientists, clinicians, computational neuroscientists and mechanistic-interpretability researchers are especially welcome**, including people who want to challenge the project's methods.
 
-The project is currently in **Phase 0 (Foundational Architecture & Pre-print)**. We are building an open-source *in-silico* computational framework to model comatose states in deep Transformer networks and discover cognitive re-ignition mechanisms.
+## What this project is (and is not)
 
-Because the project is young and registered on Zenodo ([DOI: 10.5281/zenodo.23536600](https://doi.org/10.5281/zenodo.23536600)), **any high-quality contribution will be immediately visible and acknowledged**, with potential for co-authorship on future peer-reviewed publications and grant proposals (e.g., Templeton World Charity Foundation, Wellcome Trust, ANID).
+Project Sleeping LLM is an open-source, *in-silico* testbed that applies controlled lesions and impulses to transformer language models (residual-stream damping, attention interventions, steering, activation patching) and measures how the model's internal states respond. Working paper: [Zenodo DOI 10.5281/zenodo.23536600](https://doi.org/10.5281/zenodo.23536600).
 
----
+Please follow the framing in [`docs/METRIC_REFRAME.md`](docs/METRIC_REFRAME.md):
 
-## 🗺️ Contribution Roadmap & High-Impact Priorities
+- The adapted index `PCI_LLM` is a **descriptive, reproducible Lempel-Ziv complexity of the paired impulse-evoked (layer × token) pattern**.
+- It is **not** claimed to measure information integration or consciousness, and it is **not** a coma/awakening marker. The earlier consciousness-proxy interpretation was **retracted**: with the corrected paired measurement the score moves in the opposite direction on GPT-2, Qwen2.5-0.5B and Qwen2.5-1.5B.
+- The project does not claim that an LLM is a brain or that it is sentient.
 
-We welcome contributions across machine learning engineering, computational neuroscience, and clinical neurology. Here is our prioritized list of needs:
+Every claim, with its evidence and status, is tracked in the claim ledger [`CLAIMS.md`](CLAIMS.md).
 
-| Priority | Area / Task | Description & Deliverable | Impact | Complexity |
-| :---: | :--- | :--- | :---: | :---: |
-| 🔴 **HIGH** | **Representation Steering (`src/awakening/steering.py`)** | Implement representation engineering / steering vectors to counteract comatose attractor collapse (Pillar 4). | **Massive** | Medium |
-| 🔴 **HIGH** | **Real HuggingFace LLM Integration** | Connect `src/coma/hooks.py` with an open-weights model (e.g., `Llama-3.2-1B/3B` or `Qwen-2.5-0.5B`) to measure real empirical activation PCI deltas. | **Massive** | Medium-High |
-| 🟡 **MEDIUM** | **ComaBench Experiment Harness (`experiments/`)** | Build reproducible benchmark scripts comparing baseline, coma, and re-awakened states on zero-shot reasoning benchmarks. | **High** | Medium |
-| 🟡 **MEDIUM** | **Advanced Complexity Metrics (`src/metrics/`)** | Expand beyond 1D Lempel-Ziv into multi-channel spatiotemporal PCI (as in Casali et al. 2013) and spectral entropy. | **High** | Medium |
-| 🟢 **LOW** | **Knowledge Base Expansion (`brain/`)** | Add detailed summaries of relevant papers, clinical EEG datasets, and empirical notes. | **Medium** | Low |
-| 🟢 **LOW** | **Testing & CI/CD** | Add unit tests (`pytest`), GitHub Actions CI workflows, and package distribution. | **Medium** | Low |
+## Set up
 
----
+```bash
+git clone https://github.com/epilefelipe/sleeping-llm.git
+cd sleeping-llm
+python3 -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python quickstart_demo.py
+```
 
-## 🛠️ Development Setup
+Python 3.10+ is supported. A short map of the code is in [`map/AGENTS.md`](map/AGENTS.md).
 
-1. **Fork and clone the repository:**
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/sleeping-llm.git
-   cd sleeping-llm
-   ```
+## Run the tests
 
-2. **Set up the isolated virtual environment:**
-   ```bash
-   python3 -m venv .venv
-   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-   pip install -r requirements.txt
-   ```
+```bash
+pip install pytest
+pytest tests
+```
 
-3. **Verify the environment:**
-   ```bash
-   python quickstart_demo.py
-   ```
+The suite runs on CPU with small, randomly initialized models, so no model download is needed. Pull requests are checked by a GitHub Actions workflow that runs the same command on CPU ([.github/workflows/tests.yml](.github/workflows/tests.yml)).
 
----
+## Run one experiment
 
-## 📑 How to Propose Changes
+A small paired-measurement reproduction on GPT-2 and Qwen2.5-0.5B:
 
-1. **Create a feature branch:**
-   ```bash
-   git checkout -b feat/your-feature-name
-   ```
-2. **Commit your changes:** Follow conventional commits (e.g., `feat: implement contrastive steering vector extractor`).
-3. **Push to your fork:**
-   ```bash
-   git push origin feat/your-feature-name
-   ```
-4. **Open a Pull Request:** Explain the theoretical motivation, link to any relevant literature, and provide reproducible test output.
+```bash
+python experiments/17_paired_pci_reproduction.py
+```
 
----
+For larger models, CPU runs and Colab, see [`docs/RUNNING_LARGER_MODELS.md`](docs/RUNNING_LARGER_MODELS.md) and [`notebooks/comabench_colab.ipynb`](notebooks/comabench_colab.ipynb). Results are written to `experiments/results/`.
 
-## 📜 Co-Authorship & Intellectual Property Policy
+## Where to start
 
-* All software code is released under the **MIT License**.
-* The foundational whitepaper and theoretical frameworks are published under **Creative Commons Attribution 4.0 International (CC-BY-4.0)**.
-* Contributors who implement major technical milestones (such as the real model benchmark or novel mathematical metrics) will be invited as **co-authors** on the upcoming Phase 1 arXiv preprint and associated grant applications.
+- Small, self-contained tasks: [good first issues](https://github.com/epilefelipe/sleeping-llm/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+- Tasks looking for extra hands: [help wanted](https://github.com/epilefelipe/sleeping-llm/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
+- Open scientific questions: [research](https://github.com/epilefelipe/sleeping-llm/issues?q=is%3Aissue+is%3Aopen+label%3Aresearch)
+- Tests, CI and tooling: [infra](https://github.com/epilefelipe/sleeping-llm/issues?q=is%3Aissue+is%3Aopen+label%3Ainfra)
+- Longer-term plan: [`docs/ROADMAP_AND_ISSUES.md`](docs/ROADMAP_AND_ISSUES.md)
 
----
+If you want to work on an issue, leave a comment on it so nobody duplicates the work.
 
-## 📬 Contact the Project Initiator
+## Research standards
 
-If you want to discuss a major collaboration, research grant, or clinical data partnership:
+- **Claim ledger.** If your change supports, weakens, retracts or adds a scientific claim, update [`CLAIMS.md`](CLAIMS.md) in the same pull request.
+- **Fixed seeds.** Set and record the seeds (Python, NumPy, PyTorch) so runs and tests are reproducible.
+- **Results records.** Save machine-readable results under `experiments/results/` and record the model, device, dtype, library versions and commit. Do not overwrite historical result files.
+- **Honest wording.** Report negative results. Do not describe `PCI_LLM` as a consciousness or integration measure unless the revival criteria in `docs/METRIC_REFRAME.md` are met.
+- **Historical results.** Results produced with the old, unmatched contrast (experiments 03/04 before PR #1) are historical; label them as such rather than mixing them with paired results.
 
-* **Initiator & Project Lead:** Felipe Antonio Abarzua Herrera
-* **Zenodo Record:** [10.5281/zenodo.23536600](https://doi.org/10.5281/zenodo.23536600)
-* **GitHub Issues:** Open an issue on this repository for technical questions or proposals.
+## How to propose changes
+
+1. Fork the repository and create a branch: `git checkout -b feat/your-feature-name`
+2. Make your change, add or update tests, and run `pytest tests`.
+3. Commit with conventional commits (e.g. `fix: seed Sleeping Beauty test`).
+4. Open a pull request explaining the motivation, the files changed, and the test or experiment output.
+
+## License and authorship
+
+- Code: **MIT License**.
+- Whitepaper and theoretical material: **CC-BY-4.0**.
+- Contributors are credited in the README. Substantial scientific contributions may be invited to co-author future preprints and grant applications.
+
+## Contributors
+
+- Felipe Abarzua ([@epilefelipe](https://github.com/epilefelipe)), project lead and maintainer.
+- Haoyang Su (Fudan University), [PR #1](https://github.com/epilefelipe/sleeping-llm/pull/1): paired perturbation baselines under active interventions.
+
+## Contact
+
+- Project lead: Felipe Antonio Abarzua Herrera
+- Technical questions and proposals: open a GitHub issue on this repository.

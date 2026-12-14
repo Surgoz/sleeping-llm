@@ -20,6 +20,15 @@
 
 > 🗺️ **Navigating the code?** Start at [`map/AGENTS.md`](map/AGENTS.md) — a System map of the nouns (types/modules) and verbs (movements), with a change-impact index. It cites `src/` and never replaces it.
 
+## 🤝 Contributing / Help wanted
+
+Outside researchers are welcome, especially neuroscientists and interpretability researchers. Read [CONTRIBUTING.md](CONTRIBUTING.md) for setup, tests and research standards. Good places to start:
+
+- [Good first issues](https://github.com/epilefelipe/sleeping-llm/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [Help wanted](https://github.com/epilefelipe/sleeping-llm/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) · [Research questions](https://github.com/epilefelipe/sleeping-llm/issues?q=is%3Aissue+is%3Aopen+label%3Aresearch)
+- Contributors: Haoyang Su (Fudan University), [PR #1](https://github.com/epilefelipe/sleeping-llm/pull/1), paired perturbation baselines under active interventions.
+
+---
+
 ## 📌 Executive Summary
 
 Disorders of Consciousness (DoC)—such as traumatic coma, unresponsive wakefulness syndrome (UWS), and minimally conscious states (MCS)—remain one of the most tragic and unsolved mysteries in modern clinical medicine. Because invasive experimentation on living human brains is ethically restricted, we lack a comprehensive understanding of the physical and informational mechanisms of **cortical awakening (ignition)**.
