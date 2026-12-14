@@ -228,6 +228,7 @@ If you use this framework or theoretical architecture in your research, please c
 @article{abarzua2026sleepingllm,
   title={Project Sleeping LLM: Modeling Disorders of Consciousness via In-Silico Coma Induction and Reawakening Dynamics in Large Language Models},
   author={Abarzua Herrera, Felipe Antonio},
+  note={ORCID: 0009-0009-2060-8287},
   year={2026},
   publisher={Zenodo},
   doi={10.5281/zenodo.23536600},
@@ -249,4 +250,4 @@ We are in **Phase 0** and actively seeking collaborators across computational ne
 
 ## Maintainer
 
-Maintained by Felipe Abarzua ([@epilefelipe](https://github.com/epilefelipe)).
+Maintained by Felipe Abarzua ([@epilefelipe](https://github.com/epilefelipe), ORCID [0009-0009-2060-8287](https://orcid.org/0009-0009-2060-8287)).
